@@ -1,0 +1,105 @@
+body {
+	padding: 0px;
+	margin: 0px;
+	font-family: 'Raleway', sans-serif;
+	font-size: medium;
+}
+
+h1, h2, h3 {
+	margin: 0px;
+	padding: 0px;
+}
+
+h1 {
+	font-size: 50px;
+}
+
+img {
+	margin: 0px;
+	padding: 0px;
+}
+
+#header {
+	position: fixed;
+	width: 100%;
+	top: 0px;
+	text-align: center;
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5);
+	font-size: medium;
+	-webkit-transition: 1s; /* Safari */
+	transition: 1s;
+}
+
+#header img {
+	width: 100%;
+	-webkit-transition: 1s; /* Safari */
+	transition: 1s;
+}
+
+#headerImg1 {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	-webkit-transition: 1s; /* Safari */
+	transition: 1s;
+}
+
+#header img.min {
+	opacity: 0;
+}
+
+#header.min .toMin {
+	font-size: 0px;
+	-webkit-transition: 1s; /* Safari */
+	transition: 1s;
+}
+
+#relative {
+	margin-left: 5%;
+	width: 90%;
+	padding-top: 10%;
+	padding-bottom: 20px;
+}
+
+.box {
+	margin-top: 70%;
+	width: 100%;
+	-webkit-transition: 1s; /* Safari */
+	transition: 1s;
+	margin-top: 10px;
+}
+
+.content {
+	padding: 10px;
+}
+
+.content table {
+	width: 100%;
+}
+
+.content img {
+	width: 100%;	
+}
+
+.content .language {
+	width: 40px;
+}
+
+.content .language img {
+	width: 100%;
+}
+
+#relative .coloured img {
+	width: 100%;
+}
+
+.small {
+	padding-left: 7.5%; 
+	padding-right: 7.5%;
+}
+
+#footer {
+	width: 100%;
+	padding-left: 15%;
+	padding-right: 15%;
+}

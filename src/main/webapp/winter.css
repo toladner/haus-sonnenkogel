@@ -1,0 +1,40 @@
+body {
+	color: black;
+	background-color: #f1f1f1;
+}
+
+.coloured {
+	background-color: #0375B4;
+	color: white;
+	-webkit-transition: 1s; /* Safari */
+	transition: 1s;
+}
+
+a {
+	color: #004a84;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+a:HOVER {
+	color: #000000;
+	cursor: pointer;
+}
+
+.coloured a {
+	color: #FFCE00;
+}
+
+.coloured a:HOVER {
+	color: white;
+}
+
+#relative .coloured {
+	border-radius: 10px;
+	box-shadow: 0 7px 7px rgba(0,0,0,0.25);
+}
+
+#relative .coloured:HOVER {
+	border-radius: 10px;
+	box-shadow: 0 7px 70px rgba(0,0,0,0.75);
+}
