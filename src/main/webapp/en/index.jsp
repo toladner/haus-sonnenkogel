@@ -267,7 +267,7 @@ enable_page_level_ads: true
 			</tr>
 			<tr>
 				<td>
-					<iframe src="https://www.galtuer.com/de/galtuer/ferienwohnung-appartement/sonnenkogel_affdr68075"
+					<iframe src="https://www.galtuer.com/en/galtuer/ferienwohnung-appartement/sonnenkogel_affdr68075"
 						width="100%" height="750px" style="border:none"></iframe>
 				</td>
 			</tr>
