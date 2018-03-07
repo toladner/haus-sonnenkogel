@@ -365,51 +365,47 @@
 			</div>
 		</div>
 		<div id="sport" class="row next-chapter">
-			<div class="col-xs-6 content">
+			<div class="col-xs-12 col-sm-6">
 				<div class="col-xs-12 content coloured">
 					<h2>WINTER</h2>
 				</div>
+				<div class="col-xs-12 content">
+					<ul>
+						<li>ideal zwischen den beiden Schigebieten Ischgl und
+							Galt&uuml;r gelegen</li>
+						<li>direkt an der Schibushaltestelle nach Galt&uuml;r-Wirl
+							und nach Ischgl</li>
+						<li>Langlaufloipen und Winterwanderwege f&uuml;hren direkt am
+							Haus vorbei</li>
+						<li>Nachtschilauf</li>
+						<li>Schikeller mit Schuhst&auml;nder und
+							Wachsm&ouml;glichkeit</li>
+					</ul>
+					<iframe src="https://www.youtube.com/embed/gvMfpnnuOyc"
+						width="100%" height="325px" allowfullscreen></iframe>
+				</div>
 			</div>
-			<div class="col-xs-6 content">
+			<div class="col-xs-12 col-sm-6 ">
 				<div class="col-xs-12 content coloured">
 					<h2>SOMMER</h2>
 				</div>
+				<div class="col-xs-12 content">
+					<ul>
+						<li>Wandergebiet Silvretta- und Verwallgruppe</li>
+						<li>viele H&uuml;tten und Almen in der Umgebung</li>
+						<li>Mountainbikerouten, Klettersteig, Bouldern, u.v.m.</li>
+						<li>kleiner Weiher &bdquo;Stafale&rdquo; mit Grill- und
+							Badem&ouml;glichkeit</li>
+						<li>Auch heuer gibt es wieder die &bdquo;Silvretta card All
+							Inclusive&rdquo;! <a
+							href="http://www.galtuer.com/de/aktiv/wandern-bergsport/silvretta-card-all-inclusive"
+							target="_blank">Mehr Informationen hier.</a>
+						</li>
+					</ul>
+					<iframe src="https://www.youtube.com/embed/-QpLIy9JouA"
+						width="100%" height="325px" allowfullscreen></iframe>
+				</div>
 			</div>
-			<div class="col-xs-6 content">
-				<ul>
-					<li>ideal zwischen den beiden Schigebieten Ischgl und
-						Galt&uuml;r gelegen</li>
-					<li>direkt an der Schibushaltestelle nach Galt&uuml;r-Wirl und
-						nach Ischgl</li>
-					<li>Langlaufloipen und Winterwanderwege f&uuml;hren direkt am
-						Haus vorbei</li>
-					<li>Nachtschilauf</li>
-					<li>Schikeller mit Schuhst&auml;nder und Wachsm&ouml;glichkeit</li>
-				</ul>
-			</div>
-			<div class="col-xs-6 content">
-				<ul>
-					<li>Wandergebiet Silvretta- und Verwallgruppe</li>
-					<li>viele H&uuml;tten und Almen in der Umgebung</li>
-					<li>Mountainbikerouten, Klettersteig, Bouldern, u.v.m.</li>
-					<li>kleiner Weiher &bdquo;Stafale&rdquo; mit Grill- und
-						Badem&ouml;glichkeit</li>
-					<li>Auch heuer gibt es wieder die &bdquo;Silvretta card All
-						Inclusive&rdquo;! <a
-						href="http://www.galtuer.com/de/aktiv/wandern-bergsport/silvretta-card-all-inclusive"
-						target="_blank">Mehr Informationen hier.</a>
-					</li>
-				</ul>
-			</div>
-			<div class="col-xs-6 content">
-				<iframe src="https://www.youtube.com/embed/gvMfpnnuOyc" width="100%"
-					height="325px" allowfullscreen></iframe>
-			</div>
-			<div class="col-xs-6 content">
-				<iframe src="https://www.youtube.com/embed/-QpLIy9JouA" width="100%"
-					height="325px" allowfullscreen></iframe>
-			</div>
-			</tr>
 		</div>
 		<div id="booking" class="row next-chapter">
 			<div class="col-xs-12 content coloured">
@@ -499,16 +495,17 @@
 			</div>
 		</div>
 
-	</div>
-	<div id="footer" class="row content coloured">
-		<div class="col-sm-1"></div>
-		<div class="col-xs-2 col-sm-2">
-			<a href="/de/impressum">Impressum</a>
-		</div>
-		<div class="col-xs-3">Tschafein 102a, A-6563 Galt&uuml;r</div>
-		<div class="col-xs-3">Telefon: +43 (0) 5443 8285</div>
-		<div class="col-xs-3">
-			E-Mail: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
+		<div id="footer" class="row content coloured">
+			<div class="hidden-xs col-sm-1"></div>
+			<div class="col-xs-6 col-sm-2">
+				<a href="/de/impressum">Impressum</a>
+			</div>
+			<div class="col-xs-6 col-sm-3">Tschafein 102a, A-6563
+				Galt&uuml;r</div>
+			<div class="col-xs-6 col-sm-3">Telefon: +43 (0) 5443 8285</div>
+			<div class="col-xs-6 col-sm-3">
+				E-Mail: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
+			</div>
 		</div>
 	</div>
 </body>

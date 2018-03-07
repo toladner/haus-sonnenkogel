@@ -366,50 +366,45 @@
 			</div>
 		</div>
 		<div id="sport" class="row next-chapter">
-			<div class="col-xs-6 content">
+			<div class="col-xs-12 col-sm-6">
 				<div class="col-xs-12 content coloured">
 					<h2>WINTER</h2>
 				</div>
+				<div class="col-xs-12 content">
+					<ul>
+						<li>located ideally between the two ski areas in Ischgl and
+							Galt&uuml;r</li>
+						<li>the ski bus stop to Galt&uuml;r-Wirl and to Ischgl is in
+							front of the house</li>
+						<li>loipe and winter trails pass our house</li>
+						<li>night skiing</li>
+						<li>ski cellar with ski boot dryer and wax opportunity</li>
+					</ul>
+					<iframe src="https://www.youtube.com/embed/gvMfpnnuOyc"
+						width="100%" height="325px" allowfullscreen></iframe>
+				</div>
 			</div>
-			<div class="col-xs-6 content">
+			<div class="col-xs-12 col-sm-6">
 				<div class="col-xs-12 content coloured">
 					<h2>SUMMER</h2>
 				</div>
+				<div class="col-xs-12 content">
+					<ul>
+						<li>hiking area &bdquo;Silvretta- und Verwallgruppe&rdquo;</li>
+						<li>many mountain huts and pastures in the surrounding area</li>
+						<li>bike tour, via ferrata, bouldering and much more!</li>
+						<li>small pond &bdquo;Stafale&rdquo; with three barbecue
+							places and swimming opportunity</li>
+						<li>&bdquo;Silvretta card All Inclusive&rdquo; is available
+							again this year! <a
+							href="http://www.galtuer.com/en/active/hiking-mountain-sport/summer-card"
+							target="_blank">More information here.</a>
+						</li>
+					</ul>
+					<iframe src="https://www.youtube.com/embed/-QpLIy9JouA"
+						width="100%" height="325px" allowfullscreen></iframe>
+				</div>
 			</div>
-			<div class="col-xs-6 content">
-				<ul>
-					<li>located ideally between the two ski areas in Ischgl and
-						Galt&uuml;r</li>
-					<li>the ski bus stop to Galt&uuml;r-Wirl and to Ischgl is in
-						front of the house</li>
-					<li>loipe and winter trails pass our house</li>
-					<li>night skiing</li>
-					<li>ski cellar with ski boot dryer and wax opportunity</li>
-				</ul>
-			</div>
-			<div class="col-xs-6 content">
-				<ul>
-					<li>hiking area &bdquo;Silvretta- und Verwallgruppe&rdquo;</li>
-					<li>many mountain huts and pastures in the surrounding area</li>
-					<li>bike tour, via ferrata, bouldering and much more!</li>
-					<li>small pond &bdquo;Stafale&rdquo; with three barbecue
-						places and swimming opportunity</li>
-					<li>&bdquo;Silvretta card All Inclusive&rdquo; is available
-						again this year! <a
-						href="http://www.galtuer.com/en/active/hiking-mountain-sport/summer-card"
-						target="_blank">More information here.</a>
-					</li>
-				</ul>
-			</div>
-			<div class="col-xs-6 content">
-				<iframe src="https://www.youtube.com/embed/gvMfpnnuOyc" width="100%"
-					height="325px" allowfullscreen></iframe>
-			</div>
-			<div class="col-xs-6 content">
-				<iframe src="https://www.youtube.com/embed/-QpLIy9JouA" width="100%"
-					height="325px" allowfullscreen></iframe>
-			</div>
-			</tr>
 		</div>
 		<div id="booking" class="row next-chapter">
 			<div class="col-xs-12 content coloured">
@@ -496,18 +491,19 @@
 			</div>
 		</div>
 
-	</div>
-	<div id="footer" class="row content coloured">
-		<div class="col-sm-1"></div>
-		<div class="col-xs-2 col-sm-2">
-			<a href="/en/imprint">Imprint</a>
+		<div id="footer" class="row content coloured">
+			<div class="hidden-xs col-sm-1"></div>
+			<div class="col-xs-6 col-sm-2">
+				<a href="/en/imprint">Imprint</a>
+			</div>
+			<div class="col-xs-6 col-sm-3">Tschafein 102a, A-6563
+				Galt&uuml;r</div>
+			<div class="col-xs-6 col-sm-3">Phone: +43 (0) 5443 8285</div>
+			<div class="col-xs-6 col-sm-3">
+				Email: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
+			</div>
 		</div>
-		<div class="col-xs-3">Tschafein 102a, A-6563 Galt&uuml;r</div>
-		<div class="col-xs-3">Phone: +43 (0) 5443 8285</div>
-		<div class="col-xs-3">
-			Email: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
-		</div>
->>>>>>> da36250129008334195f6c8a27bcb3729d907abd
 	</div>
+
 </body>
 </html>
