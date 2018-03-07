@@ -10,6 +10,14 @@ body {
 	transition: 1s;
 }
 
+.container .coloured {
+	border-radius: 10px;
+}
+
+.container .coloured:HOVER {
+	box-shadow: 0 7px 70px rgba(0, 0, 0, 0.75);
+}
+
 a {
 	color: #58801c;
 	text-decoration: none;
@@ -29,12 +37,65 @@ a:HOVER {
 	color: white;
 }
 
-#relative .coloured {
+.coloured:HOVER {
 	border-radius: 10px;
-	box-shadow: 0 7px 7px rgba(0,0,0,0.25);
+	box-shadow: 0 7px 70px rgba(0, 0, 0, 0.75);
 }
 
-#relative .coloured:HOVER {
-	border-radius: 10px;
-	box-shadow: 0 7px 70px rgba(0,0,0,0.75);
+<!--
+START BOOTSTRAP NAVBAR -->#custom-bootstrap-menu.navbar-default .navbar-brand
+	{
+	color: rgba(255, 255, 255, 1);
 }
+
+#custom-bootstrap-menu.navbar-default {
+	font-size: 14px;
+	background-color: #88B04B;
+	border-width: 0px;
+	border-radius: 0px;
+}
+
+#custom-bootstrap-menu.navbar-default .navbar-brand {
+	color: #FFFFFF;
+}
+
+#custom-bootstrap-menu.navbar-default .navbar-nav>li>a {
+	color: #FFCE00;
+	background-color: #88B04B;
+}
+
+#custom-bootstrap-menu.navbar-default .navbar-nav>li>a:hover,
+	#custom-bootstrap-menu.navbar-default .navbar-nav>li>a:focus {
+	color: rgba(255, 255, 255, 1);
+	background-color: #88B04B;
+}
+
+#custom-bootstrap-menu.navbar-default .navbar-nav>.active>a,
+	#custom-bootstrap-menu.navbar-default .navbar-nav>.active>a:hover,
+	#custom-bootstrap-menu.navbar-default .navbar-nav>.active>a:focus {
+	color: rgba(255, 255, 255, 1);
+	background-color: #88B04B;
+}
+
+#custom-bootstrap-menu.navbar-default .navbar-toggle,
+	#custom-bootstrap-menu.navbar-default .navbar-toggle:hover,
+	#custom-bootstrap-menu.navbar-default .navbar-toggle:focus,
+	#custom-bootstrap-menu.navbar-default .navbar-toggle .icon-bar,
+	#custom-bootstrap-menu.navbar-default .navbar-toggle:hover .icon-bar,
+	#custom-bootstrap-menu.navbar-default .navbar-toggle:focus .icon-bar {
+	background-color: #88B04B;
+}
+<!--
+END
+
+ 
+
+BOOTSTRAP
+
+ 
+
+NAVBAR
+
+ 
+
+-->
