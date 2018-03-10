@@ -1,5 +1,5 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
-<html>
+<html lang="de">
 <head>
 <!-- START BOOTSTRAP -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -52,10 +52,30 @@
 		enable_page_level_ads : true
 	});
 </script>
+
+<!-- META TAGS -->
+<meta property="og:title" content="Haus Sonnenkogel"/>
+<meta property="og:url" content="https://haus-sonnenkogel.appspot.com/de" />
+<meta property="og:description" content="Schöne Ferienwohnung in guter Lage zwischen Ischgl und Galtür">
+<meta property="og:image" content="/pic/houseWinter.jpg">
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="de_DE" />
+<meta property="og:locale:alternate" content="en_GB" />
 <meta name="description"
 	content="In der Ferienwohnung Haus Sonnenkogel finden Sie eine Unterkunft f&uuml;r 4-5 Personen in Galt&uuml;r. Die Ferienwohnung ist direkt an der Bushaltestelle zum Schigebiet in Galt&uuml;r Wirl und zum Schigebiet Ischgl. Somit ist die Wohnung in guter Lage um zu allen Aktivit&auml;ten in Galt&uuml;r und Ischgl im Sommer (Wandern, Klettern, Mountainbike etc.), wie auch im Winter (Schifahren, Langlaufen / Loipe, Eis laufen etc.) zu gelangen.">
+<meta name="keywords"
+	content="Ferienwohnungen, Unterkünfte, Ischgl, Galtür, Apartments, Winter, Sommer, Winter in Ischgl, Winter in Galtür, Sommer in Galtür, Sommer in Ischgl, Haus, Sonnenkogel, Urlaub, Ferien, Berge, schifahren, Österreich">
+<meta name="geo.region" content="AT-7">
+<meta name="geo.country" content="Austria">
+<meta name="geo.a2" content="Tyrol">
+<meta name="geo.a3" content="Galt&uumlr im Paznaun">
+<meta name="geo.placename" content="Galt&uumlr">
+<meta name="geo.lmk"
+	content="Tschafein 102a, 6563 Galt&uumlr, Tirol, Austria">
+<meta name="geo.position" content="46.97538;10.20638" />
+<meta name="ICBM" content="46.97538, 10.20638" />
 <link rel="shortcut icon" type="image/x-icon" href="../pic/sun.ico" />
-<title>Haus Sonnenkogel</title>
+<title>Haus Sonnenkogel - Ferienwohnung Galtür / Ischgl</title>
 </head>
 <body data-spy="scroll" data-target=".navbar" data-offset="50">
 	<div id="fb-root"></div>

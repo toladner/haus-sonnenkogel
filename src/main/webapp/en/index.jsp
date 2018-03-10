@@ -1,5 +1,5 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
-<html>
+<html lang="en">
 <head>
 <!-- START BOOTSTRAP -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -52,10 +52,31 @@
 		enable_page_level_ads : true
 	});
 </script>
+
+<!-- META TAGS -->
+<meta property="og:title" content="Haus Sonnenkogel"/>
+<meta property="og:url" content="https://haus-sonnenkogel.appspot.com/en" />
+<meta property="og:description" content="Beautiful holiday flat in good location between Ischgl and Galtür">
+<meta property="og:image" content="/pic/houseWinter.jpg">
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="en_GB" />
+<meta property="og:locale:alternate" content="de_DE" />
 <meta name="description"
 	content="In the holiday flat Haus Sonnenkogel you'll find an accommodation for 4-5 people in Galt&uuml;r. The bus stop to the ski area of Galt&uuml;r and of Ischgl is in front of the holiday flat. The holiday flat is in perfect location to get to all activities in Galt&uuml;r and in Ischgl in the winter (skiing, cross-country skiing / loipe, ice-skating etc.) as well as in the summer (hiking, climbing, mountain biking etc.).">
+<meta name="keywords"
+	content="holiday flats, Ischgl, Galtür, Apartments, Winter, Summer, Winter in Ischgl, Winter in Galtür, Summer in Galtür, Summer in Ischgl, house, Haus, Sonnenkogel, holiday, mountains, skiing, Austria">
+<meta name="geo.region" content="AT-7">
+<meta name="geo.country" content="Austria">
+<meta name="geo.a2" content="Tyrol">
+<meta name="geo.a3" content="Galt&uumlr im Paznaun">
+<meta name="geo.placename" content="Galt&uumlr">
+<meta name="geo.lmk"
+	content="Tschafein 102a, 6563 Galt&uumlr, Tirol, Austria">
+<meta name="geo.position" content="46.97538;10.20638" />
+<meta name="ICBM" content="46.97538, 10.20638" />
+
 <link rel="shortcut icon" type="image/x-icon" href="../pic/sun.ico" />
-<title>Haus Sonnenkogel</title>
+<title>Haus Sonnenkogel - Holiday Flat Galtür / Ischgl</title>
 </head>
 <body data-spy="scroll" data-target=".navbar" data-offset="50">
 	<div id="fb-root"></div>
