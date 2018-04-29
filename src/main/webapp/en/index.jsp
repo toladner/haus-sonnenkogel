@@ -17,7 +17,9 @@
 <%@ page import="java.util.Calendar;"%>
 <%
 	int month = Calendar.getInstance().get(Calendar.MONTH) + 1;
-	if (month > 4 && month < 10) {
+	boolean isSummer = month > 4 && month < 10;
+
+	if (isSummer) {
 		out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../summer.css\" media=\"screen\"/>");
 	} else {
 		out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../winter.css\" media=\"screen\"/>");
@@ -54,11 +56,13 @@
 </script>
 
 <!-- META TAGS -->
-<meta property="og:title" content="Haus Sonnenkogel"/>
-<meta property="og:url" content="https://haus-sonnenkogel.appspot.com/en" />
-<meta property="og:description" content="Beautiful holiday flat in good location between Ischgl and Galtür">
+<meta property="og:title" content="Haus Sonnenkogel" />
+<meta property="og:url"
+	content="https://haus-sonnenkogel.appspot.com/en" />
+<meta property="og:description"
+	content="Beautiful holiday flat in good location between Ischgl and Galtür">
 <meta property="og:image" content="/pic/houseWinter.jpg">
-<meta property="og:type" content="website"/>
+<meta property="og:type" content="website" />
 <meta property="og:locale" content="en_GB" />
 <meta property="og:locale:alternate" content="de_DE" />
 <meta name="description"
@@ -152,7 +156,7 @@
 					<tr>
 						<td colspan="3">
 							<%
-								if (month > 4 && month < 10) {
+								if (isSummer) {
 									out.println("<img alt=\"houseSummer.jpg\" src=\"../pic/houseSummer.jpg\">");
 								} else {
 									out.println("<img alt=\"houseWinter.jpg\" src=\"../pic/houseWinter.jpg\">");
@@ -216,6 +220,10 @@
 			</div>
 		</div>
 
+		<%
+			if (isSummer) {
+		%>
+		<!-- SUMMER CAROUSEL -->
 		<div class="row next-chapter">
 			<div id="generalCarousel" class="carousel slide" data-ride="carousel">
 				<!-- Indicators -->
@@ -232,25 +240,25 @@
 				<!-- Wrapper for slides -->
 				<div class="carousel-inner">
 					<div class="item active">
-						<img src="/pic/general/0.jpg" alt="Village">
+						<img src="/pic/general/summer/0.jpg" alt="">
 					</div>
 					<div class="item">
-						<img src="/pic/general/1.jpg" alt="Village">
+						<img src="/pic/general/summer/1.jpg" alt="">
 					</div>
 					<div class="item">
-						<img src="/pic/general/2.jpg" alt="Village">
+						<img src="/pic/general/summer/2.jpg" alt="">
 					</div>
 					<div class="item">
-						<img src="/pic/general/3.jpg" alt="Village">
+						<img src="/pic/general/summer/3.jpg" alt="">
 					</div>
 					<div class="item">
-						<img src="/pic/general/4.jpg" alt="Village">
+						<img src="/pic/general/summer/4.jpg" alt="">
 					</div>
 					<div class="item">
-						<img src="/pic/general/5.jpg" alt="Village">
+						<img src="/pic/general/summer/5.jpg" alt="">
 					</div>
 					<div class="item">
-						<img src="/pic/general/6.jpg" alt="Village">
+						<img src="/pic/general/summer/6.jpg" alt="">
 					</div>
 				</div>
 
@@ -266,6 +274,63 @@
 				</a>
 			</div>
 		</div>
+		<%
+			} else {
+		%>
+		<!-- WINTER CAROUSEL -->
+		<div class="row next-chapter">
+			<div id="generalCarousel" class="carousel slide" data-ride="carousel">
+				<!-- Indicators -->
+				<ol class="carousel-indicators">
+					<li data-target="" data-slide-to="0" class="active"></li>
+					<li data-target="" data-slide-to="1"></li>
+					<li data-target="" data-slide-to="2"></li>
+					<li data-target="" data-slide-to="3"></li>
+					<li data-target="" data-slide-to="4"></li>
+					<li data-target="" data-slide-to="5"></li>
+					<li data-target="" data-slide-to="6"></li>
+				</ol>
+
+				<!-- Wrapper for slides -->
+				<div class="carousel-inner">
+					<div class="item active">
+						<img src="/pic/general/winter/0.jpg" alt="">
+					</div>
+					<div class="item">
+						<img src="/pic/general/winter/1.jpg" alt="">
+					</div>
+					<div class="item">
+						<img src="/pic/general/winter/2.jpg" alt="">
+					</div>
+					<div class="item">
+						<img src="/pic/general/winter/3.jpg" alt="">
+					</div>
+					<div class="item">
+						<img src="/pic/general/winter/4.jpg" alt="">
+					</div>
+					<div class="item">
+						<img src="/pic/general/winter/5.jpg" alt="">
+					</div>
+					<div class="item">
+						<img src="/pic/general/winter/6.jpg" alt="">
+					</div>
+				</div>
+
+				<!-- Left and right controls -->
+				<a class="left carousel-control" href="#generalCarousel"
+					data-slide="prev"> <span
+					class="glyphicon glyphicon-chevron-left"></span> <span
+					class="sr-only">Previous</span>
+				</a> <a class="right carousel-control" href="#generalCarousel"
+					data-slide="next"> <span
+					class="glyphicon glyphicon-chevron-right"></span> <span
+					class="sr-only">Next</span>
+				</a>
+			</div>
+		</div>
+		<%
+			}
+		%>
 
 		<div id="apartment" class="row next-chapter space-after">
 			<div class="col-xs-12 content coloured space-after">

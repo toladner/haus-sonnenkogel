@@ -16,7 +16,9 @@
 <%@ page import="java.util.Calendar;"%>
 <%
 	int month = Calendar.getInstance().get(Calendar.MONTH) + 1;
-	if (month > 4 && month < 10) {
+	boolean isSummer = month > 4 && month < 10;
+
+	if (isSummer) {
 		out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../../summer.css\" media=\"screen\"/>");
 	} else {
 		out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../../winter.css\" media=\"screen\"/>");
