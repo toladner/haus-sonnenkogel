@@ -370,10 +370,12 @@
 				<li data-target="" data-slide-to="5"></li>
 				<li data-target="" data-slide-to="6"></li>
 				<li data-target="" data-slide-to="7"></li>
+				<li data-target="" data-slide-to="8"></li>
 			</ol>
 
 			<!-- Wrapper for slides -->
-			<div class="carousel-inner">
+			<div class="carousel-inner"
+				style="width: 100%; max-height: 620px !important;">
 				<div class="item active">
 					<img src="/pic/flat/1.jpg" alt="holiday flat">
 				</div>
@@ -397,6 +399,9 @@
 				</div>
 				<div class="item">
 					<img src="/pic/flat/8.jpg" alt="Ferienwohnung">
+				</div>
+				<div class="item">
+					<img src="/pic/flat/9.jpg" alt="Ferienwohnung">
 				</div>
 			</div>
 
