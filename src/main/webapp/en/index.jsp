@@ -14,7 +14,7 @@
 <link rel="stylesheet" type="text/css" href="../css.css" media="screen" />
 
 
-<%@ page import="java.util.Calendar;"%>
+<%@ page import="java.util.Calendar"%>
 <%
 	int month = Calendar.getInstance().get(Calendar.MONTH) + 1;
 	boolean isSummer = month > 4 && month < 10;
@@ -175,7 +175,7 @@
 						</td>
 					</tr>
 					<tr>
-						<td>Phone: +43 (0) 5443 8285 <br />Mobile: +43 681 108 429
+						<td>Phone: +43 (0) 5443 8285 <br />Mobile: +43 (0) 681 108 429
 							74
 						</td>
 						<td class="language"><a href="../de"><img alt="GER"
@@ -470,6 +470,8 @@
 						<li>loipe and winter trails pass our house</li>
 						<li>night skiing</li>
 						<li>ski cellar with ski boot dryer and wax opportunity</li>
+						<li>borrow skis, snowboards and accessories online over <a href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>
+						<li>book ski and snowboard lessons online over <a href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>
 					</ul>
 					<iframe src="https://www.youtube.com/embed/gvMfpnnuOyc"
 						width="100%" height="325px" allowfullscreen></iframe>

@@ -14,7 +14,7 @@
 <link rel="stylesheet" type="text/css" href="../css.css" media="screen" />
 
 
-<%@ page import="java.util.Calendar;"%>
+<%@ page import="java.util.Calendar"%>
 <%
 	int month = Calendar.getInstance().get(Calendar.MONTH) + 1;
 	boolean isSummer = month > 4 && month < 10;
@@ -174,7 +174,7 @@
 						</td>
 					</tr>
 					<tr>
-						<td>Telefon: +43 (0) 5443 8285 <br />Mobil: +43 681 108 429
+						<td>Telefon: +43 (0) 5443 8285 <br />Mobil: +43 (0) 681 108 429
 							74
 						</td>
 						<td class="language"><a href="../de"><img alt="GER"
@@ -470,6 +470,8 @@
 						<li>Nachtschilauf</li>
 						<li>Schikeller mit Schuhst&auml;nder und
 							Wachsm&ouml;glichkeit</li>
+						<li>Schi, Snowboard und Zubehör ausleihen online über <a href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>
+						<li>Schi- und Snowboardunterricht buchen online über <a href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>	
 					</ul>
 					<iframe src="https://www.youtube.com/embed/gvMfpnnuOyc"
 						width="100%" height="325px" allowfullscreen></iframe>

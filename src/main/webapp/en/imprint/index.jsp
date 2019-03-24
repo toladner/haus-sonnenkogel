@@ -13,7 +13,7 @@
 
 <link rel="stylesheet" type="text/css" href="../../css.css"
 	media="screen" />
-<%@ page import="java.util.Calendar;"%>
+<%@ page import="java.util.Calendar"%>
 <%
 	int month = Calendar.getInstance().get(Calendar.MONTH) + 1;
 	boolean isSummer = month > 4 && month < 10;
