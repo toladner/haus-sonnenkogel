@@ -61,7 +61,13 @@
 	content="https://haus-sonnenkogel.appspot.com/de" />
 <meta property="og:description"
 	content="Schöne Ferienwohnung in guter Lage zwischen Ischgl und Galtür">
-<meta property="og:image" content="/pic/houseWinter.jpg">
+<%
+	if (isSummer) {
+		out.println("<meta property=\"og:image\" content=\"/pic/houseSummer.jpg\"/>");
+	} else {
+		out.println("<meta property=\"og:image\" content=\"/pic/houseWinter.jpg\"/>");
+	}
+%>
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="de_DE" />
 <meta property="og:locale:alternate" content="en_GB" />
@@ -145,7 +151,16 @@
 						<td><br /></td>
 					</tr>
 					<tr>
-						<td>Schibushaltestelle direkt vor dem Haus!</td>
+						<td>
+							<%
+								if (isSummer) {
+							%> Bushaltestelle <%
+								} else {
+							%> Schibushaltestelle
+							<%
+								}
+							%> direkt vor dem Haus!
+						</td>
 					</tr>
 				</table>
 			</div>
@@ -174,8 +189,8 @@
 						</td>
 					</tr>
 					<tr>
-						<td>Telefon: +43 (0) 5443 8285 <br />Mobil: +43 (0) 681 108 429
-							74
+						<td>Telefon: +43 (0) 5443 8285 <br />Mobil: +43 (0) 681 108
+							429 74
 						</td>
 						<td class="language"><a href="../de"><img alt="GER"
 								src="../pic/language/de.png"></a></td>
@@ -213,7 +228,16 @@
 						<td><br /></td>
 					</tr>
 					<tr>
-						<td>Schibushaltestelle direkt vor dem Haus!</td>
+						<td>
+							<%
+								if (isSummer) {
+							%> Bushaltestelle <%
+								} else {
+							%> Schibushaltestelle
+							<%
+								}
+							%> direkt vor dem Haus!
+						</td>
 					</tr>
 				</table>
 			</div>
@@ -470,8 +494,10 @@
 						<li>Nachtschilauf</li>
 						<li>Schikeller mit Schuhst&auml;nder und
 							Wachsm&ouml;glichkeit</li>
-						<li>Schi, Snowboard und Zubehör ausleihen online über <a href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>
-						<li>Schi- und Snowboardunterricht buchen online über <a href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>	
+						<li>Schi, Snowboard und Zubehör ausleihen online über <a
+							href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>
+						<li>Schi- und Snowboardunterricht buchen online über <a
+							href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>
 					</ul>
 					<iframe src="https://www.youtube.com/embed/gvMfpnnuOyc"
 						width="100%" height="325px" allowfullscreen></iframe>

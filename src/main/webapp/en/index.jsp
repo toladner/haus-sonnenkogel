@@ -61,7 +61,13 @@
 	content="https://haus-sonnenkogel.appspot.com/en" />
 <meta property="og:description"
 	content="Beautiful holiday flat in good location between Ischgl and Galtür">
-<meta property="og:image" content="/pic/houseWinter.jpg">
+<%
+	if (isSummer) {
+		out.println("<meta property=\"og:image\" content=\"/pic/houseSummer.jpg\"/>");
+	} else {
+		out.println("<meta property=\"og:image\" content=\"/pic/houseWinter.jpg\"/>");
+	}
+%>
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="en_GB" />
 <meta property="og:locale:alternate" content="de_DE" />
@@ -146,7 +152,16 @@
 						<td><br /></td>
 					</tr>
 					<tr>
-						<td>Ski bus stop in front of the house!</td>
+						<td>
+							<%
+								if (isSummer) {
+							%> Bus stop <%
+								} else {
+							%> Ski bus stop <%
+								}
+							%> in
+							front of the house!
+						</td>
 					</tr>
 				</table>
 			</div>
@@ -175,8 +190,8 @@
 						</td>
 					</tr>
 					<tr>
-						<td>Phone: +43 (0) 5443 8285 <br />Mobile: +43 (0) 681 108 429
-							74
+						<td>Phone: +43 (0) 5443 8285 <br />Mobile: +43 (0) 681 108
+							429 74
 						</td>
 						<td class="language"><a href="../de"><img alt="GER"
 								src="../pic/language/de.png"></a></td>
@@ -214,7 +229,16 @@
 						<td><br /></td>
 					</tr>
 					<tr>
-						<td>Ski bus stop in front of the house!</td>
+						<td>
+							<%
+								if (isSummer) {
+							%> Bus stop <%
+								} else {
+							%> Ski bus stop <%
+								}
+							%> in
+							front of the house!
+						</td>
 					</tr>
 				</table>
 			</div>
@@ -470,8 +494,10 @@
 						<li>loipe and winter trails pass our house</li>
 						<li>night skiing</li>
 						<li>ski cellar with ski boot dryer and wax opportunity</li>
-						<li>borrow skis, snowboards and accessories online over <a href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>
-						<li>book ski and snowboard lessons online over <a href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>
+						<li>borrow skis, snowboards and accessories online over <a
+							href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>
+						<li>book ski and snowboard lessons online over <a
+							href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>
 					</ul>
 					<iframe src="https://www.youtube.com/embed/gvMfpnnuOyc"
 						width="100%" height="325px" allowfullscreen></iframe>
