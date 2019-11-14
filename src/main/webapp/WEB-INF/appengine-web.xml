@@ -3,4 +3,7 @@
 	<runtime>java8</runtime>
 	<threadsafe>true</threadsafe>
 	<sessions-enabled>false</sessions-enabled>
+	<basic-scaling>
+		<max-instances>1</max-instances>
+	</basic-scaling>
 </appengine-web-app>
