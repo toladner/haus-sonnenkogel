@@ -159,8 +159,7 @@
 								} else {
 							%> Ski bus stop <%
 								}
-							%> in
-							front of the house!
+							%> in front of the house!
 						</td>
 					</tr>
 				</table>
@@ -236,8 +235,7 @@
 								} else {
 							%> Ski bus stop <%
 								}
-							%> in
-							front of the house!
+							%> in front of the house!
 						</td>
 					</tr>
 				</table>
@@ -464,6 +462,18 @@
 				</ul>
 				More useful links:
 				<ul>
+					<%
+						if (!isSummer) {
+					%>
+					<li>Skipass Calculator  <a
+						href="https://www.galtuer.com/en/Booking/Buy-ski-tickets-online"
+						target="_blank">Galt&uuml;r</a></li>
+					<li>Skipass Calculator <a
+						href="https://www.ischgl.com/en/Booking/Ski-pass-calculator"
+						target="_blank">Ischgl</a></li>
+					<%
+						}
+					%>
 					<li>ski school <a
 						href="http://www.schischule-galtuer.at/en/welcome.html"
 						target="_blank">Silvretta Galt&uuml;r</a></li>

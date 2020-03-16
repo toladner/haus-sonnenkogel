@@ -13,6 +13,9 @@
 
 <link rel="stylesheet" type="text/css" href="../css.css" media="screen" />
 
+<!-- Google AdSense -->
+<script data-ad-client="ca-pub-1671841631335896" async
+	src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
 
 <%@ page import="java.util.Calendar"%>
 <%
@@ -156,8 +159,7 @@
 								if (isSummer) {
 							%> Bushaltestelle <%
 								} else {
-							%> Schibushaltestelle
-							<%
+							%> Schibushaltestelle <%
 								}
 							%> direkt vor dem Haus!
 						</td>
@@ -233,8 +235,7 @@
 								if (isSummer) {
 							%> Bushaltestelle <%
 								} else {
-							%> Schibushaltestelle
-							<%
+							%> Schibushaltestelle <%
 								}
 							%> direkt vor dem Haus!
 						</td>
@@ -463,6 +464,18 @@
 				</ul>
 				Weitere n&uuml;tzliche Links:
 				<ul>
+					<%
+						if (!isSummer) {
+					%>
+					<li>Skipass Rechner <a
+						href="https://www.galtuer.com/de/Buchen/Skiticket-Online-kaufen"
+						target="_blank">Galt&uuml;r</a></li>
+					<li>Skipass Rechner <a
+						href="https://ischgl.skiticketshop.com/calculator/"
+						target="_blank">Ischgl</a></li>
+					<%
+						}
+					%>
 					<li>Schischule <a href="http://www.schischule-galtuer.at/"
 						target="_blank">Silvretta Galt&uuml;r</a></li>
 					<li>Erlebnismuseum <a href="http://www.alpinarium.at/"
