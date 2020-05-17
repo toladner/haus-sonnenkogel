@@ -99,8 +99,8 @@
 			</table>
 
 			<p>Unsere Homepage ist mit Seiten anderer Anbietern verlinkt. Sie
-				folgen diesen Links auf eigene Gefahr. Für den Inhalt der verlinkten
-				Seiten übernehmen wir keine Haftung.</p>
+				folgen diesen Links auf eigene Gefahr. F&uuml;r den Inhalt der verlinkten
+				Seiten &uuml;bernehmen wir keine Haftung.</p>
 
 			<h3>Unternehmensgegenstand</h3>
 			<table>
@@ -138,7 +138,7 @@
 			<h3>Fotos</h3>
 			<table>
 				<tr>
-					<td>Haus Sonnenkogel, TVB Paznaun-Ischgl, Glyphicons, Google</td>
+					<td>Haus Sonnenkogel, TVB Paznaun-Ischgl, Glyphicons, Font Awesome Google</td>
 				</tr>
 			</table>
 			<br />
@@ -150,24 +150,24 @@
 						Webanalysedienst der Google Inc. (&bdquo;Google&rdquo;). Google
 						Analytics verwendet sog. &bdquo;Cookies&rdquo;, Textdateien, die
 						auf Ihrem Computer gespeichert werden und die eine Analyse der
-						Benutzung der Website durch Sie ermöglichen. Die durch den Cookie
-						erzeugten Informationen über Ihre Benutzung dieser Website
+						Benutzung der Website durch Sie erm&ouml;glichen. Die durch den Cookie
+						erzeugten Informationen &uuml;ber Ihre Benutzung dieser Website
 						(einschließlich Ihrer IP-Adresse) wird an einen Server von Google
-						in den USA übertragen und dort gespeichert. Google wird diese
+						in den USA &uuml;bertragen und dort gespeichert. Google wird diese
 						Informationen benutzen, um Ihre Nutzung der Website auszuwerten,
-						um Reports über die Websiteaktivitäten für die Websitebetreiber
+						um Reports &uuml;ber die Websiteaktivit&auml;ten f&uuml;r die Websitebetreiber
 						zusammenzustellen und um weitere mit der Websitenutzung und der
 						Internetnutzung verbundene Dienstleistungen zu erbringen. Auch
 						wird Google diese Informationen gegebenenfalls an Dritte
-						übertragen, sofern dies gesetzlich vorgeschrieben oder soweit
+						&uuml;bertragen, sofern dies gesetzlich vorgeschrieben oder soweit
 						Dritte diese Daten im Auftrag von Google verarbeiten. Google wird
 						in keinem Fall Ihre IP-Adresse mit anderen Daten von Google in
-						Verbindung bringen. Sie können die Installation der Cookies durch
+						Verbindung bringen. Sie k&ouml;nnen die Installation der Cookies durch
 						eine entsprechende Einstellung Ihrer Browser Software verhindern;
 						wir weisen Sie jedoch darauf hin, dass Sie in diesem Fall
-						gegebenenfalls nicht sämtliche Funktionen dieser Website
-						vollumfänglich nutzen können. Durch die Nutzung dieser Website
-						erklären Sie sich mit der Bearbeitung der über Sie erhobenen Daten
+						gegebenenfalls nicht s&auml;mtliche Funktionen dieser Website
+						vollumf&auml;nglich nutzen k&ouml;nnen. Durch die Nutzung dieser Website
+						erkl&auml;ren Sie sich mit der Bearbeitung der &uuml;ber Sie erhobenen Daten
 						durch Google in der zuvor beschriebenen Art und Weise und zu dem
 						zuvor benannten Zweck einverstanden. Mehr Infomationen finden Sie
 						<a href="https://www.google.com/analytics/" target="_blank">hier</a>.
@@ -182,18 +182,18 @@
 					<td>Auf dieser Website werden PlugIns des sozialen Netzwerk
 						Facebook, Facebook Inc., Menlo Park, California, United States, in
 						Form eines &bdquo;Like-Button&rdquo; integriert. Das Plugin
-						ermöglicht eine direkte Verbindung zwischen dem Browser des
+						erm&ouml;glicht eine direkte Verbindung zwischen dem Browser des
 						Nutzers und dem Facebook-Server. Facebook ermittelt so
 						Informationen (insbesondere Datum und Uhrzeit des Website-Aufrufs
 						und sonstige browserbezogene Informationen) des Nutzers auf der
 						Website. Wenn der Nutzer den Facebook &bdquo;Like-Button&rdquo;
-						anklickt, während der Nutzer in seinem Facebook-Account eingeloggt
-						ist, ist es Facebook weiters möglich, den Besuch auf der Website
+						anklickt, w&auml;hrend der Nutzer in seinem Facebook-Account eingeloggt
+						ist, ist es Facebook weiters m&ouml;glich, den Besuch auf der Website
 						dem Profil des Nutzers zuzuordnen. Weitergehende Informationen
 						finden Sie <a href="http://www.facebook.com/help/186325668085084"
-						target="_blank">hier</a>. Mit Besuch der Website erklären Sie sich
+						target="_blank">hier</a>. Mit Besuch der Website erkl&auml;ren Sie sich
 						mit einer derartigen Verwendung Ihrer Nutzer-Informationen
-						ausdrücklich einverstanden.
+						ausdr&uuml;cklich einverstanden.
 					</td>
 				</tr>
 			</table>
@@ -218,7 +218,7 @@
 
 			<p>
 				Das Impressum ist die Offenlegungspflicht der Verantwortlichkeiten
-				nach dem Mediengesetz (MedG). Die Quelle für das Impressum für
+				nach dem Mediengesetz (MedG). Die Quelle f&uuml;r das Impressum f&uuml;r
 				kleine Websites und Newsletter finden sie <a
 					href="https://www.wko.at/Content.Node/branchen/oe/sparte_iuc/Werbung-und-Marktkommunikation/Fragen_zum_Impressum.html"
 					target="_blank"> hier</a>.

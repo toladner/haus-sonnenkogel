@@ -20,7 +20,7 @@
 <%@ page import="java.util.Calendar"%>
 <%
 	int month = Calendar.getInstance().get(Calendar.MONTH) + 1;
-	boolean isSummer = month > 4 && month < 10;
+	boolean isSummer = (month > 4 && month < 10);
 
 	if (isSummer) {
 		out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../summer.css\" media=\"screen\"/>");
@@ -29,6 +29,9 @@
 	}
 %>
 <link href="https://fonts.googleapis.com/css?family=Raleway"
+	rel="stylesheet">
+<link
+	href="https://fonts.googleapis.com/css?family=Permanent+Marker&display=swap"
 	rel="stylesheet">
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
 
@@ -63,7 +66,7 @@
 <meta property="og:url"
 	content="https://haus-sonnenkogel.appspot.com/de" />
 <meta property="og:description"
-	content="Schöne Ferienwohnung in guter Lage zwischen Ischgl und Galtür">
+	content="Sch&ouml;ne Ferienwohnung in guter Lage zwischen Ischgl und Galt&uuml;r">
 <%
 	if (isSummer) {
 		out.println("<meta property=\"og:image\" content=\"/pic/houseSummer.jpg\"/>");
@@ -77,18 +80,20 @@
 <meta name="description"
 	content="In der Ferienwohnung Haus Sonnenkogel finden Sie eine Unterkunft f&uuml;r 4-5 Personen in Galt&uuml;r. Die Ferienwohnung ist direkt an der Bushaltestelle zum Schigebiet in Galt&uuml;r Wirl und zum Schigebiet Ischgl. Somit ist die Wohnung in guter Lage um zu allen Aktivit&auml;ten in Galt&uuml;r und Ischgl im Sommer (Wandern, Klettern, Mountainbike etc.), wie auch im Winter (Schifahren, Langlaufen / Loipe, Eis laufen etc.) zu gelangen.">
 <meta name="keywords"
-	content="Ferienwohnungen, Unterkünfte, Ischgl, Galtür, Apartments, Winter, Sommer, Winter in Ischgl, Winter in Galtür, Sommer in Galtür, Sommer in Ischgl, Haus, Sonnenkogel, Urlaub, Ferien, Berge, schifahren, Österreich">
+	content="Ferienwohnungen, Unterk&uuml;nfte, Ischgl, Galt&uuml;r, Apartments, Winter, Sommer, Winter in Ischgl, Winter in Galt&uuml;r, Sommer in Galt&uuml;r, Sommer in Ischgl, Haus, Sonnenkogel, Urlaub, Ferien, Berge, schifahren, &ouml;sterreich">
 <meta name="geo.region" content="AT-7">
 <meta name="geo.country" content="Austria">
 <meta name="geo.a2" content="Tyrol">
-<meta name="geo.a3" content="Galt&uumlr im Paznaun">
-<meta name="geo.placename" content="Galt&uumlr">
+<meta name="geo.a3" content="Galt&uuml;r im Paznaun">
+<meta name="geo.placename" content="Galt&uuml;r">
 <meta name="geo.lmk"
-	content="Tschafein 102a, 6563 Galt&uumlr, Tirol, Austria">
+	content="Tschafein 102a, 6563 Galt&uuml;r, Tirol, Austria">
 <meta name="geo.position" content="46.97538;10.20638" />
 <meta name="ICBM" content="46.97538, 10.20638" />
 <link rel="shortcut icon" type="image/x-icon" href="../pic/sun.ico" />
-<title>Haus Sonnenkogel - Ferienwohnung Galtür / Ischgl</title>
+<title>Haus Sonnenkogel - Ferienwohnung Galt&uuml;r / Ischgl</title>
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 <body data-spy="scroll" data-target=".navbar" data-offset="50">
 	<div id="fb-root"></div>
@@ -116,11 +121,16 @@
 		</div>
 		<div class="collapse navbar-collapse" id="myNavbar">
 			<ul class="nav navbar-nav">
-				<li><a href="#apartment">Apartment &bdquo;Silvretta&rdquo;</a></li>
-				<li><a href="#aboutus">Über uns</a></li>
-				<li><a href="#sport">Sport</a></li>
-				<li><a href="#booking">Buchung</a></li>
-				<li><a href="#beekeeping">Imkerei</a></li>
+				<li><a data-toggle="collapse" data-target=".navbar-collapse"
+					href="#ferienwohnung">Ferienwohnung &bdquo;Silvretta&rdquo;</a></li>
+				<li><a data-toggle="collapse" data-target=".navbar-collapse"
+					href="#zusaetzlich">Zus&auml;tzliches</a></li>
+				<li><a data-toggle="collapse" data-target=".navbar-collapse"
+					href="#sport">Sport</a></li>
+				<li><a data-toggle="collapse" data-target=".navbar-collapse"
+					href="#buchung">Buchung</a></li>
+				<li><a data-toggle="collapse" data-target=".navbar-collapse"
+					href="#imkerei">Imkerei</a></li>
 			</ul>
 		</div>
 	</div>
@@ -129,119 +139,195 @@
 	<div class="container">
 		<!-- Section 1 -->
 		<div class="row next-chapter">
-			<div class="hidden-xs hidden-sm col-lg-2 content"></div>
-			<div class="col-xs-12 col-lg-8 coloured content">
-				<h2>Herzlich Willkommen im Haus Sonnenkogel!</h2>
-			</div>
-			<div class="hidden-xs hidden-sm col-lg-2 content"></div>
 
-			<div class="hidden-xs col-sm-4 small content">
-				<table class="center">
-					<tr>
-						<td><a href="http://www.ischgl.com/" target="_blank"><img
-								alt="ischgl" src="../pic/ischgl.png" /></a></td>
-					</tr>
-					<tr>
-						<td><br /></td>
-					</tr>
-					<tr>
-						<td><span class="glyphicon glyphicon-arrow-left"></span> <a
-							href="https://www.google.at/maps/dir/Haus+Sonnenkogel,+Silvretta+Stra%C3%9Fe+102a,+6563+Tschafein,+%C3%96sterreich/Ischgl/@46.9948883,10.215857,13z/data=!3m1!4b1!4m13!4m12!1m5!1m1!1s0x47834d3e3417ecf3:0xb9806b07e93e31a8!2m2!1d10.2064759!2d46.9753003!1m5!1m1!1s0x479cb362f5031ef1:0x67c69fef2a14cbd7!2m2!1d10.2884195!2d47.0118452"
-							target="_blank">10 min</a> nach Ischgl (7,8km)! <br />
-							(Schigebiet und Ortskern)</td>
-					</tr>
-					<tr>
-						<td><br /></td>
-					</tr>
-					<tr>
-						<td>
-							<%
-								if (isSummer) {
-							%> Bushaltestelle <%
-								} else {
-							%> Schibushaltestelle <%
-								}
-							%> direkt vor dem Haus!
-						</td>
-					</tr>
-				</table>
+			<%
+				if (isSummer) {
+			%>
+			<div class="row">
+				<div class="hidden-12 content coloured">
+					<marquee>
+						+++ Auch heuer gibt es wieder die &bdquo;Silvretta card All
+						Inclusive&rdquo;! <a
+							href="http://www.galtuer.com/de/aktiv/wandern-bergsport/silvretta-card-all-inclusive"
+							target="_blank">Mehr Informationen hier.</a> +++
+					</marquee>
+				</div>
 			</div>
-			<div class="col-xs-2 hidden-sm hidden-md hidden-lg"></div>
-			<div class="col-xs-8 col-sm-4 content">
-				<table>
-					<tr>
-						<td colspan="3">
-							<%
-								if (isSummer) {
-									out.println("<img alt=\"houseSummer.jpg\" src=\"../pic/houseSummer.jpg\">");
-								} else {
-									out.println("<img alt=\"houseWinter.jpg\" src=\"../pic/houseWinter.jpg\">");
-								}
-							%>
-						</td>
-					</tr>
-					<tr>
-						<td colspan="3">Fam. Luis und Christine Ladner</td>
-					</tr>
-					<tr>
-						<td colspan="3">Tschafein 102a, A-6563 Galt&uuml;r</td>
-					</tr>
-					<tr>
-						<td colspan="3">E-Mail: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
-						</td>
-					</tr>
-					<tr>
-						<td>Telefon: +43 (0) 5443 8285 <br />Mobil: +43 (0) 681 108
-							429 74
-						</td>
-						<td class="language"><a href="../de"><img alt="GER"
-								src="../pic/language/de.png"></a></td>
-						<td class="language"><a href="../en"><img alt="EN"
-								src="../pic/language/en.png"></a></td>
-					</tr>
-					<tr>
-						<td colspan="3"><iframe
-								src="https://www.facebook.com/plugins/like.php?href=https%3A%2F%2Fwww.facebook.com%2Fhaussonnenkogel%2F&width=450&layout=standard&action=like&show_faces=true&share=true&height=80&appId"
-								width="100%" height="55px"
-								style="border: none; overflow: hidden" scrolling="no"
-								frameborder="0" allowTransparency="true"></iframe></td>
-					</tr>
-				</table>
+			<%
+				} else {
+					// no winter banner
+			%>
+
+			<%
+				}
+			%>
+
+
+			<div class="row">
+				<div class="col-xs-1 hidden-sm hidden-md hidden-lg"></div>
+				<div class="col-xs-10 hidden-sm hidden-md hidden-lg content">
+					<%
+						if (isSummer) {
+							out.println("<img alt=\"houseSummer.jpg\" src=\"../pic/houseSummer.jpg\">");
+						} else {
+							out.println("<img alt=\"houseWinter.jpg\" src=\"../pic/houseWinter.jpg\">");
+						}
+					%>
+				</div>
+
+				<div class="col-xs-1 hidden-sm hidden-md hidden-lg"></div>
 			</div>
-			<div class="hidden-xs col-sm-4 small content">
-				<table>
-					<tr>
-						<td><a href="http://www.galtuer.com/" target="_blank"><img
-								alt="galtuer" src="../pic/galtuer.png" /></a></td>
-					</tr>
-					<tr>
-						<td><br /></td>
-					</tr>
-					<tr>
-						<td><a
-							href="https://www.google.at/maps/dir/Haus+Sonnenkogel,+Silvretta+Stra%C3%9Fe+102a,+6563+Tschafein,+%C3%96sterreich/Galt%C3%BCr+Wirl%2FBirkhahnbahn,+Gemeinde+Galt%C3%BCr/@46.9701638,10.1670696,14z/data=!3m1!4b1!4m13!4m12!1m5!1m1!1s0x47834d3e3417ecf3:0xb9806b07e93e31a8!2m2!1d10.2064759!2d46.9753003!1m5!1m1!1s0x4783528f0d1d5441:0x79c8cb6d4e12c26!2m2!1d10.162605!2d46.96503"
-							target="_blank">6 min</a> zum Schigebiet von Galt&uuml;r (3,7km)
-							und <a
-							href="https://www.google.at/maps/dir/Haus+Sonnenkogel,+Silvretta+Stra%C3%9Fe+102a,+6563+Tschafein,+%C3%96sterreich/Galt%C3%BCr+Dorfplatz,+Galt%C3%BCr/@46.9718918,10.1881664,15z/data=!3m1!4b1!4m13!4m12!1m5!1m1!1s0x47834d3e3417ecf3:0xb9806b07e93e31a8!2m2!1d10.2064759!2d46.9753003!1m5!1m1!1s0x47834d6454ab3d8b:0x12f1e57660b78eb9!2m2!1d10.18725!2d46.968484"
-							target="_blank">3 min</a> zum Ortskern (1,7km)! <span
-							class="glyphicon glyphicon-arrow-right"></span></td>
-					</tr>
-					<tr>
-						<td><br /></td>
-					</tr>
-					<tr>
-						<td>
-							<%
-								if (isSummer) {
-							%> Bushaltestelle <%
-								} else {
-							%> Schibushaltestelle <%
-								}
-							%> direkt vor dem Haus!
-						</td>
-					</tr>
-				</table>
+
+			<div class="row">
+				<div class="col-xs-1 col-sm-2"></div>
+				<div class="hidden-xs col-sm-4 content">
+					<%
+						if (isSummer) {
+							out.println("<img alt=\"houseSummer.jpg\" src=\"../pic/houseSummer.jpg\">");
+						} else {
+							out.println("<img alt=\"houseWinter.jpg\" src=\"../pic/houseWinter.jpg\">");
+						}
+					%>
+				</div>
+
+				<div></div>
+				<div class="col-xs-10 col-sm-4 content">
+					<table>
+						<tr>
+							<td colspan="3"><b>HAUS SONNENKOGEL</b></td>
+						</tr>
+						<tr>
+							<td colspan="3">Familie Luis und Christine Ladner</td>
+						</tr>
+						<tr>
+							<td colspan="3">Tschafein 102a, A-6563 Galt&uuml;r</td>
+						</tr>
+						<tr>
+							<td class="language"><a href="../de"> <img alt="GER"
+									src="../pic/language/de.png"></a></td>
+							<td class="language"><a href="../en"> <img alt="EN"
+									src="../pic/language/en.png"></a></td>
+							<td></td>
+						</tr>
+						<tr>
+							<td><br /></td>
+						</tr>
+						<tr>
+							<td colspan="3"><div class="secfont"
+									style="text-align: left;">
+									<i class="fa fa-heart" aria-hidden="true"
+										style="color: #CC2C21"></i> Fragen gerne an:
+								</div></td>
+						</tr>
+						<%
+							String color = "#000000";
+							if (isSummer) {
+								color = "#58801c";
+							} else {
+								color = "#004a84";
+							}
+						%>
+						<tr>
+							<td colspan="3"><i class="fa fa-envelope" aria-hidden="true"
+								style="color: <%=color%>"></i> <b>E-Mail:</b> <a
+								href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a></td>
+						</tr>
+						<tr>
+							<td colspan="3"><i class="fa fa-phone" aria-hidden="true"
+								style="color: <%=color%>"></i> <b>Telefon:</b> <a
+								href="tel:+43-5443-8285">+43 5443 8285</a></td>
+						</tr>
+						<tr>
+							<td colspan="3"><i class="fa fa-whatsapp" aria-hidden="true"
+								style="color: #25D366"></i> <b>WhatsApp:</b> <a
+								href="https://wa.me/4368110842974" target="blank_">+43 681
+									108 429 74</a></td>
+						</tr>
+						<tr>
+							<td colspan="3"><i class="fa fa-facebook-official"
+								aria-hidden="true" style="color: #4267b2"></i> <b>Facebook:</b>
+								<a href="https://www.facebook.com/haussonnenkogel" target="_blank">facebook.com/haussonnenkogel</a></td>
+						</tr>
+						<tr>
+							<td colspan="3"><iframe
+									src="https://www.facebook.com/plugins/like.php?href=https%3A%2F%2Fwww.facebook.com%2Fhaussonnenkogel%2F&width=450&layout=standard&action=like&show_faces=true&share=true&height=80&appId"
+									width="100%" height="55px"
+									style="border: none; overflow: hidden" scrolling="no"
+									frameborder="0" allowTransparency="true"></iframe></td>
+						</tr>
+						<tr>
+							<td><br /></td>
+						</tr>
+					</table>
+				</div>
+				<div class="col-xs-1 col-sm-2"></div>
 			</div>
+		</div>
+
+		<div class="row">
+			<div class="col-xs-12 col-lg-12 content secfont">
+				<h2>Ein herzliches &bdquo;Gr&uuml;ss Gott&rdquo; im Haus
+					Sonnenkogel!</h2>
+			</div>
+			<div class="col-xs-12 col-md-8 content" style="width: 100%;">
+				<p>
+					Im Weiler Tschaffein, mit wundervollem Blick auf die Bergwelt liegt
+					unser Haus am Ortseingang vom Luftkurort <a
+						href="https://www.galtuer.com/de" target="_blank">Galt&uuml;r</a>.
+				</p>
+				<p>
+					Durch die ausgezeichnete Lage sind wir der perfekte Ausgangspunkt
+					f&uuml;r <a
+						href="https://www.galtuer.com/de/Active/Active-Summer/Biken/Bike-Panorama-Touren/Touren"
+						, target="_blank">Radtouren</a> (Radweg direkt beim Haus), <a
+						href="https://www.galtuer.com/de/Active/Active-Summer/Wandern"
+						target="_blank">Bergtouren, Wanderungen</a>, <a
+						href="https://www.galtuer.com/de/Active/Active-Summer/Klettern-Bouldern/Klettersteige"
+						target="_blank">Klettersteig</a>, <a
+						href="https://www.galtuer.com/de/Active/Action-in-Galtuer/Paragleiten-Drachenfliegen"
+						target="_blank">Paragliding</a>, <a
+						href="https://www.galtuer.com/de/Active/Active-Winter/Abseits-der-Piste/Langlaufen"
+						target="_blank">Langlaufen</a> (die Langlaufloipe befindet sich
+					direkt beim Haus) und <a
+						href="https://www.galtuer.com/de/Active/Active-Winter/Skifahren-in-Galtuer"
+						target="_blank">Skifahren</a> in den Skigebieten <a
+						href="https://www.galtuer.com/de/Active/Active-Winter/Skifahren-in-Galtuer"
+						target="_blank">Silvapark (Galt&uuml;r-Wirl)</a> und <a
+						href="https://www.ischgl.com/de/Active/Active-Winter/Skifahren"
+						target="_blank">Silvretta Arena (Ischgl)</a>. Die Bergbahnen in <a
+						href="https://www.galtuer.com/de" target="_blank">Galt&uuml;r</a>
+					sind 2 km entfernt, <a href="https://www.ischgl.com/de"
+						target="_blank">Ischgl</a> 7 km, <a
+						href="https://www.kappl.com/de" target="_blank">Kappl</a> 20 km
+					und <a href="https://www.see.at/de" target="_blank">See</a> im
+					Paznauntal ist knapp 30 km entfernt. Der Gratis Ski Bus ist eine
+					Minute vom Haus entfernt.</b>
+				</p>
+				<p>
+					Unsere sehr gem&uuml;tliche <a href="#ferienwohnung">Ferienwohnung
+						&bdquo;Silvretta&rdquo;</a> befindet sich im zweiten Stock und bietet
+					Platz f&uuml;r 4-5 Personen.
+				</p>
+			</div>
+
+			<div class="col-xs-12 col-lg-12 content secfont"
+				style="text-align: right;">
+				Wir freuen uns auf sie! <i class="fa fa-heart" aria-hidden="true"
+					style="color: #CC2C21"></i>
+			</div>
+		</div>
+
+		<div class="row">
+			<div class="hidden-xs col-sm-3 content"></div>
+			<div class="col-xs-6 col-sm-3 content">
+				<a href="http://www.galtuer.com/" target="_blank"><img
+					class="image" alt="galtuer" src="../pic/galtuer.svg" /></a>
+			</div>
+			<div class="col-xs-6 col-sm-3 content">
+				<a href="http://www.ischgl.com/" target="_blank"><img
+					class="image" alt="ischgl" src="../pic/ischgl.svg" /></a>
+			</div>
+			<div class="hidden-xs col-sm-3 content"></div>
 		</div>
 
 		<%
@@ -355,31 +441,45 @@
 		<%
 			}
 		%>
+		<div class="col-xs-12 col-lg-12 content secfont"
+			style="text-align: right;">
+			Traumhaft sch&ouml;n! <i class="fa fa-heart" aria-hidden="true"
+				style="color: #CC2C21"></i>
+		</div>
 
-		<div id="apartment" class="row next-chapter space-after">
+		<div id="ferienwohnung" class="row next-chapter space-after">
 			<div class="col-xs-12 content coloured space-after">
-				<h2>APARTMENT &bdquo;SILVRETTA&rdquo;</h2>
+				<h2>FERIENWOHNUNG &bdquo;SILVRETTA&rdquo;</h2>
 			</div>
 			<div class="col-sm-12 col-sm-8 content">
 				<ul>
-					<li>bietet Platz f&uuml;r 4-5 Personen</li>
+					<li>Bietet Platz f&uuml;r 4-5 Personen</li>
+					<li>Zwei Schlafr&auml;ume mit zwei Duschen</li>
+					<li>Wohnzimmer mit Couch und einem Zusatzbett inkl. Sat-TV</li>
 					<li>K&uuml;che mit Essbereich</li>
-					<li>2 Schlafr&auml;ume mit 2 Duschen</li>
-					<li>Wohnzimmer mit Ausziehcouch und Sat-TV</li>
-					<li>Br&ouml;tchenservice</li>
 					<li>Geschirrsp&uuml;ler</li>
 					<li>K&uuml;hlschrank mit Gefrierfach</li>
-					<li>Herd: 2-Platten Ceranfeld</li>
-					<li>Mikrowelle, Toaster, Kaffeemaschine, Wasserkocher</li>
+					<li>Herd: 2-Platten Ceranfeld, kleiner Backofen</li>
+					<li>Mikrowelle, Toaster, Filterkaffeemaschine,
+						Kapselkaffeemaschine (f&uuml;r Tschibo Kapseln), Wasserkocher</li>
 					<li>Bettw&auml;sche, F&ouml;n, Geschirr-, Hand- und
 						Duscht&uuml;cher</li>
-					<li>Preis auf Anfrage!</li>
 					<li>Gratis WLAN-Zugang</li>
+					<li>Im zweiten Stock mit teilweiser leichter
+						Dachschr&auml;gung</li>
+					<li>Behagliche W&auml;rme in der Wohnung</li>
+					<li>Preis auf Anfrage!</li>
 				</ul>
 			</div>
 			<div class="col-xs-2 hidden-sm hidden-md hidden-lg"></div>
 			<div class="col-xs-8 col-sm-4">
 				<img alt="layout" src="/pic/flat/layout.jpg" />
+			</div>
+
+			<div class="col-xs-12 col-lg-12 content secfont"
+				style="text-align: center;">
+				Noch etwas unklar? Fragen sie gerne nach! <i class="fa fa-heart"
+					aria-hidden="true" style="color: #CC2C21"></i>
 			</div>
 		</div>
 
@@ -441,29 +541,35 @@
 			</a>
 		</div>
 
-		<div id="aboutus" class="row next-chapter">
-			<div class="col-xs-12 content coloured" style="width: 100%;">
-				<h2>&Uuml;BER UNS</h2>
+		<div id="zusaetzlich" class="row next-chapter">
+			<div class="col-xs-12 content coloured space-after">
+				<h2>WIR BIETEN ZUS&Auml;TZLICH</h2>
 			</div>
 			<div class="col-xs-12 content" style="width: 100%;">
 				<ul>
-					<li>Ferienwohnung &bdquo;Silvretta&rdquo; f&uuml;r 4-5
-						Personen</li>
-					<li>unser Haus wird umweltfreundlich mit Holz beheizt</li>
-					<li>gen&uuml;gend Parkpl&auml;tze vor dem Haus</li>
-					<li>Gratis WLAN-Zugang</li>
-					<li>1,7 km nach Galt&uuml;r zum Schwimmbad und ins Ortszentrum
-						mit vielen <a
-						href="http://www.galtuer.com/de/events-kulinarik/kulinarik/gastronomie"
-						target="_blank">Restaurants und Shops</a>
+					<li>Einen Br&ouml;tchenservice, d.h. auf Wunsch wird frisches
+						Geb&auml;ck aus der <a href="https://www.baeckerei-kurz.at/de"
+						target="_blank">B&auml;ckerei Kurz</a> morgens direkt zur
+						Wohnungst&uuml;r geliefert
 					</li>
-					<li>7,8 km nach Ischgl ins Ortszentrum mit vielen <a
-						href="http://www.ischgl.com/de/enjoy" target="_blank">Restaurants
-							und Shops</a></li>
+					<li>Behagliche W&auml;rme durch eine umweltfreundliche
+						Holzheizung im ganzen Haus</li>
+					<li>Gen&uuml;gend Parkpl&auml;tze vor dem Haus</li>
 					<li>Haustiere sind bei uns leider nicht erlaubt</li>
+					<li>Schikeller mit Schuhst&auml;nder und Wachsm&ouml;glichkeit</li>
+					<li>Direkt an der Bushaltestelle</li>
+					<li>Gratis WLAN-Zugang</li>
 				</ul>
 				Weitere n&uuml;tzliche Links:
 				<ul>
+					<li><a
+						href="http://www.galtuer.com/de/events-kulinarik/kulinarik/gastronomie"
+						target="_blank">Restaurants und Shops</a> in <a
+						href="https://www.galtuer.com/de" target="_blank">Galt&uuml;r</a>
+					</li>
+					<li><a href="http://www.ischgl.com/de/enjoy" target="_blank">Restaurants
+							und Shops</a> in <a href="https://www.ischgl.com/de" target="_blank">Ischgl</a>
+					</li>
 					<%
 						if (!isSummer) {
 					%>
@@ -483,6 +589,8 @@
 					<li>Lebensmittelladen <a
 						href="http://www.galtuer.com/de/service/info-a-z/m-preis-galtuer_az76865"
 						target="_blank">M-Preis</a></li>
+					<li>Arztpraxis und Hausapotheke <a
+						href="https://arzt-galtuer.at/" target="_blank">Dr. Lechner</a></li>
 					<li><a
 						href="http://www.galtuer.com/de/aktiv/ski-winter/serviceangebot/skibus"
 						target="_blank">Busfahrplan</a></li>
@@ -490,43 +598,71 @@
 						target="_blank">Wetter</a></li>
 				</ul>
 			</div>
+
+			<div class="col-xs-12 col-lg-12 content secfont"
+				style="text-align: center;">
+				Alles gefunden? Dann freuen wir uns auf Ihre Buchung! <i
+					class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+			</div>
 		</div>
+
 		<div id="sport" class="row next-chapter">
-			<div class="col-xs-12 col-sm-6">
+			<div class="col-xs-12 col-md-6">
 				<div class="col-xs-12 content coloured">
 					<h2>WINTER</h2>
 				</div>
 				<div class="col-xs-12 content">
 					<ul>
-						<li>ideal zwischen den beiden Schigebieten Ischgl und
-							Galt&uuml;r gelegen</li>
-						<li>direkt an der Schibushaltestelle nach Galt&uuml;r-Wirl
-							und nach Ischgl</li>
-						<li>Langlaufloipen und Winterwanderwege f&uuml;hren direkt am
-							Haus vorbei</li>
-						<li>Nachtschilauf</li>
-						<li>Schikeller mit Schuhst&auml;nder und
-							Wachsm&ouml;glichkeit</li>
-						<li>Schi, Snowboard und Zubehör ausleihen online über <a
-							href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>
-						<li>Schi- und Snowboardunterricht buchen online über <a
+						<li>Ideal zwischen den beiden Schigebieten <a
+							href="https://www.ischgl.com/de/Active/Active-Winter/Skifahren"
+							target="_blank">Ischgl (Silvretta Arena)</a> und <a
+							href="https://www.galtuer.com/de/Active/Active-Winter/Skifahren-in-Galtuer"
+							target="_blank">Galt&uuml;r (Silvapark)</a> gelegen
+						</li>
+						<li><a
+							href="https://www.galtuer.com/de/Active/Active-Winter/Abseits-der-Piste/Langlaufen"
+							target="_blank">Langlaufenloipen</a> und Winterwanderwege
+							f&uuml;hren direkt am Haus vorbei</li>
+						<li><a
+							href="https://www.galtuer.com/de/Active/Active-Winter/Pisten-Anlagen/Nachtskilauf"
+							target="_blank">Nachtschilauf</a></li>
+						<li>Schi, Snowboard und Zubeh&ouml;r ausleihen online
+							&uuml;ber <a href="https://www.mogasi.com/?partner=114"
+							target="_blank">Mogasi</a>
+						</li>
+						<li>Schi- und Snowboardunterricht buchen online &uuml;ber <a
 							href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>
 					</ul>
 					<iframe src="https://www.youtube.com/embed/gvMfpnnuOyc"
 						width="100%" height="325px" allowfullscreen></iframe>
 				</div>
 			</div>
-			<div class="col-xs-12 col-sm-6 ">
+			<div class="col-xs-12 col-md-6 ">
 				<div class="col-xs-12 content coloured">
 					<h2>SOMMER</h2>
 				</div>
 				<div class="col-xs-12 content">
 					<ul>
-						<li>Wandergebiet Silvretta- und Verwallgruppe</li>
-						<li>viele H&uuml;tten und Almen in der Umgebung</li>
-						<li>Mountainbikerouten, Klettersteig, Bouldern, u.v.m.</li>
-						<li>kleiner Weiher &bdquo;Stafale&rdquo; mit Grill- und
-							Badem&ouml;glichkeit</li>
+						<li><a
+							href="https://www.galtuer.com/de/Active/Active-Summer/Wandern"
+							target="_blank">Bergtouren und Wanderungen</a> in der Silvretta-
+							und Verwallgruppe</li>
+						<li>Viele H&uuml;tten und Almen in der Umgebung</li>
+						<li><a
+							href="https://www.galtuer.com/de/Active/Active-Summer/Biken/Bike-Panorama-Touren/Touren"
+							, target="_blank">Mountainbikerouten</a>, <a
+							href="https://www.galtuer.com/de/Active/Active-Summer/Klettern-Bouldern/Klettersteige"
+							target="_blank">Klettersteig</a>, <a
+							href="https://www.galtuer.com/de/Active/Active-Summer/Klettern-Bouldern"
+							target="_blank">Bouldern</a>, u.v.m.</li>
+						<li><a
+							href="https://www.galtuer.com/de/Active/Action-in-Galtuer/Paragleiten-Drachenfliegen"
+							target="_blank">Paragliding</a></li>
+						<li>Kleiner Weiher <a
+							href="https://www.galtuer.com/de/More/Service/Galtuer-A-Z/Stafali-Weiher_isd_173873"
+							target="_blank">&bdquo;Stafali&rdquo;</a> mit Grill- und
+							Badem&ouml;glichkeit
+						</li>
 						<li>Auch heuer gibt es wieder die &bdquo;Silvretta card All
 							Inclusive&rdquo;! <a
 							href="http://www.galtuer.com/de/aktiv/wandern-bergsport/silvretta-card-all-inclusive"
@@ -538,7 +674,8 @@
 				</div>
 			</div>
 		</div>
-		<div id="booking" class="row next-chapter">
+
+		<div id="buchung" class="row next-chapter">
 			<div class="col-xs-12 content coloured">
 				<h2>BUCHUNG</h2>
 			</div>
@@ -556,14 +693,18 @@
 					src="https://www.galtuer.com/de/galtuer/ferienwohnung-appartement/sonnenkogel_affdr68075"
 					width="100%" height="750px" style="border: none"></iframe>
 			</div>
+			<div class="col-xs-12 col-lg-12 content secfont"
+				style="text-align: center;">
+				Probleme bei der Buchung? Senden Sie uns einfach eine E-mail! <i
+					class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+			</div>
 		</div>
 
-		<div id="beekeeping" class="row next-chapter space-after">
+		<div id="imkerei" class="row next-chapter space-after">
 			<div class="col-xs-12 content coloured">
 				<h2>UNSERE IMKEREI</h2>
 			</div>
-			<div class="col-xs-2"></div>
-			<div class="col-xs-8 content">
+			<div class="col-xs-12 content">
 				<h3>Bienenstand</h3>
 				<p>Unser Bienenstand liegt am Waldrand ca. hundert Meter
 					oberhalb des Parkplatzes zur Friedrichshafnerh&uuml;tte. Er bietet
@@ -584,6 +725,10 @@
 					unseres Vereins besuchen: <a href="imkerverein-ischgl.com"
 						target="_blank">imkerverein-ischgl.com</a>
 				</p>
+				<div class="secfont" style="text-align: right;">
+					Lust auf Honig bekommen? Direkt bei uns im Haus erh&auml;ltlich! <i
+						class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+				</div>
 			</div>
 		</div>
 		<div class="row">
@@ -626,17 +771,18 @@
 			</div>
 		</div>
 
-		<div id="footer" class="row content coloured">
-			<div class="hidden-xs col-sm-1"></div>
-			<div class="col-xs-6 col-sm-2">
-				<a href="/de/impressum">Impressum</a>
-			</div>
-			<div class="col-xs-6 col-sm-3">Tschafein 102a, A-6563
-				Galt&uuml;r</div>
-			<div class="col-xs-6 col-sm-3">Telefon: +43 (0) 5443 8285</div>
-			<div class="col-xs-6 col-sm-3">
-				E-Mail: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
-			</div>
+	</div>
+
+	<div id="footer" class="row content coloured">
+		<div class="hidden-xs col-sm-1"></div>
+		<div class="col-xs-6 col-sm-2">
+			<a href="/de/impressum">Impressum</a>
+		</div>
+		<div class="col-xs-6 col-sm-3">Tschafein 102a, A-6563
+			Galt&uuml;r</div>
+		<div class="col-xs-6 col-sm-3">Telefon: +43 (0) 5443 8285</div>
+		<div class="col-xs-6 col-sm-3">
+			E-Mail: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
 		</div>
 	</div>
 </body>

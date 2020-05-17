@@ -114,11 +114,16 @@
 		</div>
 		<div class="collapse navbar-collapse" id="myNavbar">
 			<ul class="nav navbar-nav">
-				<li><a href="#apartment">Apartment &bdquo;Silvretta&rdquo;</a></li>
-				<li><a href="#aboutus">About us</a></li>
-				<li><a href="#sport">Sport</a></li>
-				<li><a href="#booking">Booking</a></li>
-				<li><a href="#beekeeping">Beekeeping</a></li>
+				<li><a data-toggle="collapse" data-target=".navbar-collapse"
+					href="#apartment">Apartment &bdquo;Silvretta&rdquo;</a></li>
+				<li><a data-toggle="collapse" data-target=".navbar-collapse"
+					href="#aboutus">About us</a></li>
+				<li><a data-toggle="collapse" data-target=".navbar-collapse"
+					href="#sport">Sport</a></li>
+				<li><a data-toggle="collapse" data-target=".navbar-collapse"
+					href="#booking">Booking</a></li>
+				<li><a data-toggle="collapse" data-target=".navbar-collapse"
+					href="#beekeeping">Beekeeping</a></li>
 			</ul>
 		</div>
 	</div>
@@ -137,7 +142,7 @@
 				<table class="center">
 					<tr>
 						<td><a href="http://www.ischgl.com/" target="_blank"><img
-								alt="ischgl" src="../pic/ischgl.png" /></a></td>
+								alt="ischgl" src="../pic/ischgl.svg" /></a></td>
 					</tr>
 					<tr>
 						<td><br /></td>
@@ -210,7 +215,7 @@
 				<table>
 					<tr>
 						<td><a href="http://www.galtuer.com/" target="_blank"><img
-								alt="galtuer" src="../pic/galtuer.png" /></a></td>
+								alt="galtuer" src="../pic/galtuer.svg" /></a></td>
 					</tr>
 					<tr>
 						<td><br /></td>
@@ -465,7 +470,7 @@
 					<%
 						if (!isSummer) {
 					%>
-					<li>Skipass Calculator  <a
+					<li>Skipass Calculator <a
 						href="https://www.galtuer.com/en/Booking/Buy-ski-tickets-online"
 						target="_blank">Galt&uuml;r</a></li>
 					<li>Skipass Calculator <a
@@ -558,8 +563,7 @@
 			<div class="col-xs-12 content coloured">
 				<h2>OUR BEEKEEPING</h2>
 			</div>
-			<div class="col-xs-2"></div>
-			<div class="col-xs-8 content">
+			<div class="col-xs-12 content">
 				<h3>Apiary</h3>
 				<p>Our apiary is located at the edge of a wood about 100 meter
 					from the parking area to the Friedrichshafnerhütte. It contains up
@@ -619,18 +623,18 @@
 				</a>
 			</div>
 		</div>
-
-		<div id="footer" class="row content coloured">
-			<div class="hidden-xs col-sm-1"></div>
-			<div class="col-xs-6 col-sm-2">
-				<a href="/en/imprint">Imprint</a>
-			</div>
-			<div class="col-xs-6 col-sm-3">Tschafein 102a, A-6563
-				Galt&uuml;r</div>
-			<div class="col-xs-6 col-sm-3">Phone: +43 (0) 5443 8285</div>
-			<div class="col-xs-6 col-sm-3">
-				Email: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
-			</div>
+	</div>
+	
+	<div id="footer" class="row content coloured">
+		<div class="hidden-xs col-sm-1"></div>
+		<div class="col-xs-6 col-sm-2">
+			<a href="/en/imprint">Imprint</a>
+		</div>
+		<div class="col-xs-6 col-sm-3">Tschafein 102a, A-6563
+			Galt&uuml;r</div>
+		<div class="col-xs-6 col-sm-3">Phone: +43 (0) 5443 8285</div>
+		<div class="col-xs-6 col-sm-3">
+			Email: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
 		</div>
 	</div>
 
