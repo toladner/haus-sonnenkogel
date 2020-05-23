@@ -266,7 +266,7 @@
 
 		<div class="row">
 			<div class="col-xs-12 col-lg-12 content secfont">
-				<h2>Ein herzliches &bdquo;Gr&uuml;ss Gott&rdquo; im Haus
+				<h2>Ein herzliches &bdquo;Gr&uuml;ss Gott!&rdquo; im Haus
 					Sonnenkogel!</h2>
 			</div>
 			<div class="col-xs-12 col-md-8 content" style="width: 100%;">
@@ -278,7 +278,7 @@
 				<p>
 					Durch die ausgezeichnete Lage sind wir der perfekte Ausgangspunkt
 					f&uuml;r <a
-						href="https://www.galtuer.com/de/Active/Active-Summer/Biken/Bike-Panorama-Touren/Touren"
+						href="https://www.galtuer.com/de/Active/Active-Summer/Biken"
 						, target="_blank">Radtouren</a> (Radweg direkt beim Haus), <a
 						href="https://www.galtuer.com/de/Active/Active-Summer/Wandern"
 						target="_blank">Bergtouren, Wanderungen</a>, <a
@@ -468,7 +468,8 @@
 					<li>Im zweiten Stock mit teilweiser leichter
 						Dachschr&auml;gung</li>
 					<li>Behagliche W&auml;rme in der Wohnung</li>
-					<li>Preis auf Anfrage!</li>
+					<li>Preis auf Anfrage! (<a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>)
+					</li>
 				</ul>
 			</div>
 			<div class="col-xs-2 hidden-sm hidden-md hidden-lg"></div>
