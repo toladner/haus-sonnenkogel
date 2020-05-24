@@ -1,7 +1,30 @@
+html {
+	scroll-behavior: smooth;
+}
+
 body {
 	padding: 0px;
 	font-family: 'Raleway', sans-serif;
 	font-size: medium;
+	color: black;
+	background-color: #f1f1f1;
+	background-image: url("./pic/background.png");
+}
+
+.container {
+	background-color: #f1f1f1;
+}
+
+.row {
+	margin: 0px;
+}
+
+.coloured {
+	cursor: -webkit-grab; cursor: grab;
+}
+
+.secfont {
+	font-family: 'Permanent Marker', cursive;
 }
 
 h1, h2, h3 {
@@ -34,15 +57,28 @@ img {
 }
 
 .language {
-	width: 40px;
+	width: 30px;
 }
 
 .content .language img {
 	width: 100%;
 }
 
+.image {
+	height: 100px;
+}
+
 #relative .coloured img {
 	width: 100%;
+}
+
+img::selection {
+    background: #ececec;
+}
+
+input::selection {
+    background: #1976D2;
+    color: #ececec;
 }
 
 .small {
@@ -67,4 +103,8 @@ img {
 
 .space-after {
 	margin-bottom: 25px;
+}
+
+.space-before {
+	margin-top: 25px;
 }

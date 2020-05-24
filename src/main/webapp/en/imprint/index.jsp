@@ -138,7 +138,7 @@
 			<h3>Photos</h3>
 			<table>
 				<tr>
-					<td>Haus Sonnenkogel, TVB Paznaun-Ischgl, Glyphicons, Google</td>
+					<td>Haus Sonnenkogel, TVB Paznaun-Ischgl, Glyphicons, Font Awesome, Google</td>
 				</tr>
 			</table>
 			<br />

@@ -1,7 +1,4 @@
-body {
-	color: black;
-	background-color: #f1f1f1;
-}
+
 
 .coloured {
 	background-color: #0375B4;
@@ -38,8 +35,13 @@ a:HOVER {
 	color: white;
 }
 
-<!--
-START BOOTSTRAP NAVBAR -->#custom-bootstrap-menu.navbar-default .navbar-brand
+::selection {
+    background: #0375B4;
+    color: white;
+}
+
+
+#custom-bootstrap-menu.navbar-default .navbar-brand
 	{
 	color: rgba(255, 255, 255, 1);
 }
@@ -81,17 +83,3 @@ START BOOTSTRAP NAVBAR -->#custom-bootstrap-menu.navbar-default .navbar-brand
 	#custom-bootstrap-menu.navbar-default .navbar-toggle:focus .icon-bar {
 	background-color: #0375b4;
 }
-<!--
-END
-
- 
-
-BOOTSTRAP
-
- 
-
-NAVBAR
-
- 
-
--->
