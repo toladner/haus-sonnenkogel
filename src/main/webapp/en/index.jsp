@@ -498,6 +498,7 @@
 				<li data-target="" data-slide-to="6"></li>
 				<li data-target="" data-slide-to="7"></li>
 				<li data-target="" data-slide-to="8"></li>
+				<li data-target="" data-slide-to="9"></li>
 			</ol>
 
 			<!-- Wrapper for slides -->
@@ -529,6 +530,9 @@
 				</div>
 				<div class="item">
 					<img src="/pic/flat/9.jpg" alt="Ferienwohnung">
+				</div>
+				<div class="item">
+					<img src="/pic/flat/10.jpg" alt="Ferienwohnung">
 				</div>
 			</div>
 
