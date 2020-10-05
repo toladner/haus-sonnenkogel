@@ -35,32 +35,6 @@
 	rel="stylesheet">
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
 
-<script>
-<!-- Google Analytics -->
-	(function(i, s, o, g, r, a, m) {
-		i['GoogleAnalyticsObject'] = r;
-		i[r] = i[r] || function() {
-			(i[r].q = i[r].q || []).push(arguments)
-		}, i[r].l = 1 * new Date();
-		a = s.createElement(o), m = s.getElementsByTagName(o)[0];
-		a.async = 1;
-		a.src = g;
-		m.parentNode.insertBefore(a, m)
-	})(window, document, 'script', '//www.google-analytics.com/analytics.js',
-			'ga');
-
-	ga('create', 'UA-74042287-1', 'auto');
-	ga('send', 'pageview');
-</script>
-<script async
-	src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-<script>
-	(adsbygoogle = window.adsbygoogle || []).push({
-		google_ad_client : "ca-pub-1671841631335896",
-		enable_page_level_ads : true
-	});
-</script>
-
 <!-- META TAGS -->
 <meta property="og:title" content="Haus Sonnenkogel" />
 <meta property="og:url"
@@ -466,7 +440,7 @@
 						Duscht&uuml;cher</li>
 					<li>Gratis WLAN-Zugang</li>
 					<li>Im zweiten Stock mit teilweiser leichter
-						Dachschr&auml;gung</li>
+						Dachschr&auml;ge</li>
 					<li>Behagliche W&auml;rme in der Wohnung</li>
 					<li>Preis auf Anfrage! (<a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>)
 					</li>

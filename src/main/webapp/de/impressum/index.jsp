@@ -27,23 +27,6 @@
 <link href="https://fonts.googleapis.com/css?family=Raleway"
 	rel="stylesheet">
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
-<script>
-<!-- Google Analytics -->
-	(function(i, s, o, g, r, a, m) {
-		i['GoogleAnalyticsObject'] = r;
-		i[r] = i[r] || function() {
-			(i[r].q = i[r].q || []).push(arguments)
-		}, i[r].l = 1 * new Date();
-		a = s.createElement(o), m = s.getElementsByTagName(o)[0];
-		a.async = 1;
-		a.src = g;
-		m.parentNode.insertBefore(a, m)
-	})(window, document, 'script', '//www.google-analytics.com/analytics.js',
-			'ga');
-
-	ga('create', 'UA-74042287-1', 'auto');
-	ga('send', 'pageview');
-</script>
 <meta name="description"
 	content="In der Ferienwohnung Haus Sonnenkogel finden Sie eine Unterkunft f&uuml;r 4-5 Personen in Galt&uuml;r. Die Ferienwohnung ist direkt an der Bushaltestelle zum Schigebiet in Galt&uuml;r Wirl und zum Schigebiet Ischgl. Somit ist die Wohnung in guter Lage um zu allen Aktivit&auml;ten in Galt&uuml;r und Ischgl im Sommer (Wandern, Klettern, Mountainbike etc.), wie auch im Winter (Schifahren, Langlaufen / Loipe, Eis laufen etc.) zu gelangen.">
 <link rel="shortcut icon" type="image/x-icon" href="../../pic/sun.ico" />
@@ -139,39 +122,6 @@
 			<table>
 				<tr>
 					<td>Haus Sonnenkogel, TVB Paznaun-Ischgl, Glyphicons, Font Awesome Google</td>
-				</tr>
-			</table>
-			<br />
-
-			<h3>Google Analytics Datenschutz Hinweis</h3>
-			<table>
-				<tr>
-					<td>Diese Website benutzt Google Analytics, einen
-						Webanalysedienst der Google Inc. (&bdquo;Google&rdquo;). Google
-						Analytics verwendet sog. &bdquo;Cookies&rdquo;, Textdateien, die
-						auf Ihrem Computer gespeichert werden und die eine Analyse der
-						Benutzung der Website durch Sie erm&ouml;glichen. Die durch den Cookie
-						erzeugten Informationen &uuml;ber Ihre Benutzung dieser Website
-						(einschließlich Ihrer IP-Adresse) wird an einen Server von Google
-						in den USA &uuml;bertragen und dort gespeichert. Google wird diese
-						Informationen benutzen, um Ihre Nutzung der Website auszuwerten,
-						um Reports &uuml;ber die Websiteaktivit&auml;ten f&uuml;r die Websitebetreiber
-						zusammenzustellen und um weitere mit der Websitenutzung und der
-						Internetnutzung verbundene Dienstleistungen zu erbringen. Auch
-						wird Google diese Informationen gegebenenfalls an Dritte
-						&uuml;bertragen, sofern dies gesetzlich vorgeschrieben oder soweit
-						Dritte diese Daten im Auftrag von Google verarbeiten. Google wird
-						in keinem Fall Ihre IP-Adresse mit anderen Daten von Google in
-						Verbindung bringen. Sie k&ouml;nnen die Installation der Cookies durch
-						eine entsprechende Einstellung Ihrer Browser Software verhindern;
-						wir weisen Sie jedoch darauf hin, dass Sie in diesem Fall
-						gegebenenfalls nicht s&auml;mtliche Funktionen dieser Website
-						vollumf&auml;nglich nutzen k&ouml;nnen. Durch die Nutzung dieser Website
-						erkl&auml;ren Sie sich mit der Bearbeitung der &uuml;ber Sie erhobenen Daten
-						durch Google in der zuvor beschriebenen Art und Weise und zu dem
-						zuvor benannten Zweck einverstanden. Mehr Infomationen finden Sie
-						<a href="https://www.google.com/analytics/" target="_blank">hier</a>.
-					</td>
 				</tr>
 			</table>
 			<br />
