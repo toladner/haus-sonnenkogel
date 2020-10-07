@@ -121,7 +121,8 @@
 			<h3>Photos</h3>
 			<table>
 				<tr>
-					<td>Haus Sonnenkogel, TVB Paznaun-Ischgl, Glyphicons, Font Awesome, Google</td>
+					<td>Haus Sonnenkogel, TVB Paznaun-Ischgl, Glyphicons, Font
+						Awesome, Google</td>
 				</tr>
 			</table>
 			<br />
@@ -146,6 +147,20 @@
 				</tr>
 			</table>
 			<br />
+
+			<h3>Third Party Cookies</h3>
+			<table>
+				<tr>
+					<td>This website does not use any own cookies. Embedded
+						websites might use cookies, though. See their website for more
+						information: <a href="https://youtube.com">Youtube</a>, <a
+						href="https://galtuer.com">galtuer.com</a>, <a
+						href="https://www.google.com/maps">Google Maps</a>.
+					</td>
+				</tr>
+			</table>
+			<br />
+
 
 			<h3>Design and programming</h3>
 			<table>

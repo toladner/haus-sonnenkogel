@@ -82,8 +82,8 @@
 			</table>
 
 			<p>Unsere Homepage ist mit Seiten anderer Anbietern verlinkt. Sie
-				folgen diesen Links auf eigene Gefahr. F&uuml;r den Inhalt der verlinkten
-				Seiten &uuml;bernehmen wir keine Haftung.</p>
+				folgen diesen Links auf eigene Gefahr. F&uuml;r den Inhalt der
+				verlinkten Seiten &uuml;bernehmen wir keine Haftung.</p>
 
 			<h3>Unternehmensgegenstand</h3>
 			<table>
@@ -121,7 +121,8 @@
 			<h3>Fotos</h3>
 			<table>
 				<tr>
-					<td>Haus Sonnenkogel, TVB Paznaun-Ischgl, Glyphicons, Font Awesome Google</td>
+					<td>Haus Sonnenkogel, TVB Paznaun-Ischgl, Glyphicons, Font
+						Awesome Google</td>
 				</tr>
 			</table>
 			<br />
@@ -137,13 +138,28 @@
 						Informationen (insbesondere Datum und Uhrzeit des Website-Aufrufs
 						und sonstige browserbezogene Informationen) des Nutzers auf der
 						Website. Wenn der Nutzer den Facebook &bdquo;Like-Button&rdquo;
-						anklickt, w&auml;hrend der Nutzer in seinem Facebook-Account eingeloggt
-						ist, ist es Facebook weiters m&ouml;glich, den Besuch auf der Website
-						dem Profil des Nutzers zuzuordnen. Weitergehende Informationen
-						finden Sie <a href="http://www.facebook.com/help/186325668085084"
-						target="_blank">hier</a>. Mit Besuch der Website erkl&auml;ren Sie sich
-						mit einer derartigen Verwendung Ihrer Nutzer-Informationen
+						anklickt, w&auml;hrend der Nutzer in seinem Facebook-Account
+						eingeloggt ist, ist es Facebook weiters m&ouml;glich, den Besuch
+						auf der Website dem Profil des Nutzers zuzuordnen. Weitergehende
+						Informationen finden Sie <a
+						href="http://www.facebook.com/help/186325668085084"
+						target="_blank">hier</a>. Mit Besuch der Website erkl&auml;ren Sie
+						sich mit einer derartigen Verwendung Ihrer Nutzer-Informationen
 						ausdr&uuml;cklich einverstanden.
+					</td>
+				</tr>
+			</table>
+			<br />
+
+			<h3>Third Party Cookies</h3>
+			<table>
+				<tr>
+					<td>Die Webseite benutzt keine eigenen Cookies. Eingebundene
+						Webseiten k&ouml;nnen jedoch Cookies verwenden. Besuchen Sie die
+						jeweilige Webseite f&uuml;r mehr Informationen: <a
+						href="https://youtube.com">Youtube</a>, <a
+						href="https://galtuer.com">galtuer.com</a>, <a
+						href="https://www.google.com/maps">Google Maps</a>.
 					</td>
 				</tr>
 			</table>
@@ -168,8 +184,8 @@
 
 			<p>
 				Das Impressum ist die Offenlegungspflicht der Verantwortlichkeiten
-				nach dem Mediengesetz (MedG). Die Quelle f&uuml;r das Impressum f&uuml;r
-				kleine Websites und Newsletter finden sie <a
+				nach dem Mediengesetz (MedG). Die Quelle f&uuml;r das Impressum
+				f&uuml;r kleine Websites und Newsletter finden sie <a
 					href="https://www.wko.at/Content.Node/branchen/oe/sparte_iuc/Werbung-und-Marktkommunikation/Fragen_zum_Impressum.html"
 					target="_blank"> hier</a>.
 			<p />

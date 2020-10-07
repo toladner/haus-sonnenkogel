@@ -102,6 +102,8 @@
 				<li><a data-toggle="collapse" data-target=".navbar-collapse"
 					href="#booking">Booking</a></li>
 				<li><a data-toggle="collapse" data-target=".navbar-collapse"
+					href="#map">Map</a></li>
+				<li><a data-toggle="collapse" data-target=".navbar-collapse"
 					href="#beekeeping">Beekeeping</a></li>
 			</ul>
 		</div>
@@ -448,7 +450,7 @@
 			<div class="col-xs-8 col-sm-4">
 				<img alt="layout" src="/pic/flat/layout.jpg" />
 			</div>
-			
+
 			<div class="col-xs-12 col-lg-12 content secfont"
 				style="text-align: center;">
 				Any other questions? Just ask! <i class="fa fa-heart"
@@ -574,11 +576,11 @@
 						target="_blank">Weather</a></li>
 				</ul>
 			</div>
-			
+
 			<div class="col-xs-12 col-lg-12 content secfont"
 				style="text-align: center;">
-				All information found? Then we are looking forward to your booking! <i
-					class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+				All information found? Then we are looking forward to your booking!
+				<i class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
 			</div>
 		</div>
 		<div id="sport" class="row next-chapter">
@@ -629,10 +631,11 @@
 						target="_blank">via Ferrata</a>, <a
 							href="https://www.galtuer.com/en/Active/Active-Summer/Climbing-bouldering/Boulder-sections"
 							target="_blank">bouldering</a> and much more!</li>
-						<li>Small pond  <a
+						<li>Small pond <a
 							href="https://www.galtuer.com/en/More/Service/Galtuer-A-Z/Stafali-Weiher_isd_173873"
 							target="_blank">&bdquo;Stafali&rdquo;</a> with three barbecue
-							places and swimming opportunity</li>
+							places and swimming opportunity
+						</li>
 						<li>The &bdquo;Silvretta card All-Inclusive&rdquo; is again
 							available this year! <a
 							href="https://www.galtuer.com/en/Active/Active-Summer/Silvretta-Card-all-inclusive"
@@ -663,8 +666,20 @@
 			</div>
 			<div class="col-xs-12 col-lg-12 content secfont"
 				style="text-align: center;">
-				Having problems with the booking? Just send us an email!  <i
+				Having problems with the booking? Just send us an email! <i
 					class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+			</div>
+		</div>
+
+		<div id="map" class="row next-chapter">
+			<div class="col-xs-12 content coloured">
+				<h2>Map</h2>
+			</div>
+			<div class="col-xs-12 content">
+				<iframe
+					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk"
+					width="100%" height="450" frameborder="0" style="border: 0;"
+					allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
 			</div>
 		</div>
 
@@ -691,7 +706,7 @@
 					For more information make sure to check out the website of our
 					society: <a href="imkerverein-ischgl.com" target="_blank">imkerverein-ischgl.com</a>
 				</p>
-				
+
 				<div class="secfont" style="text-align: right;">
 					Wanting some? You can get a glass of honey directly at our house! <i
 						class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>

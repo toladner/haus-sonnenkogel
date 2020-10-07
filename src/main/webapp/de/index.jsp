@@ -104,6 +104,8 @@
 				<li><a data-toggle="collapse" data-target=".navbar-collapse"
 					href="#buchung">Buchung</a></li>
 				<li><a data-toggle="collapse" data-target=".navbar-collapse"
+					href="#karte">Karte</a></li>
+				<li><a data-toggle="collapse" data-target=".navbar-collapse"
 					href="#imkerei">Imkerei</a></li>
 			</ul>
 		</div>
@@ -220,7 +222,8 @@
 						<tr>
 							<td colspan="3"><i class="fa fa-facebook-official"
 								aria-hidden="true" style="color: #4267b2"></i> <b>Facebook:</b>
-								<a href="https://www.facebook.com/haussonnenkogel" target="_blank">facebook.com/haussonnenkogel</a></td>
+								<a href="https://www.facebook.com/haussonnenkogel"
+								target="_blank">facebook.com/haussonnenkogel</a></td>
 						</tr>
 						<tr>
 							<td colspan="3"><iframe
@@ -439,8 +442,7 @@
 					<li>Bettw&auml;sche, F&ouml;n, Geschirr-, Hand- und
 						Duscht&uuml;cher</li>
 					<li>Gratis WLAN-Zugang</li>
-					<li>Im zweiten Stock mit teilweiser leichter
-						Dachschr&auml;ge</li>
+					<li>Im zweiten Stock mit teilweiser leichter Dachschr&auml;ge</li>
 					<li>Behagliche W&auml;rme in der Wohnung</li>
 					<li>Preis auf Anfrage! (<a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>)
 					</li>
@@ -676,6 +678,18 @@
 				style="text-align: center;">
 				Probleme bei der Buchung? Senden Sie uns einfach eine E-mail! <i
 					class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+			</div>
+		</div>
+
+		<div id="karte" class="row next-chapter">
+			<div class="col-xs-12 content coloured">
+				<h2>Karte</h2>
+			</div>
+			<div class="col-xs-12 content">
+				<iframe
+					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk"
+					width="100%" height="450" frameborder="0" style="border: 0;"
+					allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
 			</div>
 		</div>
 
