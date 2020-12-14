@@ -220,10 +220,16 @@
 									108 429 74</a></td>
 						</tr>
 						<tr>
+							<td colspan="3"><i class="fa fa-instagram"
+								aria-hidden="true" style="color: #833AB4"></i> <b>Instagram:</b>
+								<a href="https://www.instagram.com/haussonnenkogel"
+								target="_blank">@haussonnenkogel</a></td>
+						</tr>
+						<tr>
 							<td colspan="3"><i class="fa fa-facebook-official"
-								aria-hidden="true" style="color: #4267b2"></i> <b>Facebook:</b>
+								aria-hidden="true" style="color: #4267b2"></i>
 								<a href="https://www.facebook.com/haussonnenkogel"
-								target="_blank">facebook.com/haussonnenkogel</a></td>
+								target="_blank">facebook.com/haussonnenkogel/</a></td>
 						</tr>
 						<tr>
 							<td colspan="3"><iframe
