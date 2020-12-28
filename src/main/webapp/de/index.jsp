@@ -230,7 +230,7 @@
 								rel="noreferrer">facebook.com/haussonnenkogel/</a></td>
 						</tr>
 						<tr>
-							<td colspan="3"><iframe
+							<td colspan="3"><iframe title="Facebook Like Button"
 									src="https://www.facebook.com/plugins/like.php?href=https%3A%2F%2Fwww.facebook.com%2Fhaussonnenkogel%2F&width=450&layout=standard&action=like&show_faces=true&share=true&height=80&appId"
 									width="100%" height="55px"
 									style="border: none; overflow: hidden" scrolling="no"
@@ -627,8 +627,9 @@
 							href="https://www.mogasi.com/?partner=114" target="_blank"
 							rel="noreferrer">Mogasi</a></li>
 					</ul>
-					<iframe src="https://www.youtube.com/embed/gvMfpnnuOyc"
-						width="100%" height="325px" allowfullscreen></iframe>
+					<iframe title="Youtube Winter Video"
+						src="https://www.youtube.com/embed/gvMfpnnuOyc" width="100%"
+						height="325px" allowfullscreen></iframe>
 				</div>
 			</div>
 			<div class="col-xs-12 col-md-6 ">
@@ -663,8 +664,9 @@
 							target="_blank" rel="noreferrer">Mehr Informationen hier.</a>
 						</li>
 					</ul>
-					<iframe src="https://www.youtube.com/embed/-QpLIy9JouA"
-						width="100%" height="325px" allowfullscreen></iframe>
+					<iframe title="Youtube Summer Video"
+						src="https://www.youtube.com/embed/-QpLIy9JouA" width="100%"
+						height="325px" allowfullscreen></iframe>
 				</div>
 			</div>
 		</div>
@@ -683,7 +685,7 @@
 					&ouml;sterreichischen Gesch&auml;ftsbedingungen der Hotellerie</a>.
 			</div>
 			<div class="col-xs-12 content">
-				<iframe
+				<iframe title="Buchung"
 					src="https://www.galtuer.com/de/galtuer/ferienwohnung-appartement/sonnenkogel_affdr68075"
 					width="100%" height="750px" style="border: none"></iframe>
 			</div>
@@ -699,7 +701,7 @@
 				<h2>Karte</h2>
 			</div>
 			<div class="col-xs-12 content">
-				<iframe
+				<iframe title="Karte"
 					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk"
 					width="100%" height="450" frameborder="0" style="border: 0;"
 					allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
