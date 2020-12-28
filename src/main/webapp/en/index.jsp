@@ -1,4 +1,4 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <!-- START BOOTSTRAP -->
@@ -66,7 +66,9 @@
 <title>Haus Sonnenkogel - Holiday Flat Galtür / Ischgl</title>
 <link rel="stylesheet"
 	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<meta charset="UTF-8">
 </head>
+
 <body data-spy="scroll" data-target=".navbar" data-offset="50">
 	<div id="fb-root"></div>
 	<script>
@@ -83,31 +85,31 @@
 
 	<nav id="custom-bootstrap-menu"
 		class="navbar navbar-default navbar-fixed-top">
-	<div class="container-fluid">
-		<div class="navbar-header">
-			<button type="button" class="navbar-toggle" data-toggle="collapse"
-				data-target="#myNavbar" style="color: white">
-				<span aria-hidden="true" class="glyphicon glyphicon-menu-hamburger"></span>
-			</button>
-			<a class="navbar-brand" href="#">HAUS SONNENKOGEL</a>
+		<div class="container-fluid">
+			<div class="navbar-header">
+				<button type="button" class="navbar-toggle" data-toggle="collapse"
+					data-target="#myNavbar" style="color: white">
+					<span aria-hidden="true" class="glyphicon glyphicon-menu-hamburger"></span>
+				</button>
+				<a class="navbar-brand" href="#">HAUS SONNENKOGEL</a>
+			</div>
+			<div class="collapse navbar-collapse" id="myNavbar">
+				<ul class="nav navbar-nav">
+					<li><a data-toggle="collapse" data-target=".navbar-collapse"
+						href="#apartment">Apartment &bdquo;Silvretta&rdquo;</a></li>
+					<li><a data-toggle="collapse" data-target=".navbar-collapse"
+						href="#additional">Additional</a></li>
+					<li><a data-toggle="collapse" data-target=".navbar-collapse"
+						href="#sport">Sport</a></li>
+					<li><a data-toggle="collapse" data-target=".navbar-collapse"
+						href="#booking">Booking</a></li>
+					<li><a data-toggle="collapse" data-target=".navbar-collapse"
+						href="#map">Map</a></li>
+					<li><a data-toggle="collapse" data-target=".navbar-collapse"
+						href="#beekeeping">Beekeeping</a></li>
+				</ul>
+			</div>
 		</div>
-		<div class="collapse navbar-collapse" id="myNavbar">
-			<ul class="nav navbar-nav">
-				<li><a data-toggle="collapse" data-target=".navbar-collapse"
-					href="#apartment">Apartment &bdquo;Silvretta&rdquo;</a></li>
-				<li><a data-toggle="collapse" data-target=".navbar-collapse"
-					href="#additional">Additional</a></li>
-				<li><a data-toggle="collapse" data-target=".navbar-collapse"
-					href="#sport">Sport</a></li>
-				<li><a data-toggle="collapse" data-target=".navbar-collapse"
-					href="#booking">Booking</a></li>
-				<li><a data-toggle="collapse" data-target=".navbar-collapse"
-					href="#map">Map</a></li>
-				<li><a data-toggle="collapse" data-target=".navbar-collapse"
-					href="#beekeeping">Beekeeping</a></li>
-			</ul>
-		</div>
-	</div>
 	</nav>
 
 	<div class="container">
@@ -123,7 +125,7 @@
 						+++ The &bdquo;Silvretta card All-Inclusive&rdquo; is again
 						available this year! <a
 							href="https://www.galtuer.com/en/Active/Active-Summer/Silvretta-Card-all-inclusive"
-							target="_blank">More information here.</a> +++
+							target="_blank" rel="noreferrer">More information here.</a> +++
 					</marquee>
 				</div>
 			</div>
@@ -221,15 +223,16 @@
 							<td colspan="3"><i class="fa fa-instagram"
 								aria-hidden="true" style="color: #833AB4"></i> <b>Instagram:</b>
 								<a href="https://www.instagram.com/haussonnenkogel"
-								target="_blank">@haussonnenkogel</a></td>
+								target="_blank" rel="noreferrer">@haussonnenkogel</a></td>
 						</tr>
 						<tr>
 							<td colspan="3"><i class="fa fa-facebook-official"
 								aria-hidden="true" style="color: #4267b2"></i> <a
-								href="https://www.facebook.com/haussonnenkogel" target="_blank">facebook.com/haussonnenkogel/</a></td>
+								href="https://www.facebook.com/haussonnenkogel" target="_blank"
+								rel="noreferrer">facebook.com/haussonnenkogel/</a></td>
 						</tr>
 						<tr>
-							<td colspan="3"><iframe
+							<td colspan="3"><iframe title="Facebook Like Button"
 									src="https://www.facebook.com/plugins/like.php?href=https%3A%2F%2Fwww.facebook.com%2Fhaussonnenkogel%2F&width=450&layout=standard&action=like&show_faces=true&share=true&height=80&appId"
 									width="100%" height="55px"
 									style="border: none; overflow: hidden" scrolling="no"
@@ -254,33 +257,36 @@
 				<p>
 					In the hamlet Tschaffein, with a beautiful view at the alpine world
 					lies our house at the entrance of the climatic spa <a
-						href="https://www.galtuer.com/en" target="_blank">Galt&uuml;r</a>.
+						href="https://www.galtuer.com/en" target="_blank" rel="noreferrer">Galt&uuml;r</a>.
 				</p>
 				<p>
 					Due to the excellent location are we the perfect starting point for
 					<a href="https://www.galtuer.com/en/Active/Active-Summer/Biking"
-						, target="_blank">bicycling tours</a> (cycling track directly at
-					the house), <a
+						, target="_blank" rel="noreferrer">bicycling tours</a> (cycling
+					track directly at the house), <a
 						href="https://www.galtuer.com/en/Active/Active-Summer/Hiking"
-						target="_blank">hillwalking, hikes</a>, <a
+						target="_blank" rel="noreferrer">hillwalking, hikes</a>, <a
 						href=https://www.galtuer.com/en/Active/Active-Summer/Climbing-bouldering/Vie-ferrate
 						"
-						target="_blank">via Ferrata</a>, <a
+						target="_blank" rel="noreferrer">via Ferrata</a>, <a
 						href="https://www.galtuer.com/en/Active/Action-in-Galtuer/Paragliding-hang-gliding"
-						target="_blank">paragliding</a>, <a
+						target="_blank" rel="noreferrer">paragliding</a>, <a
 						href="https://www.galtuer.com/de/Active/Active-Winter/Abseits-der-Piste/Langlaufen"
-						target="_blank">cross-country skiing</a> (the cross-country ski
-					track starts next to the house) and <a
+						target="_blank" rel="noreferrer">cross-country skiing</a> (the
+					cross-country ski track starts next to the house) and <a
 						href="https://www.galtuer.com/en/Active/Active-Winter/Off-piste-activities/Cross-country-skiing"
-						target="_blank">skiing</a> in the ski areas <a
+						target="_blank" rel="noreferrer">skiing</a> in the ski areas <a
 						href="https://www.galtuer.com/en/Active/Active-Winter/Skiing-in-Galtuer"
-						target="_blank">Silvapark (Galt&uuml;r-Wirl)</a> and <a
+						target="_blank" rel="noreferrer">Silvapark (Galt&uuml;r-Wirl)</a>
+					and <a
 						href="https://www.ischgl.com/en/Active/Active-Winter/Skiing-in-Ischgl"
-						target="_blank">Silvretta Arena (Ischgl)</a>. The mountain
-					railways in <a href="https://www.galtuer.com/en" target="_blank">Galt&uuml;r</a>
-					are 2 km away, <a href="https://www.ischgl.com/en" target="_blank">Ischgl</a>
-					7 km, <a href="https://www.kappl.com/en" target="_blank">Kappl</a>
-					20 km and <a href="https://www.see.at/en" target="_blank">See</a>
+						target="_blank" rel="noreferrer">Silvretta Arena (Ischgl)</a>. The
+					mountain railways in <a href="https://www.galtuer.com/en"
+						target="_blank" rel="noreferrer">Galt&uuml;r</a> are 2 km away, <a
+						href="https://www.ischgl.com/en" target="_blank" rel="noreferrer">Ischgl</a>
+					7 km, <a href="https://www.kappl.com/en" target="_blank"
+						rel="noreferrer">Kappl</a> 20 km and <a
+						href="https://www.see.at/en" target="_blank" rel="noreferrer">See</a>
 					in the valley &bdquo;Paznaun&rdquo; is about 30 km away. The free
 					ski bus is one minute from the house away.</b>
 				</p>
@@ -301,11 +307,11 @@
 		<div class="row">
 			<div class="hidden-xs col-sm-3 content"></div>
 			<div class="col-xs-6 col-sm-3 content">
-				<a href="http://www.galtuer.com/en" target="_blank"><img
+				<a href="http://www.galtuer.com/en" target="_blank" rel="noreferrer"><img
 					class="image" alt="galtuer" src="../pic/galtuer.svg" /></a>
 			</div>
 			<div class="col-xs-6 col-sm-3 content">
-				<a href="http://www.ischgl.com/en" target="_blank"><img
+				<a href="http://www.ischgl.com/en" target="_blank" rel="noreferrer"><img
 					class="image" alt="ischgl" src="../pic/ischgl.svg" /></a>
 			</div>
 			<div class="hidden-xs col-sm-3 content"></div>
@@ -532,8 +538,8 @@
 			<div class="col-xs-12 content" style="width: 100%;">
 				<ul>
 					<li>Bread service: We deliver fresh bread from the bakery <a
-						href="https://www.baeckerei-kurz.at/de" target="_blank">Bakery
-							Kurz</a> directly to the apartment door.
+						href="https://www.baeckerei-kurz.at/de" target="_blank"
+						rel="noreferrer">Bakery Kurz</a> directly to the apartment door.
 					</li>
 					<li>Comforting heat through a climate-friendly wood heating
 						system</li>
@@ -547,38 +553,39 @@
 				<ul>
 					<li><a
 						href="http://www.galtuer.com/en/events-cuisine/cuisine/gastronomy"
-						target="_blank">Restaurants and shops</a> in <a
-						href="https://www.galtuer.com/en" target="_blank">Galt&uuml;r</a>
+						target="_blank" rel="noreferrer">Restaurants and shops</a> in <a
+						href="https://www.galtuer.com/en" target="_blank" rel="noreferrer">Galt&uuml;r</a>
 					</li>
-					<li><a href="http://www.ischgl.com/en" target="_blank">Restaurants
-							and shops</a> in <a href="https://www.ischgl.com/en" target="_blank">Ischgl</a></li>
+					<li><a href="http://www.ischgl.com/en" target="_blank"
+						rel="noreferrer">Restaurants and shops</a> in <a
+						href="https://www.ischgl.com/en" target="_blank" rel="noreferrer">Ischgl</a></li>
 					<%
 						if (!isSummer) {
 					%>
 					<li>Skipass Calculator <a
 						href="https://www.galtuer.com/en/Booking/Buy-ski-tickets-online"
-						target="_blank">Galt&uuml;r</a></li>
+						target="_blank" rel="noreferrer">Galt&uuml;r</a></li>
 					<li>Skipass Calculator <a
 						href="https://www.ischgl.com/en/Booking/Ski-pass-calculator"
-						target="_blank">Ischgl</a></li>
+						target="_blank" rel="noreferrer">Ischgl</a></li>
 					<%
 						}
 					%>
 					<li>Ski school <a
 						href="http://www.schischule-galtuer.at/en/welcome.html"
-						target="_blank">Silvretta Galt&uuml;r</a></li>
+						target="_blank" rel="noreferrer">Silvretta Galt&uuml;r</a></li>
 					<li>Museum <a href="http://www.alpinarium.at/en/start.html"
-						target="_blank">Alpinarium</a></li>
+						target="_blank" rel="noreferrer">Alpinarium</a></li>
 					<li>Grocery shop <a
 						href="http://www.galtuer.com/en/service/info-a-z/m-preis-galtur_az76865"
-						target="_blank">M-Preis</a></li>
+						target="_blank" rel="noreferrer">M-Preis</a></li>
 					<li>Doctor and pharmacy <a href="https://arzt-galtuer.at/"
-						target="_blank">Dr Lechner</a></li>
+						target="_blank" rel="noreferrer">Dr Lechner</a></li>
 					<li><a
 						href="http://www.galtuer.com/en/active/ski-winter/service-package/ski-bus"
-						target="_blank">Bus timetable</a></li>
+						target="_blank" rel="noreferrer">Bus timetable</a></li>
 					<li><a href="http://www.galtuer.com/en/info/weather"
-						target="_blank">Weather</a></li>
+						target="_blank" rel="noreferrer">Weather</a></li>
 				</ul>
 			</div>
 
@@ -597,24 +604,28 @@
 					<ul>
 						<li>Located ideally between the two ski areas in <a
 							href="https://www.ischgl.com/en/Active/Active-Winter/Skiing-in-Ischgl"
-							target="_blank">Ischgl (Silvretta Arena)</a> and <a
+							target="_blank" rel="noreferrer">Ischgl (Silvretta Arena)</a> and
+							<a
 							href="https://www.galtuer.com/en/Active/Active-Winter/Skiing-in-Galtuer"
-							target="_blank">Galt&uuml;r (Silvapark)</a>
+							target="_blank" rel="noreferrer">Galt&uuml;r (Silvapark)</a>
 						</li>
 						<li><a
 							href="https://www.galtuer.com/de/Active/Active-Winter/Abseits-der-Piste/Langlaufen"
-							target="_blank">Cross-country skiing tracks</a> and winter trails
-							pass our house</li>
+							target="_blank" rel="noreferrer">Cross-country skiing tracks</a>
+							and winter trails pass our house</li>
 						<li><a
 							href="https://www.galtuer.com/en/Active/Active-Winter/Slopes-facilities/Night-skiing"
-							target="_blank">Night skiing</a></li>
+							target="_blank" rel="noreferrer">Night skiing</a></li>
 						<li>Borrow skis, snowboards and accessories online over <a
-							href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>
+							href="https://www.mogasi.com/?partner=114" target="_blank"
+							rel="noreferrer">Mogasi</a></li>
 						<li>Book ski and snowboard lessons online over <a
-							href="https://www.mogasi.com/?partner=114" target="_blank">Mogasi</a></li>
+							href="https://www.mogasi.com/?partner=114" target="_blank"
+							rel="noreferrer">Mogasi</a></li>
 					</ul>
-					<iframe src="https://www.youtube.com/embed/gvMfpnnuOyc"
-						width="100%" height="325px" allowfullscreen></iframe>
+					<iframe title="Youtube Winter Video"
+						src="https://www.youtube.com/embed/gvMfpnnuOyc" width="100%"
+						height="325px" allowfullscreen></iframe>
 				</div>
 			</div>
 			<div class="col-xs-12 col-md-6">
@@ -625,30 +636,31 @@
 					<ul>
 						<li><a
 							href="https://www.galtuer.com/en/Active/Active-Summer/Hiking"
-							target="_blank">Hiking area</a> &bdquo;Silvretta- und
-							Verwallgruppe&rdquo;</li>
+							target="_blank" rel="noreferrer">Hiking area</a>
+							&bdquo;Silvretta- und Verwallgruppe&rdquo;</li>
 						<li>Many mountain huts and pastures in the surrounding area</li>
 						<li><a
 							href="https://www.galtuer.com/en/Active/Active-Summer/Biking"
-							, target="_blank">bicycling tours</a>, <a
+							, target="_blank" rel="noreferrer">bicycling tours</a>, <a
 							href=https://www.galtuer.com/en/Active/Active-Summer/Climbing-bouldering/Vie-ferrate
 							"
-						target="_blank">via Ferrata</a>, <a
+						target="_blank" rel="noreferrer">via Ferrata</a>, <a
 							href="https://www.galtuer.com/en/Active/Active-Summer/Climbing-bouldering/Boulder-sections"
-							target="_blank">bouldering</a> and much more!</li>
+							target="_blank" rel="noreferrer">bouldering</a> and much more!</li>
 						<li>Small pond <a
 							href="https://www.galtuer.com/en/More/Service/Galtuer-A-Z/Stafali-Weiher_isd_173873"
-							target="_blank">&bdquo;Stafali&rdquo;</a> with three barbecue
-							places and swimming opportunity
+							target="_blank" rel="noreferrer">&bdquo;Stafali&rdquo;</a> with
+							three barbecue places and swimming opportunity
 						</li>
 						<li>The &bdquo;Silvretta card All-Inclusive&rdquo; is again
 							available this year! <a
 							href="https://www.galtuer.com/en/Active/Active-Summer/Silvretta-Card-all-inclusive"
-							target="_blank">More information here.</a>
+							target="_blank" rel="noreferrer">More information here.</a>
 						</li>
 					</ul>
-					<iframe src="https://www.youtube.com/embed/-QpLIy9JouA"
-						width="100%" height="325px" allowfullscreen></iframe>
+					<iframe title="Youtube Summer Video"
+						src="https://www.youtube.com/embed/-QpLIy9JouA" width="100%"
+						height="325px" allowfullscreen></iframe>
 				</div>
 			</div>
 		</div>
@@ -659,13 +671,13 @@
 			<div class="col-xs-12 content">
 				You can book the holiday flat via this website or via <a
 					href="http://www.galtuer.com/en/galtuer/ferienwohnung-appartement/sonnenkogel_dr68075"
-					target="_blank">galtuer.com</a>. The <a
+					target="_blank" rel="noreferrer">galtuer.com</a>. The <a
 					href="https://www.wko.at/Content.Node/branchen/oe/Hotellerie/AGBH_englisch.pdf"
-					target="_blank">general terms and condition for the hotel
-					industry</a> apply on both variants.
+					target="_blank" rel="noreferrer">general terms and condition
+					for the hotel industry</a> apply on both variants.
 			</div>
 			<div class="col-xs-12 content">
-				<iframe
+				<iframe title="Booking"
 					src="https://www.galtuer.com/en/galtuer/ferienwohnung-appartement/sonnenkogel_affdr68075"
 					width="100%" height="750px" style="border: none"></iframe>
 			</div>
@@ -681,7 +693,7 @@
 				<h2>Map</h2>
 			</div>
 			<div class="col-xs-12 content">
-				<iframe
+				<iframe title="Map"
 					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk"
 					width="100%" height="450" frameborder="0" style="border: 0;"
 					allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
@@ -709,7 +721,8 @@
 					spoon honey a day will help if you suffer from hayfever.</p>
 				<p>
 					For more information make sure to check out the website of our
-					society: <a href="imkerverein-ischgl.com" target="_blank">imkerverein-ischgl.com</a>
+					society: <a href="imkerverein-ischgl.com" target="_blank"
+						rel="noreferrer">imkerverein-ischgl.com</a>
 				</p>
 
 				<div class="secfont" style="text-align: right;">
