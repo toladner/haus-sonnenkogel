@@ -1,4 +1,4 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<!DOCTYPE html>
 <html lang="de">
 <head>
 <!-- START BOOTSTRAP -->
@@ -64,6 +64,7 @@
 <title>Haus Sonnenkogel - Ferienwohnung Galt&uuml;r / Ischgl</title>
 <link rel="stylesheet"
 	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<meta charset="UTF-8">
 </head>
 
 <body data-spy="scroll" data-target=".navbar" data-offset="50">
@@ -82,31 +83,31 @@
 
 	<nav id="custom-bootstrap-menu"
 		class="navbar navbar-default navbar-fixed-top">
-	<div class="container-fluid">
-		<div class="navbar-header">
-			<button type="button" class="navbar-toggle" data-toggle="collapse"
-				data-target="#myNavbar" style="color: white">
-				<span aria-hidden="true" class="glyphicon glyphicon-menu-hamburger"></span>
-			</button>
-			<a class="navbar-brand" href="#">HAUS SONNENKOGEL</a>
+		<div class="container-fluid">
+			<div class="navbar-header">
+				<button type="button" class="navbar-toggle" data-toggle="collapse"
+					data-target="#myNavbar" style="color: white">
+					<span aria-hidden="true" class="glyphicon glyphicon-menu-hamburger"></span>
+				</button>
+				<a class="navbar-brand" href="#">HAUS SONNENKOGEL</a>
+			</div>
+			<div class="collapse navbar-collapse" id="myNavbar">
+				<ul class="nav navbar-nav">
+					<li><a data-toggle="collapse" data-target=".navbar-collapse"
+						href="#ferienwohnung">Ferienwohnung &bdquo;Silvretta&rdquo;</a></li>
+					<li><a data-toggle="collapse" data-target=".navbar-collapse"
+						href="#zusaetzlich">Zus&auml;tzliches</a></li>
+					<li><a data-toggle="collapse" data-target=".navbar-collapse"
+						href="#sport">Sport</a></li>
+					<li><a data-toggle="collapse" data-target=".navbar-collapse"
+						href="#buchung">Buchung</a></li>
+					<li><a data-toggle="collapse" data-target=".navbar-collapse"
+						href="#karte">Karte</a></li>
+					<li><a data-toggle="collapse" data-target=".navbar-collapse"
+						href="#imkerei">Imkerei</a></li>
+				</ul>
+			</div>
 		</div>
-		<div class="collapse navbar-collapse" id="myNavbar">
-			<ul class="nav navbar-nav">
-				<li><a data-toggle="collapse" data-target=".navbar-collapse"
-					href="#ferienwohnung">Ferienwohnung &bdquo;Silvretta&rdquo;</a></li>
-				<li><a data-toggle="collapse" data-target=".navbar-collapse"
-					href="#zusaetzlich">Zus&auml;tzliches</a></li>
-				<li><a data-toggle="collapse" data-target=".navbar-collapse"
-					href="#sport">Sport</a></li>
-				<li><a data-toggle="collapse" data-target=".navbar-collapse"
-					href="#buchung">Buchung</a></li>
-				<li><a data-toggle="collapse" data-target=".navbar-collapse"
-					href="#karte">Karte</a></li>
-				<li><a data-toggle="collapse" data-target=".navbar-collapse"
-					href="#imkerei">Imkerei</a></li>
-			</ul>
-		</div>
-	</div>
 	</nav>
 
 	<div class="container">
