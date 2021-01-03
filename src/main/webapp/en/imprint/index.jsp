@@ -195,7 +195,7 @@ if (isSummer) {
 			<a href="/de/impressum">Imprint</a>
 		</div>
 		<div class="col-xs-3">Tschafein 102a, A-6563 Galt&uuml;r</div>
-		<div class="col-xs-3">Phone: +43 (0) 5443 8285</div>
+		<div class="col-xs-3">Phone: +43 681 108 429 74</div>
 		<div class="col-xs-3">
 			Email: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
 		</div>
