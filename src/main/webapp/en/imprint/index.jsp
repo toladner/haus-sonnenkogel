@@ -15,14 +15,14 @@
 	media="screen" />
 <%@ page import="java.util.Calendar"%>
 <%
-	int month = Calendar.getInstance().get(Calendar.MONTH) + 1;
-	boolean isSummer = month > 4 && month < 10;
+int month = Calendar.getInstance().get(Calendar.MONTH) + 1;
+boolean isSummer = month > 4 && month < 10;
 
-	if (isSummer) {
-		out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../../summer.css\" media=\"screen\"/>");
-	} else {
-		out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../../winter.css\" media=\"screen\"/>");
-	}
+if (isSummer) {
+	out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../../summer.css\" media=\"screen\"/>");
+} else {
+	out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../../winter.css\" media=\"screen\"/>");
+}
 %>
 <link href="https://fonts.googleapis.com/css?family=Raleway"
 	rel="stylesheet">
@@ -35,7 +35,7 @@
 <body>
 	<div class="container">
 		<br />
-		<div id="header" class="coloured">
+		<div id="header" class="coloured content">
 			<h1>HAUS SONNENKOGEL</h1>
 		</div>
 		<br /> <br />
@@ -54,7 +54,7 @@
 					<td>A-6563 Galt&uuml;r</td>
 				</tr>
 				<tr>
-					<td>Telefon: +43 (0) 5443 8285</td>
+					<td>Telefon: +43 681 108 429 74</td>
 				</tr>
 				<tr>
 					<td>Email: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a></td>
@@ -74,7 +74,7 @@
 					<td>A-6563 Galt&uuml;r</td>
 				</tr>
 				<tr>
-					<td>Telefon: +43 (0) 5443 8285</td>
+					<td>Telefon: +43 681 108 429 74</td>
 				</tr>
 				<tr>
 					<td>Email: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a></td>
@@ -113,7 +113,7 @@
 			<h3>UID-Number</h3>
 			<table>
 				<tr>
-					<td>ATU 5848 8247</td>
+					<td>ATU58488247</td>
 				</tr>
 			</table>
 			<br />

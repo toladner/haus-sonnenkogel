@@ -15,14 +15,14 @@
 
 <%@ page import="java.util.Calendar"%>
 <%
-	int month = Calendar.getInstance().get(Calendar.MONTH) + 1;
-	boolean isSummer = (month > 4 && month < 10);
+int month = Calendar.getInstance().get(Calendar.MONTH) + 1;
+boolean isSummer = (month > 4 && month < 10);
 
-	if (isSummer) {
-		out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../summer.css\" media=\"screen\"/>");
-	} else {
-		out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../winter.css\" media=\"screen\"/>");
-	}
+if (isSummer) {
+	out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../summer.css\" media=\"screen\"/>");
+} else {
+	out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../winter.css\" media=\"screen\"/>");
+}
 %>
 <link href="https://fonts.googleapis.com/css?family=Raleway"
 	rel="stylesheet">
@@ -38,11 +38,11 @@
 <meta property="og:description"
 	content="Sch&ouml;ne Ferienwohnung in guter Lage zwischen Ischgl und Galt&uuml;r">
 <%
-	if (isSummer) {
-		out.println("<meta property=\"og:image\" content=\"/pic/houseSummer.jpg\"/>");
-	} else {
-		out.println("<meta property=\"og:image\" content=\"/pic/houseWinter.jpg\"/>");
-	}
+if (isSummer) {
+	out.println("<meta property=\"og:image\" content=\"/pic/houseSummer.jpg\"/>");
+} else {
+	out.println("<meta property=\"og:image\" content=\"/pic/houseWinter.jpg\"/>");
+}
 %>
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="de_DE" />
@@ -115,7 +115,7 @@
 		<div class="row next-chapter">
 
 			<%
-				if (isSummer) {
+			if (isSummer) {
 			%>
 			<div class="row">
 				<div class="hidden-12 content coloured">
@@ -128,12 +128,12 @@
 				</div>
 			</div>
 			<%
-				} else {
-					// no winter banner
+			} else {
+			// no winter banner
 			%>
 
 			<%
-				}
+			}
 			%>
 
 
@@ -141,11 +141,11 @@
 				<div class="col-xs-1 hidden-sm hidden-md hidden-lg"></div>
 				<div class="col-xs-10 hidden-sm hidden-md hidden-lg content">
 					<%
-						if (isSummer) {
-							out.println("<img alt=\"houseSummer.jpg\" src=\"../pic/houseSummer.jpg\">");
-						} else {
-							out.println("<img alt=\"houseWinter.jpg\" src=\"../pic/houseWinter.jpg\">");
-						}
+					if (isSummer) {
+						out.println("<img alt=\"houseSummer.jpg\" src=\"../pic/houseSummer.jpg\">");
+					} else {
+						out.println("<img alt=\"houseWinter.jpg\" src=\"../pic/houseWinter.jpg\">");
+					}
 					%>
 				</div>
 
@@ -156,11 +156,11 @@
 				<div class="col-xs-1 col-sm-2"></div>
 				<div class="hidden-xs col-sm-4 content">
 					<%
-						if (isSummer) {
-							out.println("<img alt=\"houseSummer.jpg\" src=\"../pic/houseSummer.jpg\">");
-						} else {
-							out.println("<img alt=\"houseWinter.jpg\" src=\"../pic/houseWinter.jpg\">");
-						}
+					if (isSummer) {
+						out.println("<img alt=\"houseSummer.jpg\" src=\"../pic/houseSummer.jpg\">");
+					} else {
+						out.println("<img alt=\"houseWinter.jpg\" src=\"../pic/houseWinter.jpg\">");
+					}
 					%>
 				</div>
 
@@ -194,12 +194,12 @@
 								</div></td>
 						</tr>
 						<%
-							String color = "#000000";
-							if (isSummer) {
-								color = "#58801c";
-							} else {
-								color = "#004a84";
-							}
+						String color = "#000000";
+						if (isSummer) {
+							color = "#58801c";
+						} else {
+							color = "#004a84";
+						}
 						%>
 						<tr>
 							<td colspan="3"><i class="fa fa-envelope" aria-hidden="true"
@@ -209,7 +209,7 @@
 						<tr>
 							<td colspan="3"><i class="fa fa-phone" aria-hidden="true"
 								style="color: <%=color%>"></i> <b>Telefon:</b> <a
-								href="tel:+43-5443-8285">+43 5443 8285</a></td>
+								href="tel:+43-681-10842974">+43 681 108 429 74</a></td>
 						</tr>
 						<tr>
 							<td colspan="3"><i class="fa fa-whatsapp" aria-hidden="true"
@@ -316,7 +316,7 @@
 		</div>
 
 		<%
-			if (isSummer) {
+		if (isSummer) {
 		%>
 		<!-- SUMMER CAROUSEL -->
 		<div class="row next-chapter">
@@ -370,7 +370,7 @@
 			</div>
 		</div>
 		<%
-			} else {
+		} else {
 		%>
 		<!-- WINTER CAROUSEL -->
 		<div class="row next-chapter">
@@ -424,7 +424,7 @@
 			</div>
 		</div>
 		<%
-			}
+		}
 		%>
 		<div class="col-xs-12 col-lg-12 content secfont"
 			style="text-align: right;">
@@ -561,7 +561,7 @@
 						href="https://www.ischgl.com/de" target="_blank" rel="noreferrer">Ischgl</a>
 					</li>
 					<%
-						if (!isSummer) {
+					if (!isSummer) {
 					%>
 					<li>Skipass Rechner <a
 						href="https://www.galtuer.com/de/Buchen/Skiticket-Online-kaufen"
@@ -570,7 +570,7 @@
 						href="https://ischgl.skiticketshop.com/calculator/"
 						target="_blank" rel="noreferrer">Ischgl</a></li>
 					<%
-						}
+					}
 					%>
 					<li>Schischule <a href="http://www.schischule-galtuer.at/"
 						target="_blank" rel="noreferrer">Silvretta Galt&uuml;r</a></li>
@@ -788,7 +788,7 @@
 		</div>
 		<div class="col-xs-6 col-sm-3">Tschafein 102a, A-6563
 			Galt&uuml;r</div>
-		<div class="col-xs-6 col-sm-3">Telefon: +43 (0) 5443 8285</div>
+		<div class="col-xs-6 col-sm-3">Telefon: +43 681 108 429 74</div>
 		<div class="col-xs-6 col-sm-3">
 			E-Mail: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
 		</div>
