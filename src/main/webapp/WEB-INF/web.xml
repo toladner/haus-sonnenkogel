@@ -48,4 +48,16 @@
     <servlet-name>ENImprint</servlet-name>
     <url-pattern>/en/imprint</url-pattern>
   </servlet-mapping>
+  
+  
+	<servlet>
+		<description></description>
+		<display-name>WellKnownServlet</display-name>
+		<servlet-name>WellKnownServlet</servlet-name>
+		<servlet-class>wellknown.WellKnownServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>WellKnownServlet</servlet-name>
+		<url-pattern>/.well-known/*</url-pattern>
+	</servlet-mapping>
 </web-app>

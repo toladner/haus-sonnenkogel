@@ -1,0 +1,4 @@
+This is a Brave Rewards publisher verification file.
+
+Domain: haus-sonnenkogel.appspot.com
+Token: f66a9f8b60bf1c253a4384fd3e50e551688c00c01729a12a95c6d41c6d201054
