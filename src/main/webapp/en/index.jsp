@@ -122,9 +122,9 @@ if (isSummer) {
 
 				<div class="hidden-12 content coloured">
 					<marquee>
-						+++ The &bdquo;Silvretta card All-Inclusive&rdquo; is again
-						available this year! <a
-							href="https://www.galtuer.com/en/Active/Active-Summer/Silvretta-Card-all-inclusive"
+						+++ With the Silvretta Carld holiday guests get to spend a picture
+						book summer holiday. Plenty of discounts await! <a
+							href="https://www.galtuer.com/en/Active/Active-Summer/Silvretta-Card"
 							target="_blank" rel="noreferrer">More information here.</a> +++
 					</marquee>
 				</div>
@@ -624,7 +624,7 @@ if (isSummer) {
 							rel="noreferrer">Mogasi</a></li>
 					</ul>
 					<iframe title="Youtube Winter Video"
-						src="https://www.youtube.com/embed/gvMfpnnuOyc" width="100%"
+						src="https://www.youtube.com/embed/Q0odEdErTCE" width="100%"
 						height="325px" allowfullscreen></iframe>
 				</div>
 			</div>
@@ -652,14 +652,14 @@ if (isSummer) {
 							target="_blank" rel="noreferrer">&bdquo;Stafali&rdquo;</a> with
 							three barbecue places and swimming opportunity
 						</li>
-						<li>The &bdquo;Silvretta card All-Inclusive&rdquo; is again
-							available this year! <a
-							href="https://www.galtuer.com/en/Active/Active-Summer/Silvretta-Card-all-inclusive"
+						<li>With the Silvretta Carld holiday guests get to spend a
+							picture book summer holiday. Plenty of discounts await! <a
+							href="https://www.galtuer.com/en/Active/Active-Summer/Silvretta-Card"
 							target="_blank" rel="noreferrer">More information here.</a>
 						</li>
 					</ul>
 					<iframe title="Youtube Summer Video"
-						src="https://www.youtube.com/embed/-QpLIy9JouA" width="100%"
+						src="https://www.youtube.com/embed/9N1XGXfCjpo" width="100%"
 						height="325px" allowfullscreen></iframe>
 				</div>
 			</div>
