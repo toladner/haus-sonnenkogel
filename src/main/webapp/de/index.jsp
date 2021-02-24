@@ -120,9 +120,10 @@ if (isSummer) {
 			<div class="row">
 				<div class="hidden-12 content coloured">
 					<marquee>
-						+++ Auch heuer gibt es wieder die &bdquo;Silvretta card All
-						Inclusive&rdquo;! <a
-							href="http://www.galtuer.com/de/aktiv/wandern-bergsport/silvretta-card-all-inclusive"
+						+++ Mit der Silvretta Card erleben Urlaubsg&auml;ste einen
+						Sommerurlaub aus dem Bilderbuch. Zahlreiche Verg&uuml;nstigungen
+						warten! <a
+							href="https://www.galtuer.com/de/Active/Active-Summer/Silvretta-Card"
 							target="_blank" rel="noreferrer">Mehr Informationen hier.</a> +++
 					</marquee>
 				</div>
@@ -628,7 +629,7 @@ if (isSummer) {
 							rel="noreferrer">Mogasi</a></li>
 					</ul>
 					<iframe title="Youtube Winter Video"
-						src="https://www.youtube.com/embed/gvMfpnnuOyc" width="100%"
+						src="https://www.youtube.com/embed/Q0odEdErTCE" width="100%"
 						height="325px" allowfullscreen></iframe>
 				</div>
 			</div>
@@ -658,14 +659,15 @@ if (isSummer) {
 							target="_blank" rel="noreferrer">&bdquo;Stafali&rdquo;</a> mit
 							Grill- und Badem&ouml;glichkeit
 						</li>
-						<li>Auch heuer gibt es wieder die &bdquo;Silvretta card All
-							Inclusive&rdquo;! <a
-							href="http://www.galtuer.com/de/aktiv/wandern-bergsport/silvretta-card-all-inclusive"
+						<li>Mit der Silvretta Card erleben Urlaubsg&auml;ste einen
+							Sommerurlaub aus dem Bilderbuch. Zahlreiche Verg&uuml;nstigungen
+							warten! <a
+							href="https://www.galtuer.com/de/Active/Active-Summer/Silvretta-Card"
 							target="_blank" rel="noreferrer">Mehr Informationen hier.</a>
 						</li>
 					</ul>
 					<iframe title="Youtube Summer Video"
-						src="https://www.youtube.com/embed/-QpLIy9JouA" width="100%"
+						src="https://www.youtube.com/embed/9N1XGXfCjpo" width="100%"
 						height="325px" allowfullscreen></iframe>
 				</div>
 			</div>
