@@ -102,7 +102,7 @@ if (isSummer) {
 					<li><a data-toggle="collapse" data-target=".navbar-collapse"
 						href="#sport">Sport</a></li>
 					<li><a data-toggle="collapse" data-target=".navbar-collapse"
-						href="#booking">Booking</a></li>
+						href="#book-now">Book now</a></li>
 					<li><a data-toggle="collapse" data-target=".navbar-collapse"
 						href="#map">Map</a></li>
 					<li><a data-toggle="collapse" data-target=".navbar-collapse"
@@ -664,7 +664,7 @@ if (isSummer) {
 				</div>
 			</div>
 		</div>
-		<div id="booking" class="row next-chapter">
+		<div id="book-now" class="row next-chapter">
 			<div class="col-xs-12 content coloured">
 				<h2>BOOKING REQUEST</h2>
 			</div>
@@ -675,115 +675,114 @@ if (isSummer) {
 					href="https://www.wko.at/Content.Node/branchen/oe/Hotellerie/AGBH_englisch.pdf"
 					target="_blank" rel="noreferrer">general terms and condition
 					for the hotel industry</a> apply on both variants.
-			</div>
-			<div class="col-xs-12 content">
-				<iframe title="Booking"
-					src="https://www.galtuer.com/en/galtuer/ferienwohnung-appartement/sonnenkogel_affdr68075"
-					width="100%" height="750px" style="border: none"></iframe>
-			</div>
-			<div class="col-xs-12 col-lg-12 content secfont"
-				style="text-align: center;">
-				Having problems with the booking? Just send us an email! <i
-					class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
-			</div>
-		</div>
 
-		<div id="map" class="row next-chapter">
-			<div class="col-xs-12 content coloured">
-				<h2>Map</h2>
-			</div>
-			<div class="col-xs-12 content">
-				<iframe title="Map"
-					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk"
-					width="100%" height="450" frameborder="0" style="border: 0;"
-					allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
-			</div>
-		</div>
+				<iframe title="Buchung"
+					src="https://direct.bookingandmore.com/accommodation/e5a2afbf-15b9-4ed5-87e0-d913d179c36c#/?lang=en"
+					width="100%" height="2300px"
+					style="border: none; overflow: hidden;"></iframe>
 
-		<div id="beekeeping" class="row next-chapter space-after">
-			<div class="col-xs-12 content coloured">
-				<h2>OUR BEEKEEPING</h2>
-			</div>
-			<div class="col-xs-12 content">
-				<h3>Apiary</h3>
-				<p>Our apiary is located at the edge of a wood about 100 meter
-					from the parking area to the Friedrichshafnerhütte. It contains up
-					to six bee colonies.</p>
-				<br />
-				<h3>Natural Honey</h3>
-				<p>&bdquo;Paznauner&rdquo; natural honey is made form a variety
-					of alpine flowers and is quite special because we need not use any
-					pesticidal because of the height (1680m). The honeycombs were
-					flinged in the beginning of August.</p>
-				<p>You get a completly organic product filled in glasses which
-					is long-lasting too. After a certain amount of time the honey will
-					crystallize and you can liquefy if by heating it at 40 degree. One
-					spoon honey a day will help if you suffer from hayfever.</p>
-				<p>
-					For more information make sure to check out the website of our
-					society: <a href="imkerverein-ischgl.com" target="_blank"
-						rel="noreferrer">imkerverein-ischgl.com</a>
-				</p>
-
-				<div class="secfont" style="text-align: right;">
-					Wanting some? You can get a glass of honey directly at our house! <i
+				<div class="col-xs-12 space-before content secfont"
+					style="text-align: center;">
+					Having problems with the booking? Just send us an email! <i
 						class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
 				</div>
 			</div>
-		</div>
-		<div class="row">
-			<div id="beekeepingCarousel" class="carousel slide"
-				data-ride="carousel">
-				<!-- Indicators -->
-				<ol class="carousel-indicators">
-					<li data-target="" data-slide-to="0" class="active"></li>
-					<li data-target="" data-slide-to="1"></li>
-					<li data-target="" data-slide-to="2"></li>
-					<li data-target="" data-slide-to="3"></li>
-				</ol>
 
-				<!-- Wrapper for slides -->
-				<div class="carousel-inner">
-					<div class="item">
-						<img src="/pic/beekeeping/4.jpg" alt="Imkerei">
-					</div>
-					<div class="item active">
-						<img src="/pic/beekeeping/1.jpg" alt="Imkerei">
-					</div>
-					<div class="item">
-						<img src="/pic/beekeeping/2.jpg" alt="Imkerei">
-					</div>
-					<div class="item">
-						<img src="/pic/beekeeping/3.jpg" alt="Imkerei">
+			<div id="map" class="row next-chapter">
+				<div class="col-xs-12 content coloured">
+					<h2>Map</h2>
+				</div>
+				<div class="col-xs-12 content">
+					<iframe title="Map"
+						src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk"
+						width="100%" height="450" frameborder="0" style="border: 0;"
+						allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+				</div>
+			</div>
+
+			<div id="beekeeping" class="row next-chapter space-after">
+				<div class="col-xs-12 content coloured">
+					<h2>OUR BEEKEEPING</h2>
+				</div>
+				<div class="col-xs-12 content">
+					<h3>Apiary</h3>
+					<p>Our apiary is located at the edge of a wood about 100 meter
+						from the parking area to the Friedrichshafnerhütte. It contains up
+						to six bee colonies.</p>
+					<br />
+					<h3>Natural Honey</h3>
+					<p>&bdquo;Paznauner&rdquo; natural honey is made form a variety
+						of alpine flowers and is quite special because we need not use any
+						pesticidal because of the height (1680m). The honeycombs were
+						flinged in the beginning of August.</p>
+					<p>You get a completly organic product filled in glasses which
+						is long-lasting too. After a certain amount of time the honey will
+						crystallize and you can liquefy if by heating it at 40 degree. One
+						spoon honey a day will help if you suffer from hayfever.</p>
+					<p>
+						For more information make sure to check out the website of our
+						society: <a href="imkerverein-ischgl.com" target="_blank"
+							rel="noreferrer">imkerverein-ischgl.com</a>
+					</p>
+
+					<div class="secfont" style="text-align: right;">
+						Wanting some? You can get a glass of honey directly at our house!
+						<i class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
 					</div>
 				</div>
+			</div>
+			<div class="row">
+				<div id="beekeepingCarousel" class="carousel slide"
+					data-ride="carousel">
+					<!-- Indicators -->
+					<ol class="carousel-indicators">
+						<li data-target="" data-slide-to="0" class="active"></li>
+						<li data-target="" data-slide-to="1"></li>
+						<li data-target="" data-slide-to="2"></li>
+						<li data-target="" data-slide-to="3"></li>
+					</ol>
 
-				<!-- Left and right controls -->
-				<a class="left carousel-control" href="#beekeepingCarousel"
-					data-slide="prev"> <span
-					class="glyphicon glyphicon-chevron-left"></span> <span
-					class="sr-only">Previous</span>
-				</a> <a class="right carousel-control" href="#beekeepingCarousel"
-					data-slide="next"> <span
-					class="glyphicon glyphicon-chevron-right"></span> <span
-					class="sr-only">Next</span>
-				</a>
+					<!-- Wrapper for slides -->
+					<div class="carousel-inner">
+						<div class="item">
+							<img src="/pic/beekeeping/4.jpg" alt="Imkerei">
+						</div>
+						<div class="item active">
+							<img src="/pic/beekeeping/1.jpg" alt="Imkerei">
+						</div>
+						<div class="item">
+							<img src="/pic/beekeeping/2.jpg" alt="Imkerei">
+						</div>
+						<div class="item">
+							<img src="/pic/beekeeping/3.jpg" alt="Imkerei">
+						</div>
+					</div>
+
+					<!-- Left and right controls -->
+					<a class="left carousel-control" href="#beekeepingCarousel"
+						data-slide="prev"> <span
+						class="glyphicon glyphicon-chevron-left"></span> <span
+						class="sr-only">Previous</span>
+					</a> <a class="right carousel-control" href="#beekeepingCarousel"
+						data-slide="next"> <span
+						class="glyphicon glyphicon-chevron-right"></span> <span
+						class="sr-only">Next</span>
+					</a>
+				</div>
 			</div>
 		</div>
-	</div>
 
-	<div id="footer" class="row content coloured">
-		<div class="hidden-xs col-sm-1"></div>
-		<div class="col-xs-6 col-sm-2">
-			<a href="/en/imprint">Imprint</a>
+		<div id="footer" class="row content coloured">
+			<div class="hidden-xs col-sm-1"></div>
+			<div class="col-xs-6 col-sm-2">
+				<a href="/en/imprint">Imprint</a>
+			</div>
+			<div class="col-xs-6 col-sm-3">Tschafein 102a, A-6563
+				Galt&uuml;r</div>
+			<div class="col-xs-6 col-sm-3">Phone: +43 681 108 429 74</div>
+			<div class="col-xs-6 col-sm-3">
+				Email: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
+			</div>
 		</div>
-		<div class="col-xs-6 col-sm-3">Tschafein 102a, A-6563
-			Galt&uuml;r</div>
-		<div class="col-xs-6 col-sm-3">Phone: +43 681 108 429 74</div>
-		<div class="col-xs-6 col-sm-3">
-			Email: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
-		</div>
-	</div>
-
 </body>
 </html>

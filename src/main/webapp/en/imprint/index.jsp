@@ -153,9 +153,11 @@ if (isSummer) {
 				<tr>
 					<td>This website does not use any own cookies. Embedded
 						websites might use cookies, though. See their website for more
-						information: <a href="https://youtube.com">Youtube</a>, <a
-						href="https://galtuer.com">galtuer.com</a>, <a
-						href="https://www.google.com/maps">Google Maps</a>.
+						information: <a href="https://youtube.com" target="_blank">Youtube</a>,
+						<a href="https://galtuer.com" target="_blank">galtuer.com</a>, <a
+						href="https://www.google.com/maps" target="_blank">Google Maps</a>,
+						<a href="https://www.feratel.com/" target="_blank">Feratel: 
+							Booking & more</a>.
 					</td>
 				</tr>
 			</table>

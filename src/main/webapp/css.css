@@ -11,8 +11,9 @@ body {
 	background-image: url("./pic/background.png");
 }
 
-.container {
+.container, .background {
 	background-color: #f1f1f1;
+	min-height: 200px; /* for booking loading */
 }
 
 .row {
