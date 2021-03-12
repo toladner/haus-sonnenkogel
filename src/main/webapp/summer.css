@@ -2,6 +2,7 @@
 .coloured {
 	background-color: #88B04B;
 	color: white;
+	box-shadow: 0 7px 7px rgba(0, 0, 0, 0.25);
 	-webkit-transition: 1s; /* Safari */
 	transition: 1s;
 }

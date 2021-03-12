@@ -100,7 +100,7 @@ if (isSummer) {
 					<li><a data-toggle="collapse" data-target=".navbar-collapse"
 						href="#sport">Sport</a></li>
 					<li><a data-toggle="collapse" data-target=".navbar-collapse"
-						href="#buchung">Buchung</a></li>
+						href="#jetzt-buchen">Jetzt Buchen</a></li>
 					<li><a data-toggle="collapse" data-target=".navbar-collapse"
 						href="#karte">Karte</a></li>
 					<li><a data-toggle="collapse" data-target=".navbar-collapse"
@@ -673,7 +673,7 @@ if (isSummer) {
 			</div>
 		</div>
 
-		<div id="buchung" class="row next-chapter">
+		<div id="jetzt-buchen" class="row next-chapter">
 			<div class="col-xs-12 content coloured">
 				<h2>BUCHUNG</h2>
 			</div>
@@ -686,12 +686,12 @@ if (isSummer) {
 					target="_blank" rel="noreferrer">allgemeinen
 					&ouml;sterreichischen Gesch&auml;ftsbedingungen der Hotellerie</a>.
 			</div>
-			<div class="col-xs-12 content">
-				<iframe title="Buchung"
-					src="https://www.galtuer.com/de/galtuer/ferienwohnung-appartement/sonnenkogel_affdr68075"
-					width="100%" height="750px" style="border: none"></iframe>
-			</div>
-			<div class="col-xs-12 col-lg-12 content secfont"
+
+			<iframe title="Buchung"
+				src="https://direct.bookingandmore.com/accommodation/e5a2afbf-15b9-4ed5-87e0-d913d179c36c#/?lang=de"
+				width="100%" height="2300px" style="border: none; overflow: hidden;"></iframe>
+
+			<div class="col-xs-12 space-before content secfont"
 				style="text-align: center;">
 				Probleme bei der Buchung? Senden Sie uns einfach eine E-mail! <i
 					class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
