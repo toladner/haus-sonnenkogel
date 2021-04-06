@@ -178,6 +178,9 @@ if (isSummer) {
 				<tr>
 					<td>Email: <a href="mailto:toladner@gmail.com">toladner@gmail.com</a></td>
 				</tr>
+				<tr>
+					<td>Website: <a href="https://tobias-ladner.appspot.com" target="_blank">https://tobias-ladner.appspot.com</a></td>
+				</tr>
 			</table>
 			<br />
 
