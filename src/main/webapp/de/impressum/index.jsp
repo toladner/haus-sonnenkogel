@@ -121,7 +121,7 @@ if (isSummer) {
 			<h3>Fotos</h3>
 			<table>
 				<tr>
-					<td>Haus Sonnenkogel, TVB Paznaun-Ischgl, Glyphicons, Font
+					<td>Haus Sonnenkogel, Lukas Ladner, TVB Paznaun-Ischgl, Glyphicons, Font
 						Awesome Google</td>
 				</tr>
 			</table>
