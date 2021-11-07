@@ -724,9 +724,10 @@
                     crystallize and you can liquefy if by heating it at 40 degree. One
                     spoon honey a day will help if you suffer from hayfever.</p>
                 <p>
-                    For more information make sure to check out the website of our
-                    society: <a href="imkerverein-ischgl.com" target="_blank"
-                                rel="noreferrer">imkerverein-ischgl.com</a>
+                    For more information make sure to check out the Blog
+                    <a href="https://www.facebook.com/imkereilukasladner/" target="_blank" rel="noreferrer">&bdquo;Imkerei Lukas Ladner&rdquo;</a>
+                    or the website of our society:
+                    <a href="imkerverein-ischgl.com" target="_blank" rel="noreferrer">imkerverein-ischgl.com</a>
                 </p>
 
                 <div class="secfont" style="text-align: right;">
@@ -748,17 +749,17 @@
 
                 <!-- Wrapper for slides -->
                 <div class="carousel-inner">
-                    <div class="item">
-                        <img src="/pic/beekeeping/4.jpg" alt="Imkerei">
-                    </div>
                     <div class="item active">
-                        <img src="/pic/beekeeping/1.jpg" alt="Imkerei">
+                        <img src="/pic/beekeeping/4.jpg" alt="Imkerei">
                     </div>
                     <div class="item">
                         <img src="/pic/beekeeping/2.jpg" alt="Imkerei">
                     </div>
                     <div class="item">
                         <img src="/pic/beekeeping/3.jpg" alt="Imkerei">
+                    </div>
+                    <div class="item">
+                        <img src="/pic/beekeeping/1.jpg" alt="Imkerei">
                     </div>
                 </div>
 
