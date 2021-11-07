@@ -59,6 +59,9 @@ if (isSummer) {
 				<tr>
 					<td>Email: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a></td>
 				</tr>
+				<tr>
+					<td><a href="/">https://haus-sonnenkogel.appspot.com/</a></td>
+				</tr>
 			</table>
 			<br />
 

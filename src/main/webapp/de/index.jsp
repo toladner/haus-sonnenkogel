@@ -737,9 +737,10 @@
                 verfl&uuml;ssigt werden. Zur Sensibilisierung bei Heuschnupfen ist
                 ein L&ouml;ffel Honig pro Tag bestens geeignet!</p>
             <p>
-                F&uuml;r mehr Informationen k&ouml;nnen Sie gerne die Webseite
-                unseres Vereins besuchen: <a href="imkerverein-ischgl.com"
-                                             target="_blank" rel="noreferrer">imkerverein-ischgl.com</a>
+                F&uuml;r mehr Informationen k&ouml;nnen Sie gerne den Blog
+                <a href="https://www.facebook.com/imkereilukasladner/" target="_blank" rel="noreferrer">&bdquo;Imkerei Lukas Ladner&rdquo;</a>
+                oder die Webseite unseres Vereins besuchen:
+                <a href="imkerverein-ischgl.com" target="_blank" rel="noreferrer">imkerverein-ischgl.com</a>
             </p>
             <div class="secfont" style="text-align: right;">
                 Lust auf Honig bekommen? Direkt bei uns im Haus erh&auml;ltlich! <i
@@ -760,17 +761,17 @@
 
             <!-- Wrapper for slides -->
             <div class="carousel-inner">
-                <div class="item">
-                    <img src="/pic/beekeeping/4.jpg" alt="Imkerei">
-                </div>
                 <div class="item active">
-                    <img src="/pic/beekeeping/1.jpg" alt="Imkerei">
+                    <img src="/pic/beekeeping/4.jpg" alt="Imkerei">
                 </div>
                 <div class="item">
                     <img src="/pic/beekeeping/2.jpg" alt="Imkerei">
                 </div>
                 <div class="item">
                     <img src="/pic/beekeeping/3.jpg" alt="Imkerei">
+                </div>
+                <div class="item">
+                    <img src="/pic/beekeeping/1.jpg" alt="Imkerei">
                 </div>
             </div>
 
