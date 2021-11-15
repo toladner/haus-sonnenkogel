@@ -57,7 +57,7 @@
                 <td>Telefon: +43 681 108 429 74</td>
             </tr>
             <tr>
-                <td>E-Mail: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a></td>
+                <td>E-Mail: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a></td>
             </tr>
             <tr>
                 <td><a href="/">https://haus-sonnenkogel.appspot.com/</a></td>
@@ -80,7 +80,7 @@
                 <td>Telefon: +43 681 108 429 74</td>
             </tr>
             <tr>
-                <td>E-Mail: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a></td>
+                <td>E-Mail: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a></td>
             </tr>
         </table>
 
@@ -209,7 +209,7 @@
     <div class="col-xs-3">Tschafein 102a, A-6563 Galt&uuml;r</div>
     <div class="col-xs-3">Telefon: +43 681 108 429 74</div>
     <div class="col-xs-3">
-        E-Mail: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
+        E-Mail: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>
     </div>
 </div>
 </body>

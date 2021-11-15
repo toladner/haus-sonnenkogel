@@ -57,7 +57,7 @@ if (isSummer) {
 					<td>Telefon: +43 681 108 429 74</td>
 				</tr>
 				<tr>
-					<td>Email: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a></td>
+					<td>Email: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a></td>
 				</tr>
 				<tr>
 					<td><a href="/">https://haus-sonnenkogel.appspot.com/</a></td>
@@ -80,7 +80,7 @@ if (isSummer) {
 					<td>Telefon: +43 681 108 429 74</td>
 				</tr>
 				<tr>
-					<td>Email: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a></td>
+					<td>Email: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a></td>
 				</tr>
 			</table>
 
@@ -205,7 +205,7 @@ if (isSummer) {
 		<div class="col-xs-3">Tschafein 102a, A-6563 Galt&uuml;r</div>
 		<div class="col-xs-3">Phone: +43 681 108 429 74</div>
 		<div class="col-xs-3">
-			Email: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
+			Email: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>
 		</div>
 	</div>
 </body>

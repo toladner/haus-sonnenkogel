@@ -207,7 +207,7 @@
                     <tr>
                         <td colspan="3"><i class="fa fa-envelope" aria-hidden="true"
                                            style="color: <%=color%>"></i> <b>E-Mail:</b> <a
-                                href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a></td>
+                                href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a></td>
                     </tr>
                     <tr>
                         <td colspan="3"><i class="fa fa-phone" aria-hidden="true"
@@ -459,7 +459,7 @@
                 <li>Gratis WLAN-Zugang</li>
                 <li>Im zweiten Stock mit teilweiser leichter Dachschr&auml;ge</li>
                 <li>Behagliche W&auml;rme in der Wohnung</li>
-                <li>Preis auf Anfrage! (<a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>)
+                <li>Preis auf Anfrage! (<a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>)
                 </li>
             </ul>
         </div>
@@ -739,8 +739,7 @@
             <p>
                 F&uuml;r mehr Informationen k&ouml;nnen Sie gerne den Blog
                 <a href="https://www.facebook.com/imkereilukasladner/" target="_blank" rel="noreferrer">&bdquo;Imkerei Lukas Ladner&rdquo;</a>
-                oder die Webseite unseres Vereins besuchen:
-                <a href="imkerverein-ischgl.com" target="_blank" rel="noreferrer">imkerverein-ischgl.com</a>
+                besuchen!
             </p>
             <div class="secfont" style="text-align: right;">
                 Lust auf Honig bekommen? Direkt bei uns im Haus erh&auml;ltlich! <i
@@ -800,7 +799,7 @@
     </div>
     <div class="col-xs-6 col-sm-3">Telefon: +43 681 108 429 74</div>
     <div class="col-xs-6 col-sm-3">
-        E-Mail: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
+        E-Mail: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>
     </div>
 </div>
 </body>

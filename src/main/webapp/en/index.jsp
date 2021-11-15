@@ -208,7 +208,7 @@
                     <tr>
                         <td colspan="3"><i class="fa fa-envelope" aria-hidden="true"
                                            style="color: <%=color%>"></i> <b>E-Mail:</b> <a
-                                href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a></td>
+                                href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a></td>
                     </tr>
                     <tr>
                         <td colspan="3"><i class="fa fa-phone" aria-hidden="true"
@@ -457,7 +457,7 @@
                 <li>Free WiFi</li>
                 <li>On the second floor with partial slight roof slope</li>
                 <li>Comforting heat in the apartment</li>
-                <li>Price on request! (<a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>)
+                <li>Price on request! (<a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>)
                 </li>
             </ul>
         </div>
@@ -726,8 +726,7 @@
                 <p>
                     For more information make sure to check out the Blog
                     <a href="https://www.facebook.com/imkereilukasladner/" target="_blank" rel="noreferrer">&bdquo;Imkerei Lukas Ladner&rdquo;</a>
-                    or the website of our society:
-                    <a href="imkerverein-ischgl.com" target="_blank" rel="noreferrer">imkerverein-ischgl.com</a>
+                    !
                 </p>
 
                 <div class="secfont" style="text-align: right;">
@@ -787,7 +786,7 @@
         </div>
         <div class="col-xs-6 col-sm-3">Phone: +43 681 108 429 74</div>
         <div class="col-xs-6 col-sm-3">
-            Email: <a href="mailto:sonnenkogel@aon.at">sonnenkogel@aon.at</a>
+            Email: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>
         </div>
     </div>
 </body>
