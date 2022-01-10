@@ -173,7 +173,7 @@
                         <td colspan="3"><b>HAUS SONNENKOGEL</b></td>
                     </tr>
                     <tr>
-                        <td colspan="3">Family Luis and Christine Ladner</td>
+                        <td colspan="3">Christine Ladner</td>
                     </tr>
                     <tr>
                         <td colspan="3">Tschafein 102a, A-6563 Galt&uuml;r</td>
@@ -625,9 +625,11 @@
                             href="https://www.mogasi.com/?partner=114" target="_blank"
                             rel="noreferrer">Mogasi</a></li>
                 </ul>
+                <br/>
+                <br/>
                 <iframe title="Youtube Winter Video"
-                        src="https://www.youtube.com/embed/rfFDnNBzovQ" width="100%"
-                        height="325px" allowfullscreen></iframe>
+                        src="https://www.youtube-nocookie.com/embed/rfFDnNBzovQ" width="100%"
+                        height="325px" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
             </div>
         </div>
         <div class="col-xs-12 col-md-6">
@@ -663,8 +665,8 @@
                     </li>
                 </ul>
                 <iframe title="Youtube Summer Video"
-                        src="https://www.youtube.com/embed/9N1XGXfCjpo" width="100%"
-                        height="325px" allowfullscreen></iframe>
+                        src="https://www.youtube-nocookie.com/embed/9N1XGXfCjpo" width="100%"
+                        height="325px" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
             </div>
         </div>
     </div>

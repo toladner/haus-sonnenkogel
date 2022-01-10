@@ -68,7 +68,7 @@ if (isSummer) {
 			<h3>Responsible for content</h3>
 			<table>
 				<tr>
-					<td>Alois Ladner</td>
+					<td>Christine Ladner</td>
 				</tr>
 				<tr>
 					<td>Tschafein 102a</td>
@@ -113,10 +113,10 @@ if (isSummer) {
 			</table>
 			<br />
 
-			<h3>UID-Number</h3>
+			<h3>Tax Number</h3>
 			<table>
 				<tr>
-					<td>ATU58488247</td>
+					<td>84 526/4472</td>
 				</tr>
 			</table>
 			<br />
