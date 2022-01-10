@@ -68,7 +68,7 @@
         <h3>F&uuml;r den Inhalt verantwortlich</h3>
         <table>
             <tr>
-                <td>Alois Ladner</td>
+                <td>Christine Ladner</td>
             </tr>
             <tr>
                 <td>Tschafein 102a</td>
@@ -113,10 +113,10 @@
         </table>
         <br/>
 
-        <h3>UID-Nummer</h3>
+        <h3>Steuernummer</h3>
         <table>
             <tr>
-                <td>ATU58488247</td>
+                <td>84 526/4472</td>
             </tr>
         </table>
         <br/>

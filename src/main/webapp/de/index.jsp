@@ -172,7 +172,7 @@
                         <td colspan="3"><b>HAUS SONNENKOGEL</b></td>
                     </tr>
                     <tr>
-                        <td colspan="3">Familie Luis und Christine Ladner</td>
+                        <td colspan="3">Christine Ladner</td>
                     </tr>
                     <tr>
                         <td colspan="3">Tschafein 102a, A-6563 Galt&uuml;r</td>
