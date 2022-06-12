@@ -465,7 +465,7 @@
         </div>
         <div class="col-xs-2 hidden-sm hidden-md hidden-lg"></div>
         <div class="col-xs-8 col-sm-4">
-            <img alt="layout" src="/pic/flat/layout.jpg"/>
+            <img alt="layout" src="/pic/flat/plan.png"/>
         </div>
 
         <div class="col-xs-12 col-lg-12 content secfont"
@@ -487,37 +487,61 @@
             <li data-target="" data-slide-to="6"></li>
             <li data-target="" data-slide-to="7"></li>
             <li data-target="" data-slide-to="8"></li>
+            <li data-target="" data-slide-to="9"></li>
+            <li data-target="" data-slide-to="10"></li>
+            <li data-target="" data-slide-to="11"></li>
+            <li data-target="" data-slide-to="12"></li>
+            <li data-target="" data-slide-to="13"></li>
+            <li data-target="" data-slide-to="14"></li>
         </ol>
 
         <!-- Wrapper for slides -->
         <div class="carousel-inner"
              style="width: 100%; max-height: 620px !important;">
             <div class="item active">
-                <img src="/pic/flat/1.jpg" alt="Ferienwohnung">
+                <img src="/pic/flat/22/20220611_103013.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/2.jpg" alt="Ferienwohnung">
+                <img src="/pic/flat/22/20220611_103239.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/3.jpg" alt="Ferienwohnung">
+                <img src="/pic/flat/22/20220611_103305.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/4.jpg" alt="Ferienwohnung">
+                <img src="/pic/flat/22/20220611_103414.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/5.jpg" alt="Ferienwohnung">
+                <img src="/pic/flat/22/20220611_103712.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/6.jpg" alt="Ferienwohnung">
+                <img src="/pic/flat/22/20220611_103901.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/7.jpg" alt="Ferienwohnung">
+                <img src="/pic/flat/22/20220611_103956.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/8.jpg" alt="Ferienwohnung">
+                <img src="/pic/flat/22/20220611_104340.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/9.jpg" alt="Ferienwohnung">
+                <img src="/pic/flat/22/20220611_104432.jpg" alt="Ferienwohnung">
+            </div>
+            <div class="item">
+                <img src="/pic/flat/22/20220611_104656.jpg" alt="Ferienwohnung">
+            </div>
+            <div class="item">
+                <img src="/pic/flat/22/20220611_105018.jpg" alt="Ferienwohnung">
+            </div>
+            <div class="item">
+                <img src="/pic/flat/22/20220611_105106.jpg" alt="Ferienwohnung">
+            </div>
+            <div class="item">
+                <img src="/pic/flat/22/20220611_105249.jpg" alt="Ferienwohnung">
+            </div>
+            <div class="item">
+                <img src="/pic/flat/22/20220611_105458.jpg" alt="Ferienwohnung">
+            </div>
+            <div class="item">
+                <img src="/pic/flat/22/20220611_105913.jpg" alt="Ferienwohnung">
             </div>
         </div>
 
