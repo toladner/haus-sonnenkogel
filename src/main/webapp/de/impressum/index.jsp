@@ -202,12 +202,12 @@
 </div>
 <div id="footer" class="row content coloured">
     <div class="col-sm-1"></div>
-    <div class="col-xs-2 col-sm-2">
+    <div class="col-xs-12 col-sm-2">
         <a href="/de/impressum">Impressum</a>
     </div>
-    <div class="col-xs-3">Tschafein 102a, A-6563 Galt&uuml;r</div>
-    <div class="col-xs-3">Telefon: +43 681 108 429 74</div>
-    <div class="col-xs-3">
+    <div class="col-xs-12">Tschafein 102a, A-6563 Galt&uuml;r</div>
+    <div class="col-xs-12">Telefon: +43 681 108 429 74</div>
+    <div class="col-xs-12">
         E-Mail: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>
     </div>
 </div>
