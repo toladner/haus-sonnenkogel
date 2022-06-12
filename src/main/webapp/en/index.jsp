@@ -37,7 +37,7 @@
     <meta property="og:url"
           content="https://haus-sonnenkogel.appspot.com/en"/>
     <meta property="og:description"
-          content="Beautiful holiday flat in good location between Ischgl and Galtür">
+          content="Beautiful holiday flat in good location between Ischgl and Galt&uuml;r">
     <%
         if (isSummer) {
             out.println("<meta property=\"og:image\" content=\"/pic/houseSummer.jpg\"/>");
@@ -51,7 +51,7 @@
     <meta name="description"
           content="In the holiday flat Haus Sonnenkogel you'll find an accommodation for 4-5 people in Galt&uuml;r. The bus stop to the ski area of Galt&uuml;r and of Ischgl is in front of the holiday flat. The holiday flat is in perfect location to get to all activities in Galt&uuml;r and in Ischgl in the winter (skiing, cross-country skiing / loipe, ice-skating etc.) as well as in the summer (hiking, climbing, mountain biking etc.).">
     <meta name="keywords"
-          content="holiday flats, Ischgl, Galtür, Apartments, Winter, Summer, Winter in Ischgl, Winter in Galtür, Summer in Galtür, Summer in Ischgl, house, Haus, Sonnenkogel, holiday, mountains, skiing, Austria">
+          content="holiday flats, Ischgl, Galt&uuml;r, Apartments, Winter, Summer, Winter in Ischgl, Winter in Galt&uuml;r, Summer in Galt&uuml;r, Summer in Ischgl, house, Haus, Sonnenkogel, holiday, mountains, skiing, Austria">
     <meta name="geo.region" content="AT-7">
     <meta name="geo.country" content="Austria">
     <meta name="geo.a2" content="Tyrol">
@@ -63,7 +63,7 @@
     <meta name="ICBM" content="46.97538, 10.20638"/>
 
     <link rel="shortcut icon" type="image/x-icon" href="../pic/sun.ico"/>
-    <title>Haus Sonnenkogel - Holiday Flat Galtür / Ischgl</title>
+    <title>Haus Sonnenkogel - Holiday Flat Galt&uuml;r / Ischgl</title>
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <meta charset="UTF-8">
@@ -737,7 +737,7 @@
             <div class="col-xs-12 content">
                 <h3>Apiary</h3>
                 <p>Our apiary is located at the edge of a wood about 100 meter
-                    from the parking area to the Friedrichshafnerhütte. It contains up
+                    from the parking area to the Friedrichshafnerh&uuml;tte. It contains up
                     to six bee colonies.</p>
                 <br/>
                 <h3>Natural Honey</h3>
