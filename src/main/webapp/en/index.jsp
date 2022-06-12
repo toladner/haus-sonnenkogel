@@ -115,29 +115,6 @@
 <div class="container">
     <!-- Section 1 -->
     <div class="row next-chapter">
-        <div class="row">
-            <%
-                if (isSummer) {
-            %>
-
-            <div class="hidden-12 content coloured">
-                <marquee>
-                    +++ With the Silvretta Carld holiday guests get to spend a picture
-                    book summer holiday. Plenty of discounts await! <a
-                        href="https://www.galtuer.com/en/Active/Active-Summer/Silvretta-Card"
-                        target="_blank" rel="noreferrer">More information here.</a> +++
-                </marquee>
-            </div>
-        </div>
-        <%
-        } else {
-            // no winter banner
-        %>
-
-        <%
-            }
-        %>
-
 
         <div class="row">
             <div class="col-xs-1 hidden-sm hidden-md hidden-lg"></div>
@@ -200,7 +177,7 @@
                     <%
                         String color = "#000000";
                         if (isSummer) {
-                            color = "#58801c";
+                            color = "#8e0000";
                         } else {
                             color = "#004a84";
                         }
@@ -320,6 +297,29 @@
         </div>
         <div class="hidden-xs col-sm-3 content"></div>
     </div>
+
+    <div class="row">
+        <%
+            if (isSummer) {
+        %>
+
+        <div class="hidden-12 content">
+            <marquee>
+                +++ With the Silvretta Card guests get to spend a picture
+                book summer holiday. Plenty of discounts await! <a
+                    href="https://www.galtuer.com/en/Active/Active-Summer/Silvretta-Card"
+                    target="_blank" rel="noreferrer">More information here.</a> +++
+            </marquee>
+        </div>
+    </div>
+        <%
+        } else {
+            // no winter banner
+        %>
+
+        <%
+            }
+        %>
 
 
         <%
@@ -463,7 +463,7 @@
         </div>
         <div class="col-xs-2 hidden-sm hidden-md hidden-lg"></div>
         <div class="col-xs-8 col-sm-4">
-            <img alt="layout" src="/pic/flat/plan.png"/>
+            <img alt="layout" src="/pic/flat/layout.png"/>
         </div>
 
         <div class="col-xs-12 col-lg-12 content secfont"

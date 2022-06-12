@@ -124,8 +124,7 @@
         <h3>Fotos</h3>
         <table>
             <tr>
-                <td>Haus Sonnenkogel, Lukas Ladner, TVB Paznaun-Ischgl, Glyphicons, Font
-                    Awesome Google
+                <td>Haus Sonnenkogel, Lukas Ladner, TVB Paznaun-Ischgl, Google, Bootstrap
                 </td>
             </tr>
         </table>

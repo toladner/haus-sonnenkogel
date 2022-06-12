@@ -114,29 +114,6 @@
     <!-- Section 1 -->
     <div class="row next-chapter">
 
-        <%
-            if (isSummer) {
-        %>
-        <div class="row">
-            <div class="hidden-12 content coloured">
-                <marquee>
-                    +++ Mit der Silvretta Card erleben Urlaubsg&auml;ste einen
-                    Sommerurlaub aus dem Bilderbuch. Zahlreiche Verg&uuml;nstigungen
-                    warten! <a
-                        href="https://www.galtuer.com/de/Active/Active-Summer/Silvretta-Card"
-                        target="_blank" rel="noreferrer">Mehr Informationen hier.</a> +++
-                </marquee>
-            </div>
-        </div>
-        <%
-        } else {
-            // no winter banner
-        %>
-
-        <%
-            }
-        %>
-
 
         <div class="row">
             <div class="col-xs-1 hidden-sm hidden-md hidden-lg"></div>
@@ -199,7 +176,7 @@
                     <%
                         String color = "#000000";
                         if (isSummer) {
-                            color = "#58801c";
+                            color = "#8e0000";
                         } else {
                             color = "#004a84";
                         }
@@ -319,6 +296,29 @@
         </div>
         <div class="hidden-xs col-sm-3 content"></div>
     </div>
+
+    <%
+        if (isSummer) {
+    %>
+    <div class="row space-before">
+        <div class="hidden-12 content">
+            <marquee>
+                +++ Mit der Silvretta Card erleben Urlaubsg&auml;ste einen
+                Sommerurlaub aus dem Bilderbuch. Zahlreiche Verg&uuml;nstigungen
+                warten! <a
+                    href="https://www.galtuer.com/de/Active/Active-Summer/Silvretta-Card"
+                    target="_blank" rel="noreferrer">Mehr Informationen hier.</a> +++
+            </marquee>
+        </div>
+    </div>
+    <%
+    } else {
+        // no winter banner
+    %>
+
+    <%
+        }
+    %>
 
     <%
         if (isSummer) {
