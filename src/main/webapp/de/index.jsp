@@ -608,8 +608,8 @@
                         href="http://www.galtuer.com/de/service/info-a-z/m-preis-galtuer_az76865"
                         target="_blank" rel="noreferrer">M-Preis</a></li>
                 <li>Arztpraxis und Hausapotheke <a
-                        href="https://arzt-galtuer.at/" target="_blank" rel="noreferrer">Dr.
-                    Lechner</a></li>
+                        href="https://www.ischgl.com/de/More/Service/Ischgl-A-Z/Arzt-Praxis-Dr.Walser-Andreas_isd_172527" target="_blank" rel="noreferrer">Dr.
+                    Walser</a></li>
                 <li><a
                         href="http://www.galtuer.com/de/aktiv/ski-winter/serviceangebot/skibus"
                         target="_blank" rel="noreferrer">Busfahrplan</a></li>

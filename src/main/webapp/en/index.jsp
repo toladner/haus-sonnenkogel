@@ -604,8 +604,8 @@
                 <li>Grocery shop <a
                         href="http://www.galtuer.com/en/service/info-a-z/m-preis-galtur_az76865"
                         target="_blank" rel="noreferrer">M-Preis</a></li>
-                <li>Doctor and pharmacy <a href="https://arzt-galtuer.at/"
-                                           target="_blank" rel="noreferrer">Dr Lechner</a></li>
+                <li>Doctor and pharmacy <a href="https://www.ischgl.com/en/More/Service-area/Ischgl-A-Z/Doctor-Walser-Andreas_isd_172527"
+                                           target="_blank" rel="noreferrer">Dr Walser</a></li>
                 <li><a
                         href="http://www.galtuer.com/en/active/ski-winter/service-package/ski-bus"
                         target="_blank" rel="noreferrer">Bus timetable</a></li>
