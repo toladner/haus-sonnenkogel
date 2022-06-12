@@ -465,7 +465,7 @@
         </div>
         <div class="col-xs-2 hidden-sm hidden-md hidden-lg"></div>
         <div class="col-xs-8 col-sm-4">
-            <img alt="layout" src="/pic/flat/plan.png"/>
+            <a href="/pic/flat/plan.png" target="_blank"><img alt="layout" src="/pic/flat/plan.png"/></a>
         </div>
 
         <div class="col-xs-12 col-lg-12 content secfont"
