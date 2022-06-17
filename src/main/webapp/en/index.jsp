@@ -206,9 +206,9 @@
                     </tr>
                     <tr>
                         <td colspan="3"><i class="fa fa-facebook-official"
-                                           aria-hidden="true" style="color: #4267b2"></i> <a
-                                href="https://www.facebook.com/haussonnenkogel" target="_blank"
-                                rel="noreferrer">facebook.com/haussonnenkogel/</a></td>
+                                           aria-hidden="true" style="color: #4267b2"></i> <b>Facebook:</b>
+                            <a href="https://www.facebook.com/haussonnenkogel" target="_blank"
+                               rel="noreferrer">/haussonnenkogel</a></td>
                     </tr>
                     <tr>
                         <td colspan="3">
