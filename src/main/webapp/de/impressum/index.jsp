@@ -24,8 +24,6 @@
             out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../../winter.css\" media=\"screen\"/>");
         }
     %>
-    <link href="https://fonts.googleapis.com/css?family=Raleway"
-          rel="stylesheet">
     <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
     <meta name="description"
           content="In der Ferienwohnung Haus Sonnenkogel finden Sie eine Unterkunft f&uuml;r 4-5 Personen in Galt&uuml;r. Die Ferienwohnung ist direkt an der Bushaltestelle zum Schigebiet in Galt&uuml;r Wirl und zum Schigebiet Ischgl. Somit ist die Wohnung in guter Lage um zu allen Aktivit&auml;ten in Galt&uuml;r und Ischgl im Sommer (Wandern, Klettern, Mountainbike etc.), wie auch im Winter (Schifahren, Langlaufen / Loipe, Eis laufen etc.) zu gelangen.">
@@ -64,6 +62,14 @@
             </tr>
         </table>
         <br/>
+
+        <p>
+            Das Impressum ist die Offenlegungspflicht der Verantwortlichkeiten
+            nach dem Mediengesetz (MedG). Die Quelle f&uuml;r das Impressum
+            f&uuml;r kleine Websites und Newsletter finden sie <a
+                href="https://www.wko.at/Content.Node/branchen/oe/sparte_iuc/Werbung-und-Marktkommunikation/Fragen_zum_Impressum.html"
+                target="_blank"> hier</a>.
+        <p/>
 
         <h3>F&uuml;r den Inhalt verantwortlich</h3>
         <table>
@@ -124,31 +130,7 @@
         <h3>Fotos</h3>
         <table>
             <tr>
-                <td>Haus Sonnenkogel, Lukas Ladner, TVB Paznaun-Ischgl, Google, Bootstrap
-                </td>
-            </tr>
-        </table>
-        <br/>
-
-        <h3>Social Plugins</h3>
-        <table>
-            <tr>
-                <td>Auf dieser Website werden PlugIns des sozialen Netzwerk
-                    Facebook, Facebook Inc., Menlo Park, California, United States, in
-                    Form eines &bdquo;Like-Button&rdquo; integriert. Das Plugin
-                    erm&ouml;glicht eine direkte Verbindung zwischen dem Browser des
-                    Nutzers und dem Facebook-Server. Facebook ermittelt so
-                    Informationen (insbesondere Datum und Uhrzeit des Website-Aufrufs
-                    und sonstige browserbezogene Informationen) des Nutzers auf der
-                    Website. Wenn der Nutzer den Facebook &bdquo;Like-Button&rdquo;
-                    anklickt, w&auml;hrend der Nutzer in seinem Facebook-Account
-                    eingeloggt ist, ist es Facebook weiters m&ouml;glich, den Besuch
-                    auf der Website dem Profil des Nutzers zuzuordnen. Weitergehende
-                    Informationen finden Sie <a
-                            href="http://www.facebook.com/help/186325668085084"
-                            target="_blank">hier</a>. Mit Besuch der Website erkl&auml;ren Sie
-                    sich mit einer derartigen Verwendung Ihrer Nutzer-Informationen
-                    ausdr&uuml;cklich einverstanden.
+                <td>Haus Sonnenkogel, Lukas Ladner, TVB Paznaun-Ischgl, Bootstrap
                 </td>
             </tr>
         </table>
@@ -164,7 +146,7 @@
                             href="https://galtuer.com" target="_blank">galtuer.com</a>, <a
                             href="https://www.google.com/maps" target="_blank">Google Maps</a>,
                     <a href="https://www.feratel.com/" target="_blank">Feratel:
-                        Booking & more</a>.
+                        Booking & more</a>, <a href="https://getbootstrap.com/" target="_blank">Bootstrap</a>.
                 </td>
             </tr>
         </table>
@@ -189,25 +171,19 @@
             </tr>
         </table>
         <br/>
-
-        <p>
-            Das Impressum ist die Offenlegungspflicht der Verantwortlichkeiten
-            nach dem Mediengesetz (MedG). Die Quelle f&uuml;r das Impressum
-            f&uuml;r kleine Websites und Newsletter finden sie <a
-                href="https://www.wko.at/Content.Node/branchen/oe/sparte_iuc/Werbung-und-Marktkommunikation/Fragen_zum_Impressum.html"
-                target="_blank"> hier</a>.
-        <p/>
     </div>
 
 </div>
 <div id="footer" class="row content coloured">
-    <div class="col-sm-1"></div>
+    <div class="hidden-xs col-sm-1"></div>
     <div class="col-xs-12 col-sm-2">
         <a href="/de/impressum">Impressum</a>
     </div>
-    <div class="col-xs-12">Tschafein 102a, A-6563 Galt&uuml;r</div>
-    <div class="col-xs-12">Telefon: +43 681 108 429 74</div>
-    <div class="col-xs-12">
+    <div class="col-xs-12 col-sm-3">Tschafein 102a, A-6563
+        Galt&uuml;r
+    </div>
+    <div class="col-xs-12 col-sm-3">Telefon: +43 681 108 429 74</div>
+    <div class="col-xs-12 col-sm-3">
         E-Mail: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>
     </div>
 </div>

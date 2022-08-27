@@ -24,8 +24,6 @@ if (isSummer) {
 	out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../../winter.css\" media=\"screen\"/>");
 }
 %>
-<link href="https://fonts.googleapis.com/css?family=Raleway"
-	rel="stylesheet">
 <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
 <meta name="description"
 	content="In the holiday flat Haus Sonnenkogel you'll find an accommodation for 4-5 people in Galt&uuml;r. The bus stop to the ski area of Galt&uuml;r and of Ischgl is in front of the holiday flat. The holiday flat is in perfect location to get to all activities in Galt&uuml;r and in Ischgl in the winter (skiing, cross-country skiing / loipe, ice-skating etc.) as well as in the summer (hiking, climbing, mountain biking etc.).">
@@ -60,10 +58,18 @@ if (isSummer) {
 					<td>Email: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a></td>
 				</tr>
 				<tr>
-					<td><a href="/">https://haus-sonnenkogel.appspot.com/</a></td>
+					<td><a href="/en">https://haus-sonnenkogel.appspot.com/</a></td>
 				</tr>
 			</table>
 			<br />
+
+			<p>
+				The imprint is the disclosure requirement of the responsible by law
+				(MedG). You can find the source for the imprint for small websites
+				and newsletter <a
+					href="https://www.wko.at/Content.Node/branchen/oe/sparte_iuc/Werbung-und-Marktkommunikation/Professional_Association_Advertising_and_Market_Communicat.html"
+					target="_blank"> here</a>.
+			<p />
 
 			<h3>Responsible for content</h3>
 			<table>
@@ -124,28 +130,7 @@ if (isSummer) {
 			<h3>Photos</h3>
 			<table>
 				<tr>
-					<td>Haus Sonnenkogel, Lukas Ladner, TVB Paznaun-Ischgl, Google, Bootstrap</td>
-				</tr>
-			</table>
-			<br />
-
-			<h3>Social Plugins</h3>
-			<table>
-				<tr>
-					<td>This website contains plugins for the social network
-						Facebook, Facebook Inc., Menlo Park, California, United States (a
-						&rdquo;Like&rdquo; button). These plugins allow the user's browser
-						to connect directly to the Facebook server. Facebook is then able
-						to collect information about the user on the website (in
-						particular the date and time of access to the website, plus other
-						browser information). If the user clicks on the Facebook
-						&rdquo;Like&rdquo; button while he or she is logged into his or
-						her Facebook, Facebook is also able to link the visit to the
-						website to the user's profile. Further information is available <a
-						href="https://www.facebook.com/help/186325668085084"
-						target="_blank">here</a>. By using this website, you grant your
-						explicit consent to such use of your user information.
-					</td>
+					<td>Haus Sonnenkogel, Lukas Ladner, TVB Paznaun-Ischgl, Bootstrap</td>
 				</tr>
 			</table>
 			<br />
@@ -159,7 +144,7 @@ if (isSummer) {
 						<a href="https://galtuer.com" target="_blank">galtuer.com</a>, <a
 						href="https://www.google.com/maps" target="_blank">Google Maps</a>,
 						<a href="https://www.feratel.com/" target="_blank">Feratel: 
-							Booking & more</a>.
+							Booking & more</a>, <a href="https://getbootstrap.com/" target="_blank">Bootstrap</a>.
 					</td>
 				</tr>
 			</table>
@@ -185,25 +170,19 @@ if (isSummer) {
 				</tr>
 			</table>
 			<br />
-
-			<p>
-				The imprint is the disclosure requirement of the responsible by law
-				(MedG). You can find the source for the imprint for small websites
-				and newsletter <a
-					href="https://www.wko.at/Content.Node/branchen/oe/sparte_iuc/Werbung-und-Marktkommunikation/Professional_Association_Advertising_and_Market_Communicat.html"
-					target="_blank"> here</a>.
-			<p />
 		</div>
 
 	</div>
 	<div id="footer" class="row content coloured">
-		<div class="col-sm-1"></div>
+		<div class="hidden-xs col-sm-1"></div>
 		<div class="col-xs-12 col-sm-2">
-			<a href="/de/impressum">Imprint</a>
+			<a href="/en/imprint">Imprint</a>
 		</div>
-		<div class="col-xs-12">Tschafein 102a, A-6563 Galt&uuml;r</div>
-		<div class="col-xs-12">Phone: +43 681 108 429 74</div>
-		<div class="col-xs-12">
+		<div class="col-xs-12 col-sm-3">Tschafein 102a, A-6563
+			Galt&uuml;r
+		</div>
+		<div class="col-xs-12 col-sm-3">Phone: +43 681 108 429 74</div>
+		<div class="col-xs-12 col-sm-3">
 			Email: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>
 		</div>
 	</div>

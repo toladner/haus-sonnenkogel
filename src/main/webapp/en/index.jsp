@@ -11,8 +11,8 @@
             src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
     <!-- END BOOTSTRAP -->
 
-    <link rel="stylesheet" type="text/css" href="../css.css" media="screen"/>
-
+    <link rel="stylesheet" type="text/css" href="/css.css" media="screen"/>
+    <script src="/js.js"></script>
 
     <%@ page import="java.util.Calendar" %>
     <%
@@ -20,16 +20,11 @@
         boolean isSummer = month > 4 && month < 10;
 
         if (isSummer) {
-            out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../summer.css\" media=\"screen\"/>");
+            out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"/summer.css\" media=\"screen\"/>");
         } else {
-            out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../winter.css\" media=\"screen\"/>");
+            out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"/winter.css\" media=\"screen\"/>");
         }
     %>
-    <link href="https://fonts.googleapis.com/css?family=Raleway"
-          rel="stylesheet">
-    <link
-            href="https://fonts.googleapis.com/css?family=Permanent+Marker&display=swap"
-            rel="stylesheet">
     <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
 
     <!-- META TAGS -->
@@ -209,15 +204,6 @@
                                            aria-hidden="true" style="color: #4267b2"></i> <b>Facebook:</b>
                             <a href="https://www.facebook.com/haussonnenkogel" target="_blank"
                                rel="noreferrer">/haussonnenkogel</a></td>
-                    </tr>
-                    <tr>
-                        <td colspan="3">
-                            <iframe title="Facebook Like Button"
-                                    src="https://www.facebook.com/plugins/like.php?href=https%3A%2F%2Fwww.facebook.com%2Fhaussonnenkogel%2F&width=450&layout=standard&action=like&show_faces=true&share=true&height=80&appId"
-                                    width="100%" height="55px"
-                                    style="border: none; overflow: hidden" scrolling="no"
-                                    frameborder="0" allowTransparency="true"></iframe>
-                        </td>
                     </tr>
                     <tr>
                         <td><br/></td>
@@ -651,9 +637,14 @@
                 </ul>
                 <br/>
                 <br/>
-                <iframe title="Youtube Winter Video"
-                        src="https://www.youtube-nocookie.com/embed/rfFDnNBzovQ" width="100%"
-                        height="325px" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+                <div class="col-xs-12 content text-center" id="youtubeWinterFrame">
+                    Youtube (<a href="https://www.youtube.com/howyoutubeworks/user-settings/privacy/" target="_blank">Privacy Policy</a>) <br/>
+                    <button type="button" class="btn btn-info" onclick='addiframe("<iframe title=\"Youtube Winter Video\"\n src=\"https://www.youtube-nocookie.com/embed/rfFDnNBzovQ\" width=\"100%\"\n height=\"325px\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>", "youtubeWinterFrame")'>
+                        Cookies akzeptieren
+                    </button>
+                </div>
+                <br/>
             </div>
         </div>
         <div class="col-xs-12 col-md-6">
@@ -688,9 +679,14 @@
                                 target="_blank" rel="noreferrer">More information here.</a>
                     </li>
                 </ul>
-                <iframe title="Youtube Summer Video"
-                        src="https://www.youtube-nocookie.com/embed/9N1XGXfCjpo" width="100%"
-                        height="325px" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+                <div class="col-xs-12 content text-center" id="youtubeSummerFrame">
+                    Youtube (<a href="https://www.youtube.com/howyoutubeworks/user-settings/privacy/" target="_blank">Privacy Policy</a>) <br/>
+                    <button type="button" class="btn btn-info" onclick='addiframe("<iframe title=\"Youtube Summer Video\"\n                        src=\"https://www.youtube-nocookie.com/embed/9N1XGXfCjpo\" width=\"100%\"\n                        height=\"325px\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>", "youtubeSummerFrame")'>
+                        Cookies akzeptieren
+                    </button>
+                </div>
+                <br/>
             </div>
         </div>
     </div>
@@ -699,17 +695,19 @@
             <h2>BOOKING REQUEST</h2>
         </div>
         <div class="col-xs-12 content">
-            You can book the holiday flat via this website or via <a
+            You can book the holiday flat via this website (Feratel: Booking & more) or via <a
                 href="http://www.galtuer.com/en/galtuer/ferienwohnung-appartement/sonnenkogel_dr68075"
                 target="_blank" rel="noreferrer">galtuer.com</a>. The <a
                 href="https://www.wko.at/Content.Node/branchen/oe/Hotellerie/AGBH_englisch.pdf"
                 target="_blank" rel="noreferrer">general terms and condition
             for the hotel industry</a> apply on both variants.
 
-            <iframe title="Buchung"
-                    src="https://direct.bookingandmore.com/accommodation/e5a2afbf-15b9-4ed5-87e0-d913d179c36c#/?lang=en"
-                    width="100%" height="2300px"
-                    style="border: none; overflow: hidden;"></iframe>
+            <div class="col-xs-12 content text-center" id="bookingFrame">
+                Feratel: Booking & more (<a href="https://my.bookingandmore.com/privacy_policy" target="_blank">Privacy Policy</a>) <br/>
+                <button type="button" class="btn btn-info" onclick='addiframe("<iframe title=\"Buchung\" src=\"https://direct.bookingandmore.com/accommodation/e5a2afbf-15b9-4ed5-87e0-d913d179c36c#/?lang=en\" width=\"100%\" height=\"2300px\" style=\"border: none; overflow: hidden;\"></iframe>", "bookingFrame")'>
+                    Cookies akzeptieren
+                </button>
+            </div>
 
             <div class="col-xs-12 space-before content secfont"
                  style="text-align: center;">
@@ -719,14 +717,15 @@
         </div>
 
         <div id="map" class="row next-chapter">
-            <div class="col-xs-12 content coloured">
+            <div class="col-xs-12 content coloured space-after">
                 <h2>Map</h2>
             </div>
-            <div class="col-xs-12 content">
-                <iframe title="Map"
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk"
-                        width="100%" height="450" frameborder="0" style="border: 0;"
-                        allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+
+            <div class="col-xs-12 content text-center" id="mapsFrame">
+                Google Maps (<a href="https://maps.google.com/intl/en-US/policies/privacy/" target="_blank">Privacy Policy</a>) <br/>
+                <button type="button" class="btn btn-info" onclick='addiframe("<iframe title=\"Karte\"\n                    src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk\"\n                    width=\"100%\" height=\"450\" frameborder=\"0\" style=\"border: 0;\"\n                    allowfullscreen=\"\" aria-hidden=\"false\" tabindex=\"0\"></iframe>", "mapsFrame")'>
+                    Cookies akzeptieren
+                </button>
             </div>
         </div>
 
@@ -802,18 +801,21 @@
         </div>
     </div>
 
-    <div id="footer" class="row content coloured">
-        <div class="hidden-xs col-sm-1"></div>
-        <div class="col-xs-12 col-sm-2">
-            <a href="/en/imprint">Imprint</a>
-        </div>
-        <div class="col-xs-12 col-sm-3">Tschafein 102a, A-6563
-            Galt&uuml;r
-        </div>
-        <div class="col-xs-12 col-sm-3">Phone: +43 681 108 429 74</div>
-        <div class="col-xs-12 col-sm-3">
-            Email: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>
-        </div>
+</div>
+
+
+<div id="footer" class="row content coloured">
+    <div class="hidden-xs col-sm-1"></div>
+    <div class="col-xs-12 col-sm-2">
+        <a href="/en/imprint">Imprint</a>
     </div>
+    <div class="col-xs-12 col-sm-3">Tschafein 102a, A-6563
+        Galt&uuml;r
+    </div>
+    <div class="col-xs-12 col-sm-3">Phone: +43 681 108 429 74</div>
+    <div class="col-xs-12 col-sm-3">
+        Email: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>
+    </div>
+</div>
 </body>
 </html>
