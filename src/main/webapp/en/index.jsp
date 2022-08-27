@@ -11,8 +11,8 @@
             src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
     <!-- END BOOTSTRAP -->
 
-    <link rel="stylesheet" type="text/css" href="../css.css" media="screen"/>
-
+    <link rel="stylesheet" type="text/css" href="/css.css" media="screen"/>
+    <script src="/js.js"></script>
 
     <%@ page import="java.util.Calendar" %>
     <%
@@ -20,16 +20,11 @@
         boolean isSummer = month > 4 && month < 10;
 
         if (isSummer) {
-            out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../summer.css\" media=\"screen\"/>");
+            out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"/summer.css\" media=\"screen\"/>");
         } else {
-            out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"../winter.css\" media=\"screen\"/>");
+            out.println("<link rel=\"stylesheet\" type=\"text/css\" href=\"/winter.css\" media=\"screen\"/>");
         }
     %>
-    <link href="https://fonts.googleapis.com/css?family=Raleway"
-          rel="stylesheet">
-    <link
-            href="https://fonts.googleapis.com/css?family=Permanent+Marker&display=swap"
-            rel="stylesheet">
     <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
 
     <!-- META TAGS -->
@@ -37,7 +32,7 @@
     <meta property="og:url"
           content="https://haus-sonnenkogel.appspot.com/en"/>
     <meta property="og:description"
-          content="Beautiful holiday flat in good location between Ischgl and Galtür">
+          content="Beautiful holiday flat in good location between Ischgl and Galt&uuml;r">
     <%
         if (isSummer) {
             out.println("<meta property=\"og:image\" content=\"/pic/houseSummer.jpg\"/>");
@@ -51,7 +46,7 @@
     <meta name="description"
           content="In the holiday flat Haus Sonnenkogel you'll find an accommodation for 4-5 people in Galt&uuml;r. The bus stop to the ski area of Galt&uuml;r and of Ischgl is in front of the holiday flat. The holiday flat is in perfect location to get to all activities in Galt&uuml;r and in Ischgl in the winter (skiing, cross-country skiing / loipe, ice-skating etc.) as well as in the summer (hiking, climbing, mountain biking etc.).">
     <meta name="keywords"
-          content="holiday flats, Ischgl, Galtür, Apartments, Winter, Summer, Winter in Ischgl, Winter in Galtür, Summer in Galtür, Summer in Ischgl, house, Haus, Sonnenkogel, holiday, mountains, skiing, Austria">
+          content="holiday flats, Ischgl, Galt&uuml;r, Apartments, Winter, Summer, Winter in Ischgl, Winter in Galt&uuml;r, Summer in Galt&uuml;r, Summer in Ischgl, house, Haus, Sonnenkogel, holiday, mountains, skiing, Austria">
     <meta name="geo.region" content="AT-7">
     <meta name="geo.country" content="Austria">
     <meta name="geo.a2" content="Tyrol">
@@ -63,7 +58,7 @@
     <meta name="ICBM" content="46.97538, 10.20638"/>
 
     <link rel="shortcut icon" type="image/x-icon" href="../pic/sun.ico"/>
-    <title>Haus Sonnenkogel - Holiday Flat Galtür / Ischgl</title>
+    <title>Haus Sonnenkogel - Holiday Flat Galt&uuml;r / Ischgl</title>
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <meta charset="UTF-8">
@@ -115,29 +110,6 @@
 <div class="container">
     <!-- Section 1 -->
     <div class="row next-chapter">
-        <div class="row">
-            <%
-                if (isSummer) {
-            %>
-
-            <div class="hidden-12 content coloured">
-                <marquee>
-                    +++ With the Silvretta Carld holiday guests get to spend a picture
-                    book summer holiday. Plenty of discounts await! <a
-                        href="https://www.galtuer.com/en/Active/Active-Summer/Silvretta-Card"
-                        target="_blank" rel="noreferrer">More information here.</a> +++
-                </marquee>
-            </div>
-        </div>
-        <%
-        } else {
-            // no winter banner
-        %>
-
-        <%
-            }
-        %>
-
 
         <div class="row">
             <div class="col-xs-1 hidden-sm hidden-md hidden-lg"></div>
@@ -200,7 +172,7 @@
                     <%
                         String color = "#000000";
                         if (isSummer) {
-                            color = "#58801c";
+                            color = "#8e0000";
                         } else {
                             color = "#004a84";
                         }
@@ -229,18 +201,9 @@
                     </tr>
                     <tr>
                         <td colspan="3"><i class="fa fa-facebook-official"
-                                           aria-hidden="true" style="color: #4267b2"></i> <a
-                                href="https://www.facebook.com/haussonnenkogel" target="_blank"
-                                rel="noreferrer">facebook.com/haussonnenkogel/</a></td>
-                    </tr>
-                    <tr>
-                        <td colspan="3">
-                            <iframe title="Facebook Like Button"
-                                    src="https://www.facebook.com/plugins/like.php?href=https%3A%2F%2Fwww.facebook.com%2Fhaussonnenkogel%2F&width=450&layout=standard&action=like&show_faces=true&share=true&height=80&appId"
-                                    width="100%" height="55px"
-                                    style="border: none; overflow: hidden" scrolling="no"
-                                    frameborder="0" allowTransparency="true"></iframe>
-                        </td>
+                                           aria-hidden="true" style="color: #4267b2"></i> <b>Facebook:</b>
+                            <a href="https://www.facebook.com/haussonnenkogel" target="_blank"
+                               rel="noreferrer">/haussonnenkogel</a></td>
                     </tr>
                     <tr>
                         <td><br/></td>
@@ -320,6 +283,29 @@
         </div>
         <div class="hidden-xs col-sm-3 content"></div>
     </div>
+
+    <div class="row">
+        <%
+            if (isSummer) {
+        %>
+
+        <div class="hidden-12 content">
+            <marquee>
+                +++ With the Silvretta Card guests get to spend a picture
+                book summer holiday. Plenty of discounts await! <a
+                    href="https://www.galtuer.com/en/Active/Active-Summer/Silvretta-Card"
+                    target="_blank" rel="noreferrer">More information here.</a> +++
+            </marquee>
+        </div>
+    </div>
+        <%
+        } else {
+            // no winter banner
+        %>
+
+        <%
+            }
+        %>
 
 
         <%
@@ -463,7 +449,7 @@
         </div>
         <div class="col-xs-2 hidden-sm hidden-md hidden-lg"></div>
         <div class="col-xs-8 col-sm-4">
-            <img alt="layout" src="/pic/flat/layout.jpg"/>
+            <a href="/pic/flat/layout.png" target="_blank"><img alt="layout" src="/pic/flat/layout.png"/></a>
         </div>
 
         <div class="col-xs-12 col-lg-12 content secfont"
@@ -485,37 +471,61 @@
             <li data-target="" data-slide-to="6"></li>
             <li data-target="" data-slide-to="7"></li>
             <li data-target="" data-slide-to="8"></li>
+            <li data-target="" data-slide-to="9"></li>
+            <li data-target="" data-slide-to="10"></li>
+            <li data-target="" data-slide-to="11"></li>
+            <li data-target="" data-slide-to="12"></li>
+            <li data-target="" data-slide-to="13"></li>
+            <li data-target="" data-slide-to="14"></li>
         </ol>
 
         <!-- Wrapper for slides -->
         <div class="carousel-inner"
              style="width: 100%; max-height: 620px !important;">
             <div class="item active">
-                <img src="/pic/flat/1.jpg" alt="holiday flat">
+                <img src="/pic/flat/22/20220611_103013.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/2.jpg" alt="holiday flat">
+                <img src="/pic/flat/22/20220611_103239.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/3.jpg" alt="holiday flat">
+                <img src="/pic/flat/22/20220611_103305.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/4.jpg" alt="holiday flat">
+                <img src="/pic/flat/22/20220611_103414.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/5.jpg" alt="holiday flat">
+                <img src="/pic/flat/22/20220611_103712.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/6.jpg" alt="holiday flat">
+                <img src="/pic/flat/22/20220611_103901.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/7.jpg" alt="holiday flat">
+                <img src="/pic/flat/22/20220611_103956.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/8.jpg" alt="Ferienwohnung">
+                <img src="/pic/flat/22/20220611_104340.jpg" alt="Ferienwohnung">
             </div>
             <div class="item">
-                <img src="/pic/flat/9.jpg" alt="Ferienwohnung">
+                <img src="/pic/flat/22/20220611_104432.jpg" alt="Ferienwohnung">
+            </div>
+            <div class="item">
+                <img src="/pic/flat/22/20220611_104656.jpg" alt="Ferienwohnung">
+            </div>
+            <div class="item">
+                <img src="/pic/flat/22/20220611_105018.jpg" alt="Ferienwohnung">
+            </div>
+            <div class="item">
+                <img src="/pic/flat/22/20220611_105106.jpg" alt="Ferienwohnung">
+            </div>
+            <div class="item">
+                <img src="/pic/flat/22/20220611_105249.jpg" alt="Ferienwohnung">
+            </div>
+            <div class="item">
+                <img src="/pic/flat/22/20220611_105458.jpg" alt="Ferienwohnung">
+            </div>
+            <div class="item">
+                <img src="/pic/flat/22/20220611_105913.jpg" alt="Ferienwohnung">
             </div>
         </div>
 
@@ -580,8 +590,8 @@
                 <li>Grocery shop <a
                         href="http://www.galtuer.com/en/service/info-a-z/m-preis-galtur_az76865"
                         target="_blank" rel="noreferrer">M-Preis</a></li>
-                <li>Doctor and pharmacy <a href="https://arzt-galtuer.at/"
-                                           target="_blank" rel="noreferrer">Dr Lechner</a></li>
+                <li>Doctor and pharmacy <a href="https://www.ischgl.com/en/More/Service-area/Ischgl-A-Z/Doctor-Walser-Andreas_isd_172527"
+                                           target="_blank" rel="noreferrer">Dr Walser</a></li>
                 <li><a
                         href="http://www.galtuer.com/en/active/ski-winter/service-package/ski-bus"
                         target="_blank" rel="noreferrer">Bus timetable</a></li>
@@ -627,9 +637,14 @@
                 </ul>
                 <br/>
                 <br/>
-                <iframe title="Youtube Winter Video"
-                        src="https://www.youtube-nocookie.com/embed/rfFDnNBzovQ" width="100%"
-                        height="325px" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+                <div class="col-xs-12 content text-center" id="youtubeWinterFrame">
+                    Youtube (<a href="https://www.youtube.com/howyoutubeworks/user-settings/privacy/" target="_blank">Privacy Policy</a>) <br/>
+                    <button type="button" class="btn btn-info" onclick='addiframe("<iframe title=\"Youtube Winter Video\"\n src=\"https://www.youtube-nocookie.com/embed/rfFDnNBzovQ\" width=\"100%\"\n height=\"325px\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>", "youtubeWinterFrame")'>
+                        Cookies akzeptieren
+                    </button>
+                </div>
+                <br/>
             </div>
         </div>
         <div class="col-xs-12 col-md-6">
@@ -664,9 +679,14 @@
                                 target="_blank" rel="noreferrer">More information here.</a>
                     </li>
                 </ul>
-                <iframe title="Youtube Summer Video"
-                        src="https://www.youtube-nocookie.com/embed/9N1XGXfCjpo" width="100%"
-                        height="325px" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+                <div class="col-xs-12 content text-center" id="youtubeSummerFrame">
+                    Youtube (<a href="https://www.youtube.com/howyoutubeworks/user-settings/privacy/" target="_blank">Privacy Policy</a>) <br/>
+                    <button type="button" class="btn btn-info" onclick='addiframe("<iframe title=\"Youtube Summer Video\"\n                        src=\"https://www.youtube-nocookie.com/embed/9N1XGXfCjpo\" width=\"100%\"\n                        height=\"325px\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>", "youtubeSummerFrame")'>
+                        Cookies akzeptieren
+                    </button>
+                </div>
+                <br/>
             </div>
         </div>
     </div>
@@ -675,17 +695,19 @@
             <h2>BOOKING REQUEST</h2>
         </div>
         <div class="col-xs-12 content">
-            You can book the holiday flat via this website or via <a
+            You can book the holiday flat via this website (Feratel: Booking & more) or via <a
                 href="http://www.galtuer.com/en/galtuer/ferienwohnung-appartement/sonnenkogel_dr68075"
                 target="_blank" rel="noreferrer">galtuer.com</a>. The <a
                 href="https://www.wko.at/Content.Node/branchen/oe/Hotellerie/AGBH_englisch.pdf"
                 target="_blank" rel="noreferrer">general terms and condition
             for the hotel industry</a> apply on both variants.
 
-            <iframe title="Buchung"
-                    src="https://direct.bookingandmore.com/accommodation/e5a2afbf-15b9-4ed5-87e0-d913d179c36c#/?lang=en"
-                    width="100%" height="2300px"
-                    style="border: none; overflow: hidden;"></iframe>
+            <div class="col-xs-12 content text-center" id="bookingFrame">
+                Feratel: Booking & more (<a href="https://my.bookingandmore.com/privacy_policy" target="_blank">Privacy Policy</a>) <br/>
+                <button type="button" class="btn btn-info" onclick='addiframe("<iframe title=\"Buchung\" src=\"https://direct.bookingandmore.com/accommodation/e5a2afbf-15b9-4ed5-87e0-d913d179c36c#/?lang=en\" width=\"100%\" height=\"2300px\" style=\"border: none; overflow: hidden;\"></iframe>", "bookingFrame")'>
+                    Cookies akzeptieren
+                </button>
+            </div>
 
             <div class="col-xs-12 space-before content secfont"
                  style="text-align: center;">
@@ -695,14 +717,15 @@
         </div>
 
         <div id="map" class="row next-chapter">
-            <div class="col-xs-12 content coloured">
+            <div class="col-xs-12 content coloured space-after">
                 <h2>Map</h2>
             </div>
-            <div class="col-xs-12 content">
-                <iframe title="Map"
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk"
-                        width="100%" height="450" frameborder="0" style="border: 0;"
-                        allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+
+            <div class="col-xs-12 content text-center" id="mapsFrame">
+                Google Maps (<a href="https://maps.google.com/intl/en-US/policies/privacy/" target="_blank">Privacy Policy</a>) <br/>
+                <button type="button" class="btn btn-info" onclick='addiframe("<iframe title=\"Karte\"\n                    src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk\"\n                    width=\"100%\" height=\"450\" frameborder=\"0\" style=\"border: 0;\"\n                    allowfullscreen=\"\" aria-hidden=\"false\" tabindex=\"0\"></iframe>", "mapsFrame")'>
+                    Cookies akzeptieren
+                </button>
             </div>
         </div>
 
@@ -713,7 +736,7 @@
             <div class="col-xs-12 content">
                 <h3>Apiary</h3>
                 <p>Our apiary is located at the edge of a wood about 100 meter
-                    from the parking area to the Friedrichshafnerhütte. It contains up
+                    from the parking area to the Friedrichshafnerh&uuml;tte. It contains up
                     to six bee colonies.</p>
                 <br/>
                 <h3>Natural Honey</h3>
@@ -778,18 +801,21 @@
         </div>
     </div>
 
-    <div id="footer" class="row content coloured">
-        <div class="hidden-xs col-sm-1"></div>
-        <div class="col-xs-6 col-sm-2">
-            <a href="/en/imprint">Imprint</a>
-        </div>
-        <div class="col-xs-6 col-sm-3">Tschafein 102a, A-6563
-            Galt&uuml;r
-        </div>
-        <div class="col-xs-6 col-sm-3">Phone: +43 681 108 429 74</div>
-        <div class="col-xs-6 col-sm-3">
-            Email: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>
-        </div>
+</div>
+
+
+<div id="footer" class="row content coloured">
+    <div class="hidden-xs col-sm-1"></div>
+    <div class="col-xs-12 col-sm-2">
+        <a href="/en/imprint">Imprint</a>
     </div>
+    <div class="col-xs-12 col-sm-3">Tschafein 102a, A-6563
+        Galt&uuml;r
+    </div>
+    <div class="col-xs-12 col-sm-3">Phone: +43 681 108 429 74</div>
+    <div class="col-xs-12 col-sm-3">
+        Email: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>
+    </div>
+</div>
 </body>
 </html>

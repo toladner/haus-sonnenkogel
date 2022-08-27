@@ -2,17 +2,21 @@ html {
 	scroll-behavior: smooth;
 }
 
+@font-face
+{
+	font-family: "Raleway";
+	src: url("/fonts/Raleway-Regular.ttf") format("truetype");
+}
+
 body {
 	padding: 0px;
-	font-family: 'Raleway', sans-serif;
+	font-family: "Raleway";
 	font-size: medium;
 	color: black;
-	background-color: #f1f1f1;
-	background-image: url("./pic/background.png");
+	background-size: auto;
 }
 
 .container, .background {
-	background-color: #f1f1f1;
 	min-height: 200px; /* for booking loading */
 }
 
@@ -22,6 +26,12 @@ body {
 
 .coloured {
 	cursor: -webkit-grab; cursor: grab;
+}
+
+@font-face
+{
+	font-family: "Permanent Marker";
+	src: url("/fonts/PermanentMarker-Regular.ttf") format("truetype");
 }
 
 .secfont {
