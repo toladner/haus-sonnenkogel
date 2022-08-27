@@ -3,12 +3,9 @@
 <head>
     <!-- START BOOTSTRAP -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet"
-          href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-    <script
-            src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-    <script
-            src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="/bootstrap/bootstrap_3.3.7.css">
+    <script src="/bootstrap/bootstrap_3.3.7.js"></script>
+    <script src="/jquery/jquery_3.3.1.js"></script>
     <!-- END BOOTSTRAP -->
 
     <link rel="stylesheet" type="text/css" href="/css.css" media="screen"/>
@@ -58,24 +55,11 @@
     <meta name="ICBM" content="46.97538, 10.20638"/>
     <link rel="shortcut icon" type="image/x-icon" href="../pic/sun.ico"/>
     <title>Haus Sonnenkogel - Ferienwohnung Galt&uuml;r / Ischgl</title>
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="/fonts/kit_fontawesome_8462c933be.js"></script>
     <meta charset="UTF-8">
 </head>
 
 <body data-spy="scroll" data-target=".navbar" data-offset="50">
-<div id="fb-root"></div>
-<script>
-    (function (d, s, id) {
-        var js, fjs = d.getElementsByTagName(s)[0];
-        if (d.getElementById(id))
-            return;
-        js = d.createElement(s);
-        js.id = id;
-        js.src = "https://connect.facebook.net/de_DE/sdk.js#xfbml=1&version=v2.10";
-        fjs.parentNode.insertBefore(js, fjs);
-    }(document, 'script', 'facebook-jssdk'));
-</script>
 
 <nav id="custom-bootstrap-menu"
      class="navbar navbar-default navbar-fixed-top">
@@ -650,7 +634,8 @@
                 <div class="col-xs-12 content text-center" id="youtubeWinterFrame">
                     Youtube (<a href="https://www.youtube.com/howyoutubeworks/user-settings/privacy/" target="_blank">Datenschutzerkl&auml;rung</a>)
                     <br/>
-                    <button type="button" class="btn btn-info" onclick='addiframe("<iframe title=\"Youtube Winter Video\"\n src=\"https://www.youtube-nocookie.com/embed/rfFDnNBzovQ\" width=\"100%\"\n height=\"325px\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>", "youtubeWinterFrame")'>
+                    <button type="button" class="btn btn-info"
+                            onclick='addiframe("<iframe title=\"Youtube Winter Video\"\n src=\"https://www.youtube-nocookie.com/embed/rfFDnNBzovQ\" width=\"100%\"\n height=\"325px\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>", "youtubeWinterFrame")'>
                         Cookies akzeptieren
                     </button>
                 </div>
@@ -696,7 +681,8 @@
                 <div class="col-xs-12 content text-center" id="youtubeSummerFrame">
                     Youtube (<a href="https://www.youtube.com/howyoutubeworks/user-settings/privacy/" target="_blank">Datenschutzerkl&auml;rung</a>)
                     <br/>
-                    <button type="button" class="btn btn-info" onclick='addiframe("<iframe title=\"Youtube Summer Video\"\n                        src=\"https://www.youtube-nocookie.com/embed/9N1XGXfCjpo\" width=\"100%\"\n                        height=\"325px\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>", "youtubeSummerFrame")'>
+                    <button type="button" class="btn btn-info"
+                            onclick='addiframe("<iframe title=\"Youtube Summer Video\"\n                        src=\"https://www.youtube-nocookie.com/embed/9N1XGXfCjpo\" width=\"100%\"\n                        height=\"325px\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>", "youtubeSummerFrame")'>
                         Cookies akzeptieren
                     </button>
                 </div>
@@ -721,7 +707,8 @@
 
         <div class="col-xs-12 content text-center" id="bookingFrame">
             Feratel: Booking & more (<a href="https://my.bookingandmore.com/privacy_policy" target="_blank">Datenschutzerkl&auml;rung</a>) <br/>
-            <button type="button" class="btn btn-info" onclick='addiframe("<iframe title=\"Buchung\" src=\"https://direct.bookingandmore.com/accommodation/e5a2afbf-15b9-4ed5-87e0-d913d179c36c#/?lang=de\" width=\"100%\" height=\"2300px\" style=\"border: none; overflow: hidden;\"></iframe>", "bookingFrame")'>
+            <button type="button" class="btn btn-info"
+                    onclick='addiframe("<iframe title=\"Buchung\" src=\"https://direct.bookingandmore.com/accommodation/e5a2afbf-15b9-4ed5-87e0-d913d179c36c#/?lang=de\" width=\"100%\" height=\"2300px\" style=\"border: none; overflow: hidden;\"></iframe>", "bookingFrame")'>
                 Cookies akzeptieren
             </button>
         </div>
@@ -741,7 +728,8 @@
 
         <div class="col-xs-12 content text-center" id="mapsFrame">
             Google Maps (<a href="https://maps.google.com/intl/en-US/policies/privacy/" target="_blank">Datenschutzerkl&auml;rung</a>) <br/>
-            <button type="button" class="btn btn-info" onclick='addiframe("<iframe title=\"Karte\"\n                    src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk\"\n                    width=\"100%\" height=\"450\" frameborder=\"0\" style=\"border: 0;\"\n                    allowfullscreen=\"\" aria-hidden=\"false\" tabindex=\"0\"></iframe>", "mapsFrame")'>
+            <button type="button" class="btn btn-info"
+                    onclick='addiframe("<iframe title=\"Karte\"\n                    src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk\"\n                    width=\"100%\" height=\"450\" frameborder=\"0\" style=\"border: 0;\"\n                    allowfullscreen=\"\" aria-hidden=\"false\" tabindex=\"0\"></iframe>", "mapsFrame")'>
                 Cookies akzeptieren
             </button>
         </div>
