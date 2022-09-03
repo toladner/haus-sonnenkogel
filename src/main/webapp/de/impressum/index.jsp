@@ -4,8 +4,8 @@
     <!-- START BOOTSTRAP -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="/bootstrap/bootstrap_3.3.7.css">
-    <script src="/bootstrap/bootstrap_3.3.7.js"></script>
     <script src="/jquery/jquery_3.3.1.js"></script>
+    <script src="/bootstrap/bootstrap_3.3.7.js"></script>
     <!-- END BOOTSTRAP -->
 
     <link rel="stylesheet" type="text/css" href="/css.css"
