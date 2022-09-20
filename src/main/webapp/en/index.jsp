@@ -691,7 +691,8 @@
             <div class="col-xs-12 content text-center" id="bookingFrame">
                 Feratel: Booking & more (<a href="https://my.bookingandmore.com/privacy_policy" target="_blank">Privacy Policy</a>) <br/>
                 <button type="button" class="btn btn-info"
-                        onclick='addiframe("<iframe title=\"Buchung\" src=\"https://direct.bookingandmore.com/accommodation/e5a2afbf-15b9-4ed5-87e0-d913d179c36c#/?lang=en\" width=\"100%\" height=\"2300px\" style=\"border: none; overflow: hidden;\"></iframe>", "bookingFrame")'>
+                        onclick='addiframe("<div class=\"col-xs-12 text-center\"><iframe src=\"badge.html\" width=\"130px\" height=\"130px\" style=\"border: none; overflow: hidden;\"></iframe></div>" +
+                      "<iframe title=\"Buchung\" src=\"https://direct.bookingandmore.com/accommodation/e5a2afbf-15b9-4ed5-87e0-d913d179c36c#/?lang=en\" width=\"100%\" height=\"2300px\" style=\"border: none; overflow: hidden;\"></iframe>", "bookingFrame")'>
                     Cookies akzeptieren
                 </button>
             </div>
