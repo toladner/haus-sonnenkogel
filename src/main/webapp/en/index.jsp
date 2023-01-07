@@ -209,22 +209,22 @@
                 In the hamlet Tschaffein, with a beautiful view at the alpine world
                 lies our house at the entrance of the climatic spa <a
                     href="https://www.galtuer.com/en" target="_blank" rel="noreferrer">Galt&uuml;r</a>.
+                Our comfortable <a href="#apartment">Apartment
+                &bdquo;Silvretta&rdquo;</a> is located on the second floor and offers
+                rooms for 4-5 persons.
             </p>
             <p>
-                Due to the excellent location are we the perfect starting point for
+                Due to the excellent location, we are the perfect starting point for
                 <a href="https://www.galtuer.com/en/Active/Active-Summer/Biking"
-                   , target="_blank" rel="noreferrer">bicycling tours</a> (cycling
-                track directly at the house), <a
+                   , target="_blank" rel="noreferrer">bicycling tours</a>, <a
                     href="https://www.galtuer.com/en/Active/Active-Summer/Hiking"
-                    target="_blank" rel="noreferrer">hillwalking, hikes</a>, <a
-                    href=https://www.galtuer.com/en/Active/Active-Summer/Climbing-bouldering/Vie-ferrate
-                "
-                target="_blank" rel="noreferrer">via Ferrata</a>, <a
+                    target="_blank" rel="noreferrer">hiking</a>, <a
+                    href="https://www.galtuer.com/en/Active/Active-Summer/Bouldering-Climbing"
+                target="_blank" rel="noreferrer">bouldering</a>, <a
                     href="https://www.galtuer.com/en/Active/Action-in-Galtuer/Paragliding-hang-gliding"
                     target="_blank" rel="noreferrer">paragliding</a>, <a
                     href="https://www.galtuer.com/de/Active/Active-Winter/Abseits-der-Piste/Langlaufen"
-                    target="_blank" rel="noreferrer">cross-country skiing</a> (the
-                cross-country ski track starts next to the house) and <a
+                    target="_blank" rel="noreferrer">cross-country skiing</a>, and <a
                     href="https://www.galtuer.com/en/Active/Active-Winter/Off-piste-activities/Cross-country-skiing"
                     target="_blank" rel="noreferrer">skiing</a> in the ski areas <a
                     href="https://www.galtuer.com/en/Active/Active-Winter/Skiing-in-Galtuer"
@@ -238,13 +238,12 @@
                 7 km, <a href="https://www.kappl.com/en" target="_blank"
                          rel="noreferrer">Kappl</a> 20 km and <a
                     href="https://www.see.at/en" target="_blank" rel="noreferrer">See</a>
-                in the valley &bdquo;Paznaun&rdquo; is about 30 km away. The free
-                ski bus is one minute from the house away.</b>
+                in the valley &bdquo;Paznaun&rdquo; is about 30 km away.
             </p>
+
             <p>
-                Our comfortable <a href="#apartment">Apartment
-                &bdquo;Silvretta&rdquo;</a> is located on the second floor and offers
-                rooms for 4-5 persons.
+                The bus in both directions departs directly in front of the house.
+                You can also start many activities directly from the house (cross-country skiing, bicycle tours, hikes).
             </p>
         </div>
 
@@ -270,7 +269,7 @@
 
     <div class="row">
         <%
-            if (isSummer) {
+            if (isSummer && false) {
         %>
 
         <div class="hidden-12 content">
@@ -563,12 +562,14 @@
                 <li>Skipass Calculator <a
                         href="https://www.ischgl.com/en/Booking/Ski-pass-calculator"
                         target="_blank" rel="noreferrer">Ischgl</a></li>
-                <%
-                    }
-                %>
                 <li>Ski school <a
                         href="http://www.schischule-galtuer.at/en/welcome.html"
                         target="_blank" rel="noreferrer">Silvretta Galt&uuml;r</a></li>
+                <%
+                    }
+                %>
+                <li><a href="https://www.silvrettatherme.at/en"
+                              target="_blank" rel="noreferrer">Silvretta spa</a> in Ischgl</li>
                 <li>Museum <a href="http://www.alpinarium.at/en/start.html"
                               target="_blank" rel="noreferrer">Alpinarium</a></li>
                 <li>Grocery shop <a
@@ -657,11 +658,6 @@
                             href="https://www.galtuer.com/en/More/Service/Galtuer-A-Z/Stafali-Weiher_isd_173873"
                             target="_blank" rel="noreferrer">&bdquo;Stafali&rdquo;</a> with
                         three barbecue places and swimming opportunity
-                    </li>
-                    <li>With the Silvretta Carld holiday guests get to spend a
-                        picture book summer holiday. Plenty of discounts await! <a
-                                href="https://www.galtuer.com/en/Active/Active-Summer/Silvretta-Card"
-                                target="_blank" rel="noreferrer">More information here.</a>
                     </li>
                 </ul>
 

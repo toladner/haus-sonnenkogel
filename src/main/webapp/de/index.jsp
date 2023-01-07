@@ -208,13 +208,15 @@
                 Im Weiler Tschaffein, mit wundervollem Blick auf die Bergwelt liegt
                 unser Haus am Ortseingang vom Luftkurort <a
                     href="https://www.galtuer.com/de" target="_blank" rel="noreferrer">Galt&uuml;r</a>.
+                Unsere gem&uuml;tliche <a href="#ferienwohnung">Ferienwohnung
+                &bdquo;Silvretta&rdquo;</a> befindet sich im zweiten Stock und bietet
+                Platz f&uuml;r 4-5 Personen.
             </p>
             <p>
                 Durch die ausgezeichnete Lage sind wir der perfekte Ausgangspunkt
                 f&uuml;r <a
                     href="https://www.galtuer.com/de/Active/Active-Summer/Biken"
-                    , target="_blank" rel="noreferrer">Radtouren</a> (Radweg direkt
-                beim Haus), <a
+                    , target="_blank" rel="noreferrer">Radtouren</a>, <a
                     href="https://www.galtuer.com/de/Active/Active-Summer/Wandern"
                     target="_blank" rel="noreferrer">Bergtouren, Wanderungen</a>, <a
                     href="https://www.galtuer.com/de/Active/Active-Summer/Klettern-Bouldern/Klettersteige"
@@ -222,8 +224,7 @@
                     href="https://www.galtuer.com/de/Active/Action-in-Galtuer/Paragleiten-Drachenfliegen"
                     target="_blank" rel="noreferrer">Paragliding</a>, <a
                     href="https://www.galtuer.com/de/Active/Active-Winter/Abseits-der-Piste/Langlaufen"
-                    target="_blank" rel="noreferrer">Langlaufen</a> (die Langlaufloipe
-                befindet sich direkt beim Haus) und <a
+                    target="_blank" rel="noreferrer">Langlaufen</a> und <a
                     href="https://www.galtuer.com/de/Active/Active-Winter/Skifahren-in-Galtuer"
                     target="_blank" rel="noreferrer">Skifahren</a> in den Skigebieten
                 <a
@@ -238,13 +239,12 @@
                 7 km, <a href="https://www.kappl.com/de" target="_blank"
                          rel="noreferrer">Kappl</a> 20 km und <a
                     href="https://www.see.at/de" target="_blank" rel="noreferrer">See</a>
-                im Paznauntal ist knapp 30 km entfernt. Der Gratis Ski Bus ist eine
-                Minute vom Haus entfernt.</b>
+                im Paznauntal ist knapp 30 km entfernt.
             </p>
+
             <p>
-                Unsere sehr gem&uuml;tliche <a href="#ferienwohnung">Ferienwohnung
-                &bdquo;Silvretta&rdquo;</a> befindet sich im zweiten Stock und bietet
-                Platz f&uuml;r 4-5 Personen.
+                Der Bus in beide Richtungen h&auml;lt direkt vor dem Haus.
+                Mit vielen Aktivit&auml;ten kann ebenfalls direkt vom Haus aus begonnen werden (Loipe, Radweg, Wanderungen).
             </p>
         </div>
 
@@ -269,7 +269,7 @@
     </div>
 
     <%
-        if (isSummer) {
+        if (isSummer && false) {
     %>
     <div class="row space-before">
         <div class="hidden-12 content">
@@ -568,11 +568,14 @@
                 <li>Skipass Rechner <a
                         href="https://ischgl.skiticketshop.com/calculator/"
                         target="_blank" rel="noreferrer">Ischgl</a></li>
+                <li>Schischule <a href="http://www.schischule-galtuer.at/"
+                                  target="_blank" rel="noreferrer">Silvretta Galt&uuml;r</a></li>
                 <%
                     }
                 %>
-                <li>Schischule <a href="http://www.schischule-galtuer.at/"
-                                  target="_blank" rel="noreferrer">Silvretta Galt&uuml;r</a></li>
+                <li><a href="https://www.silvrettatherme.at/de"
+                       target="_blank" rel="noreferrer">Silvretta Therme</a> in Ischgl
+                </li>
                 <li>Erlebnismuseum <a href="http://www.alpinarium.at/"
                                       target="_blank" rel="noreferrer">Alpinarium</a></li>
                 <li>Lebensmittelladen <a
@@ -669,12 +672,6 @@
                             href="https://www.galtuer.com/de/More/Service/Galtuer-A-Z/Stafali-Weiher_isd_173873"
                             target="_blank" rel="noreferrer">&bdquo;Stafali&rdquo;</a> mit
                         Grill- und Badem&ouml;glichkeit
-                    </li>
-                    <li>Mit der Silvretta Card erleben Urlaubsg&auml;ste einen
-                        Sommerurlaub aus dem Bilderbuch. Zahlreiche Verg&uuml;nstigungen
-                        warten! <a
-                                href="https://www.galtuer.com/de/Active/Active-Summer/Silvretta-Card"
-                                target="_blank" rel="noreferrer">Mehr Informationen hier.</a>
                     </li>
                 </ul>
 
