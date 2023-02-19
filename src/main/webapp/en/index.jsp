@@ -92,8 +92,10 @@
 </nav>
 
 <div class="container">
+
     <!-- Section 1 -->
     <div class="row next-chapter">
+        <div class="coloured content space-after"><marquee>+++ SUMMER 2023 - <b>Silvretta Card Premium</b> included! <a href="https://www.galtuer.com/en/Booking/Silvretta-Card-Premium" target="_blank">More Information here.</a> +++</marquee></div>
 
         <div class="row">
             <div class="col-xs-1 hidden-sm hidden-md hidden-lg"></div>
@@ -111,8 +113,8 @@
         </div>
 
         <div class="row">
-            <div class="col-xs-1 col-sm-2"></div>
-            <div class="hidden-xs col-sm-4 content">
+            <div class="col-xs-1 col-sm-1 col-lg-2"></div>
+            <div class="hidden-xs col-sm-6 col-md-5 col-lg-4 content">
                 <%
                     if (isSummer) {
                         out.println("<img alt=\"houseSummer.jpg\" src=\"../pic/houseSummer.jpg\">");
@@ -123,7 +125,7 @@
             </div>
 
             <div></div>
-            <div class="col-xs-10 col-sm-4 content">
+            <div class="col-xs-10 col-sm-5 content">
                 <table>
                     <tr>
                         <td colspan="3"><b>HAUS SONNENKOGEL</b></td>
@@ -200,7 +202,7 @@
 
 
     <div class="row">
-        <div class="col-xs-12 col-lg-12 content secfont">
+        <div class="col-xs-12 col-lg-12 content secfont space-before">
             <h2>A heartwarming &bdquo;Welcome!&rdquo; from Haus
                 Sonnenkogel!</h2>
         </div>
@@ -254,7 +256,7 @@
         </div>
     </div>
 
-    <div class="row">
+    <div class="row space-before">
         <div class="hidden-xs col-sm-3 content"></div>
         <div class="col-xs-6 col-sm-3 content">
             <a href="http://www.galtuer.com/en" target="_blank" rel="noreferrer"><img
@@ -266,30 +268,6 @@
         </div>
         <div class="hidden-xs col-sm-3 content"></div>
     </div>
-
-    <div class="row">
-        <%
-            if (isSummer && false) {
-        %>
-
-        <div class="hidden-12 content">
-            <marquee>
-                +++ With the Silvretta Card guests get to spend a picture
-                book summer holiday. Plenty of discounts await! <a
-                    href="https://www.galtuer.com/en/Active/Active-Summer/Silvretta-Card"
-                    target="_blank" rel="noreferrer">More information here.</a> +++
-            </marquee>
-        </div>
-    </div>
-    <%
-    } else {
-        // no winter banner
-    %>
-
-    <%
-        }
-    %>
-
 
     <%
         if (isSummer) {
@@ -538,7 +516,7 @@
                     system
                 </li>
                 <li>Enough parking spaces in front of the house</li>
-                <li>Sadly, pets of any kind are not allowed</li>
+                <li>Pets are permitted on request</li>
                 <li>Ski depot with ski waxing place</li>
                 <li>Directly at the bus stop</li>
                 <li>Free WiFi</li>
@@ -639,6 +617,7 @@
             </div>
             <div class="col-xs-12 content">
                 <ul>
+                    <li><a href="https://www.galtuer.com/en/Booking/Silvretta-Card-Premium" target="_blank">Silvretta Card Premium</a> included!</li>
                     <li><a
                             href="https://www.galtuer.com/en/Active/Active-Summer/Hiking"
                             target="_blank" rel="noreferrer">Hiking area</a>
