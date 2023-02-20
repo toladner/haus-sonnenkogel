@@ -616,7 +616,7 @@
                     Youtube (<a href="https://www.youtube.com/howyoutubeworks/user-settings/privacy/" target="_blank">Datenschutzerkl&auml;rung</a>)
                     <br/>
                     <button type="button" class="btn btn-info"
-                            onclick='addiframe("<iframe title=\"Youtube Winter Video\"\n src=\"https://www.youtube-nocookie.com/embed/rfFDnNBzovQ\" width=\"100%\"\n height=\"325px\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>", "youtubeWinterFrame")'>
+                            onclick='addiframe("<iframe title=\"Youtube Winter Video\"\n src=\"https://www.youtube-nocookie.com/embed/SOA59N3niLI\" width=\"100%\"\n height=\"325px\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>", "youtubeWinterFrame")'>
                         Cookies akzeptieren
                     </button>
                 </div>
