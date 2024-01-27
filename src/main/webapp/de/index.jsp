@@ -94,7 +94,10 @@
 
     <!-- Section 1 -->
     <div class="row next-chapter">
+        <!--
         <div class="coloured content space-after"><marquee>+++ WINTER 2023 - <b>Ischgl Opening:</b> 23.11.23 mit Demi Lovato - <b>Galtür Opening:</b> 08.12.23 +++ </marquee></div>
+        -->
+        <div class="coloured content space-after"><marquee>+++ SOMMER 2024 - Auch dieses Jahr viele Vorteile genießen mit der <a href="https://www.galtuer.com/de/Buchen/Silvrettacard-Premium" target="_blank">Silvretta Card Premium</a> +++ </marquee></div>
 
         <div class="row">
             <div class="col-xs-1 hidden-sm hidden-md hidden-lg"></div>
