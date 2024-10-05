@@ -98,7 +98,7 @@
         <!--
         <div class="coloured content space-after"><marquee>+++ WINTER 2023 - <b>Ischgl Opening:</b> 23.11.23 with Demi Lovato - <b>Galtür Opening:</b> 08.12.23 +++ </marquee></div>
         -->
-        <div class="coloured content space-after"><marquee>+++ SUMMER 2024 - Enjoy Benefits with the <a href="https://www.galtuer.com/en/Booking/Silvretta-Card-Premium" target="_blank">Silvretta Card Premium</a> +++ </marquee></div>
+        <div class="coloured content space-after"><marquee>+++ WINTER 2024 - Enjoy Benefits with the <a href="https://www.galtuer.com/en/winter/operating-hours-prices/friends-of-galtuer" target="_blank">Friends of Galtür 1+1 Special</a> +++ </marquee></div>
 
         <div class="row">
             <div class="col-xs-1 hidden-sm hidden-md hidden-lg"></div>
