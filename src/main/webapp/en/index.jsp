@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+
     <!-- START BOOTSTRAP -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="/bootstrap/bootstrap_3.3.7.css">
@@ -98,7 +100,7 @@
         <!--
         <div class="coloured content space-after"><marquee>+++ WINTER 2023 - <b>Ischgl Opening:</b> 23.11.23 with Demi Lovato - <b>Galtür Opening:</b> 08.12.23 +++ </marquee></div>
         -->
-        <div class="coloured content space-after"><marquee>+++ WINTER 2024 - Enjoy Benefits with the <a href="https://www.galtuer.com/en/winter/operating-hours-prices/friends-of-galtuer" target="_blank">Friends of Galtür 1+1 Special</a> +++ </marquee></div>
+        <div class="coloured content space-after"><marquee>+++ <a href="https://www.galtuer.com/en/winter/operating-hours-prices/spring-skiing-special" target="_blank">Spring Skiing Special</a> - book 4 days or more and get 1 extra ski day for free - 15 March until 4 April 2025 +++ </marquee></div>
 
         <div class="row">
             <div class="col-xs-1 hidden-sm hidden-md hidden-lg"></div>

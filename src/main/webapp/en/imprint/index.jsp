@@ -1,6 +1,8 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+
     <!-- START BOOTSTRAP -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="/bootstrap/bootstrap_3.3.7.css">
@@ -163,7 +165,7 @@
                 <td>Email: <a href="mailto:toladner@gmail.com">toladner@gmail.com</a></td>
             </tr>
             <tr>
-                <td>Website: <a href="https://tobias-ladner.appspot.com" target="_blank">https://tobias-ladner.appspot.com</a></td>
+                <td>Website: <a href="https://toladner.github.io/" target="_blank">https://toladner.github.io/</a></td>
             </tr>
         </table>
         <br/>
