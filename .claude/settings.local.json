@@ -21,7 +21,13 @@
       "Bash(gcloud config configurations create:*)",
       "Bash(gcloud config configurations activate:*)",
       "Bash(gcloud config configurations delete:*)",
-      "Bash(gcloud components list:*)"
+      "Bash(gcloud components list:*)",
+      "WebSearch",
+      "WebFetch(domain:cdnjs.com)",
+      "Bash(for f in public/de/index.html public/en/index.html)",
+      "Bash(do sed -i 's/fa-coffee/fa-mug-saucer/g; s/fa-home/fa-house/g; s/fa-tint/fa-droplet/g; s/fa-university/fa-building-columns/g; s/fa-archive/fa-box-archive/g' \"$f\")",
+      "Bash(done)",
+      "WebFetch(domain:cdn.jsdelivr.net)"
     ]
   }
 }

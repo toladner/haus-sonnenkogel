@@ -3,15 +3,12 @@
 <head>
     <meta charset="UTF-8">
 
-    <!-- START BOOTSTRAP -->
+    <!-- BOOTSTRAP 5 -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="/bootstrap/bootstrap_3.3.7.css">
-    <script src="/js/jquery_3.3.1.js"></script>
-    <script src="/bootstrap/bootstrap_3.3.7.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
     <!-- END BOOTSTRAP -->
 
     <link rel="stylesheet" type="text/css" href="/css/css.css" media="screen"/>
-    <script src="/js/js.js"></script>
     <script src="/js/season.js"></script>
 
     <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
@@ -38,13 +35,12 @@
           content="Tschafein 102a, 6563 Galt&uuml;r, Tirol, Austria">
     <meta name="geo.position" content="46.97538;10.20638"/>
     <meta name="ICBM" content="46.97538, 10.20638"/>
-
-    <link rel="shortcut icon" type="image/x-icon" href="/pic/sun.ico"/>
+    <link rel="shortcut icon" type="image/x-icon" href="../pic/sun.ico"/>
     <link rel="canonical" href="https://haus-sonnenkogel.appspot.com/en"/>
     <link rel="alternate" hreflang="de" href="https://haus-sonnenkogel.appspot.com/de"/>
     <link rel="alternate" hreflang="en" href="https://haus-sonnenkogel.appspot.com/en"/>
     <title>Haus Sonnenkogel - Holiday Apartment Galt&uuml;r / Ischgl | Accommodation Paznaun Tyrol</title>
-    <script src="/fonts/kit_fontawesome_8462c933be.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" crossorigin="anonymous" />
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -71,7 +67,6 @@
         "amenityFeature": [
             {"@type": "LocationFeatureSpecification", "name": "Free WiFi", "value": true},
             {"@type": "LocationFeatureSpecification", "name": "Parking", "value": true},
-            {"@type": "LocationFeatureSpecification", "name": "Pets allowed", "value": true},
             {"@type": "LocationFeatureSpecification", "name": "Ski storage", "value": true}
         ],
         "sameAs": [
@@ -82,704 +77,775 @@
     </script>
 </head>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="50">
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="70" tabindex="0">
 
-<nav id="custom-bootstrap-menu"
-     class="navbar navbar-default navbar-fixed-top">
+<nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark fixed-top">
     <div class="container-fluid">
-        <div class="navbar-header">
-            <button type="button" class="navbar-toggle" data-toggle="collapse"
-                    data-target="#myNavbar" style="color: white">
-                <span aria-hidden="true" class="glyphicon glyphicon-menu-hamburger"></span>
-            </button>
-            <a class="navbar-brand" href="#"><h1 style="margin:0;padding:0;font-size:inherit;font-weight:inherit;color:inherit;display:inline;">HAUS SONNENKOGEL</h1></a>
-        </div>
+        <a class="navbar-brand" href="#">
+            <span class="navbar-brand-h1" role="heading" aria-level="1">HAUS SONNENKOGEL</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#myNavbar" aria-controls="myNavbar" aria-expanded="false" aria-label="Navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
         <div class="collapse navbar-collapse" id="myNavbar">
-            <ul class="nav navbar-nav">
-                <li><a data-toggle="collapse" data-target=".navbar-collapse"
-                       href="#apartment">Apartment &bdquo;Silvretta&rdquo;</a></li>
-                <li><a data-toggle="collapse" data-target=".navbar-collapse"
-                       href="#additional">Additional</a></li>
-                <li><a data-toggle="collapse" data-target=".navbar-collapse"
-                       href="#sport">Sport</a></li>
-                <li><a data-toggle="collapse" data-target=".navbar-collapse"
-                       href="#book-now">Book now</a></li>
-                <li><a data-toggle="collapse" data-target=".navbar-collapse"
-                       href="#map">Map</a></li>
-                <li><a data-toggle="collapse" data-target=".navbar-collapse"
-                       href="#beekeeping">Beekeeping</a></li>
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#apartment">Apartment &bdquo;Silvretta&rdquo;</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#service">Service &amp; Amenities</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#sport">Sport</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#book-now">Book Now</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#map">Map</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#beekeeping">Beekeeping</a>
+                </li>
             </ul>
+            <div class="lang-toggle ms-lg-3 mt-2 mt-lg-0">
+                <a href="../de" class="lang-toggle-item">DE</a>
+                <a href="../en" class="lang-toggle-item active">EN</a>
+            </div>
         </div>
     </div>
 </nav>
 
-<div class="container">
+<!-- ANNOUNCEMENT BANNER -->
+<div class="announcement-banner">
+    <div class="announcement-text">
+        <span>+++ From June 20 to October 04, the Silvretta Card Premium is included with your stay +++</span>
+    </div>
+</div>
 
-    <!-- Section 1 -->
-    <div class="row next-chapter">
-        <!--
-        <div class="coloured content space-after"><marquee>+++ WINTER 2023 - <b>Ischgl Opening:</b> 23.11.23 with Demi Lovato - <b>Galt&uuml;r Opening:</b> 08.12.23 +++ </marquee></div>
-        -->
-        <div class="coloured content space-after"><marquee>+++ From June 20 to October 04, you will receive the Silvretta Card Premium included with your stay. +++ </marquee></div>
+<!-- HERO SECTION -->
+<section class="hero-section">
+    <div class="hero-image-wrapper">
+        <img class="hero-bg house-image"
+             data-summer="../pic/houseSummer.jpg"
+             data-winter="../pic/houseWinter.jpg"
+             data-alt-summer="Haus Sonnenkogel holiday apartment in Galt&uuml;r in summer"
+             data-alt-winter="Haus Sonnenkogel holiday apartment in Galt&uuml;r in winter"
+             alt="Haus Sonnenkogel holiday apartment in Galt&uuml;r"
+             src="../pic/houseSummer.jpg">
+        <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-card">
+        <h2 class="hero-card-title">HAUS SONNENKOGEL</h2>
+        <p class="hero-card-subtitle">Christine Ladner</p>
+        <p class="hero-card-address">Tschafein 102a, A-6563 Galt&uuml;r</p>
 
-        <div class="row">
-            <div class="col-xs-1 hidden-sm hidden-md hidden-lg"></div>
-            <div class="col-xs-10 hidden-sm hidden-md hidden-lg content">
-                <img class="house-image"
-                     data-summer="../pic/houseSummer.jpg"
-                     data-winter="../pic/houseWinter.jpg"
-                     data-alt-summer="Haus Sonnenkogel holiday apartment in Galt&uuml;r in summer"
-                     data-alt-winter="Haus Sonnenkogel holiday apartment in Galt&uuml;r in winter"
-                     alt="Haus Sonnenkogel holiday apartment in Galt&uuml;r"
-                     src="../pic/houseSummer.jpg">
-            </div>
+        <hr class="hero-card-divider">
 
-            <div class="col-xs-1 hidden-sm hidden-md hidden-lg"></div>
-        </div>
+        <p class="secfont hero-card-cta">
+            <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i> Questions? Get in touch:
+        </p>
 
-        <div class="row">
-            <div class="col-xs-1 col-sm-1 col-lg-2"></div>
-            <div class="hidden-xs col-sm-6 col-md-5 col-lg-4 content">
-                <img class="house-image"
-                     data-summer="../pic/houseSummer.jpg"
-                     data-winter="../pic/houseWinter.jpg"
-                     data-alt-summer="Haus Sonnenkogel holiday apartment in Galt&uuml;r in summer"
-                     data-alt-winter="Haus Sonnenkogel holiday apartment in Galt&uuml;r in winter"
-                     alt="Haus Sonnenkogel holiday apartment in Galt&uuml;r"
-                     src="../pic/houseSummer.jpg">
-            </div>
-
-            <div></div>
-            <div class="col-xs-10 col-sm-5 content">
-                <table>
-                    <tr>
-                        <td colspan="3"><b>HAUS SONNENKOGEL</b></td>
-                    </tr>
-                    <tr>
-                        <td colspan="3">Christine Ladner</td>
-                    </tr>
-                    <tr>
-                        <td colspan="3">Tschafein 102a, A-6563 Galt&uuml;r</td>
-                    </tr>
-                    <tr>
-                        <td class="language"><a href="../de"> <img alt="GER"
-                                                                   src="../pic/language/de.png"></a></td>
-                        <td class="language"><a href="../en"> <img alt="EN"
-                                                                   src="../pic/language/en.png"></a></td>
-                        <td></td>
-                    </tr>
-                    <tr>
-                        <td><br/></td>
-                    </tr>
-                    <tr>
-                        <td colspan="3">
-                            <div class="secfont"
-                                 style="text-align: left;">
-                                <i class="fa fa-heart" aria-hidden="true"
-                                   style="color: #CC2C21"></i> Questions gladly at:
-                            </div>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td colspan="3"><i class="fa fa-envelope season-icon" aria-hidden="true"></i> <b>E-Mail:</b> <a
-                                href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a></td>
-                    </tr>
-                    <tr>
-                        <td colspan="3"><i class="fa fa-phone season-icon" aria-hidden="true"></i> <b>Phone:</b> <a
-                                href="tel:+43-681-10842974">+43 681 108 429 74</a></td>
-                    </tr>
-                    <tr>
-                        <td colspan="3"><i class="fa fa-whatsapp" aria-hidden="true"
-                                           style="color: #25D366"></i> <b>WhatsApp:</b> <a
-                                href="https://wa.me/4368110842974" target="blank_">+43 681
-                            108 429 74</a></td>
-                    </tr>
-                    <tr>
-                        <td colspan="3"><i class="fa fa-instagram"
-                                           aria-hidden="true" style="color: #833AB4"></i> <b>Instagram:</b>
-                            <a href="https://www.instagram.com/haussonnenkogel"
-                               target="_blank" rel="noreferrer">@haussonnenkogel</a></td>
-                    </tr>
-                    <tr>
-                        <td colspan="3"><i class="fa fa-facebook-official"
-                                           aria-hidden="true" style="color: #4267b2"></i> <b>Facebook:</b>
-                            <a href="https://www.facebook.com/haussonnenkogel" target="_blank"
-                               rel="noreferrer">/haussonnenkogel</a></td>
-                    </tr>
-                    <tr>
-                        <td><br/></td>
-                    </tr>
-                </table>
-            </div>
-            <div class="col-xs-1 col-sm-2"></div>
+        <div class="hero-contact-list">
+            <div><i class="fas fa-envelope season-icon" aria-hidden="true"></i> Email: <a
+                    href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a></div>
+            <div><i class="fas fa-phone season-icon" aria-hidden="true"></i> Phone: <a
+                    href="tel:+43-681-10842974">+43 681 108 429 74</a></div>
+            <div><i class="fab fa-whatsapp season-icon" aria-hidden="true"></i> WhatsApp: <a
+                    href="https://wa.me/4368110842974" target="blank_">+43 681 108 429 74</a></div>
+            <div><i class="fab fa-instagram season-icon" aria-hidden="true"></i> Instagram:
+                <a href="https://www.instagram.com/haussonnenkogel"
+                   target="_blank" rel="noreferrer">@haussonnenkogel</a></div>
+            <div><i class="fab fa-facebook season-icon" aria-hidden="true"></i> Facebook:
+                <a href="https://www.facebook.com/haussonnenkogel" target="_blank"
+                   rel="noreferrer">/haussonnenkogel</a></div>
         </div>
     </div>
+</section>
 
+<div id="main-content" class="container">
 
-    <div class="row">
-        <div class="col-xs-12 col-lg-12 content secfont space-before">
-            <h2>A heartwarming &bdquo;Welcome!&rdquo; from Haus
-                Sonnenkogel!</h2>
+    <!-- WELCOME -->
+    <section class="section-block">
+        <div class="text-center">
+            <h2 class="secfont section-heading">A heartwarming &bdquo;Welcome!&rdquo; from Haus Sonnenkogel!</h2>
         </div>
-        <div class="col-xs-12 col-md-8 content" style="width: 100%;">
+        <div class="content-text">
             <p>
-                In the hamlet Tschaffein, with a beautiful view at the alpine world
-                lies our house at the entrance of the climatic spa <a
-                    href="https://www.galtuer.com/en" target="_blank" rel="noreferrer">Galt&uuml;r</a>.
-                Our comfortable <a href="#apartment">Apartment
-                &bdquo;Silvretta&rdquo;</a> is located on the second floor and offers
-                rooms for 4-5 persons.
+                Welcome to Haus Sonnenkogel! In the hamlet of Tschaffein, with a
+                wonderful view of the alpine world, our house lies at the entrance
+                of the climatic spa
+                <a href="https://www.galtuer.com/en" target="_blank" rel="noreferrer">Galt&uuml;r</a>.
+                Our comfortable <a href="#apartment">Apartment &bdquo;Silvretta&rdquo;</a>
+                on the second floor offers space for 4&ndash;5 people &ndash; the
+                ideal retreat for your holiday in the Paznaun valley.
             </p>
             <p>
-                Due to the excellent location, we are the perfect starting point for
+                Whether summer or winter: everything is within easy reach.
+                In summer, enjoy
+                <a href="https://www.galtuer.com/en/Active/Active-Summer/Hiking"
+                    target="_blank" rel="noreferrer">mountain hikes and trails</a>,
                 <a href="https://www.galtuer.com/en/Active/Active-Summer/Biking"
-                   , target="_blank" rel="noreferrer">bicycling tours</a>, <a
-                    href="https://www.galtuer.com/en/Active/Active-Summer/Hiking"
-                    target="_blank" rel="noreferrer">hiking</a>, <a
-                    href="https://www.galtuer.com/en/Active/Active-Summer/Bouldering-Climbing"
-                target="_blank" rel="noreferrer">bouldering</a>, <a
-                    href="https://www.galtuer.com/en/Active/Action-in-Galtuer/Paragliding-hang-gliding"
-                    target="_blank" rel="noreferrer">paragliding</a>, <a
-                    href="https://www.galtuer.com/de/Active/Active-Winter/Abseits-der-Piste/Langlaufen"
-                    target="_blank" rel="noreferrer">cross-country skiing</a>, and <a
-                    href="https://www.galtuer.com/en/Active/Active-Winter/Off-piste-activities/Cross-country-skiing"
-                    target="_blank" rel="noreferrer">skiing</a> in the ski areas <a
-                    href="https://www.galtuer.com/en/Active/Active-Winter/Skiing-in-Galtuer"
-                    target="_blank" rel="noreferrer">Silvapark (Galt&uuml;r-Wirl)</a>
-                and <a
-                    href="https://www.ischgl.com/en/Active/Active-Winter/Skiing-in-Ischgl"
-                    target="_blank" rel="noreferrer">Silvretta Arena (Ischgl)</a>. The
-                mountain railways in <a href="https://www.galtuer.com/en"
-                                        target="_blank" rel="noreferrer">Galt&uuml;r</a> are 2 km away, <a
-                    href="https://www.ischgl.com/en" target="_blank" rel="noreferrer">Ischgl</a>
-                7 km, <a href="https://www.kappl.com/en" target="_blank"
-                         rel="noreferrer">Kappl</a> 20 km and <a
-                    href="https://www.see.at/en" target="_blank" rel="noreferrer">See</a>
-                in the valley &bdquo;Paznaun&rdquo; is about 30 km away.
+                    target="_blank" rel="noreferrer">cycling tours</a>,
+                <a href="https://www.galtuer.com/en/Active/Active-Summer/Climbing-bouldering/Vie-ferrate"
+                    target="_blank" rel="noreferrer">via ferrata</a> and
+                <a href="https://www.galtuer.com/en/Active/Active-Summer/Climbing-bouldering/Boulder-sections"
+                    target="_blank" rel="noreferrer">bouldering</a>.
+                In winter, there&rsquo;s
+                <a href="https://www.galtuer.com/en/Active/Active-Winter/Skiing-in-Galtuer"
+                    target="_blank" rel="noreferrer">skiing</a> and
+                <a href="https://www.galtuer.com/en/Active/Active-Winter/Off-piste-activities/Cross-country-skiing"
+                    target="_blank" rel="noreferrer">cross-country skiing</a> in the ski areas
+                <a href="https://www.galtuer.com/en/Active/Active-Winter/Skiing-in-Galtuer"
+                    target="_blank" rel="noreferrer">Silvapark (Galt&uuml;r)</a> and
+                <a href="https://www.ischgl.com/en/Active/Active-Winter/Skiing-in-Ischgl"
+                    target="_blank" rel="noreferrer">Silvretta Arena (Ischgl)</a>.
             </p>
-
             <p>
-                The bus in both directions departs directly in front of the house.
-                You can also start many activities directly from the house (cross-country skiing, bicycle tours, hikes).
+                The mountain railways in <a href="https://www.galtuer.com/en" target="_blank"
+                    rel="noreferrer">Galt&uuml;r</a> are just 2 km away,
+                <a href="https://www.ischgl.com/en" target="_blank" rel="noreferrer">Ischgl</a>
+                7 km, <a href="https://www.kappl.com/en" target="_blank"
+                    rel="noreferrer">Kappl</a> 20 km and
+                <a href="https://www.see.at/en" target="_blank" rel="noreferrer">See</a>
+                about 30 km. The bus stops directly in front of the house &ndash;
+                and many activities such as cross-country skiing trails, cycle
+                paths and hiking routes start right at the doorstep.
             </p>
         </div>
+        <div class="secfont text-end mt-3">
+            We look forward to welcoming you! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+        </div>
 
-        <div class="col-xs-12 col-lg-12 content secfont"
-             style="text-align: right;">
-            We look forward to welcome you here! <i class="fa fa-heart"
-                                                    aria-hidden="true" style="color: #CC2C21"></i>
+        <div class="row justify-content-center mt-4">
+            <div class="col-4 col-sm-3 col-md-2 text-center">
+                <a href="http://www.galtuer.com/en" target="_blank" rel="noreferrer"><img
+                        class="partner-logo" alt="galtuer" src="../pic/galtuer.svg"/></a>
+            </div>
+            <div class="col-4 col-sm-3 col-md-2 text-center">
+                <a href="http://www.ischgl.com/en" target="_blank" rel="noreferrer"><img
+                        class="partner-logo" alt="ischgl" src="../pic/ischgl.svg"/></a>
+            </div>
         </div>
-    </div>
-
-    <div class="row space-before">
-        <div class="hidden-xs col-sm-3 content"></div>
-        <div class="col-xs-6 col-sm-3 content">
-            <a href="http://www.galtuer.com/en" target="_blank" rel="noreferrer"><img
-                    class="image" alt="galtuer" src="../pic/galtuer.svg"/></a>
-        </div>
-        <div class="col-xs-6 col-sm-3 content">
-            <a href="http://www.ischgl.com/en" target="_blank" rel="noreferrer"><img
-                    class="image" alt="ischgl" src="../pic/ischgl.svg"/></a>
-        </div>
-        <div class="hidden-xs col-sm-3 content"></div>
-    </div>
+    </section>
 
     <!-- SUMMER CAROUSEL -->
-    <div class="row next-chapter summer-only">
-        <div id="summerCarousel" class="carousel slide" data-ride="carousel">
-            <!-- Indicators -->
-            <ol class="carousel-indicators">
-                <li data-target="#summerCarousel" data-slide-to="0" class="active"></li>
-                <li data-target="#summerCarousel" data-slide-to="1"></li>
-                <li data-target="#summerCarousel" data-slide-to="2"></li>
-                <li data-target="#summerCarousel" data-slide-to="3"></li>
-                <li data-target="#summerCarousel" data-slide-to="4"></li>
-                <li data-target="#summerCarousel" data-slide-to="5"></li>
-                <li data-target="#summerCarousel" data-slide-to="6"></li>
-            </ol>
-
-            <!-- Wrapper for slides -->
-            <div class="carousel-inner">
-                <div class="item active">
-                    <img src="/pic/general/summer/0.jpg" alt="Summer in Galt&uuml;r - Mountain panorama Paznaun valley">
+    <section class="section-block summer-only">
+        <div id="summerCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#summerCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#summerCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#summerCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#summerCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#summerCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                <button type="button" data-bs-target="#summerCarousel" data-bs-slide-to="5" aria-label="Slide 6"></button>
+                <button type="button" data-bs-target="#summerCarousel" data-bs-slide-to="6" aria-label="Slide 7"></button>
+            </div>
+            <div class="carousel-inner rounded shadow">
+                <div class="carousel-item active">
+                    <img src="/pic/general/summer/0.jpg" class="d-block w-100" alt="Summer in Galt&uuml;r - Mountain panorama Paznaun valley">
                 </div>
-                <div class="item">
-                    <img src="/pic/general/summer/1.jpg" alt="Hiking in the Silvretta Galt&uuml;r">
+                <div class="carousel-item">
+                    <img src="/pic/general/summer/1.jpg" class="d-block w-100" alt="Hiking in the Silvretta Galt&uuml;r">
                 </div>
-                <div class="item">
-                    <img src="/pic/general/summer/2.jpg" alt="Mountain landscape Galt&uuml;r Tyrol">
+                <div class="carousel-item">
+                    <img src="/pic/general/summer/2.jpg" class="d-block w-100" alt="Mountain landscape Galt&uuml;r Tyrol">
                 </div>
-                <div class="item">
-                    <img src="/pic/general/summer/3.jpg" alt="Summer holiday Galt&uuml;r Paznaun">
+                <div class="carousel-item">
+                    <img src="/pic/general/summer/3.jpg" class="d-block w-100" alt="Summer holiday Galt&uuml;r Paznaun">
                 </div>
-                <div class="item">
-                    <img src="/pic/general/summer/4.jpg" alt="Nature and mountains in Galt&uuml;r">
+                <div class="carousel-item">
+                    <img src="/pic/general/summer/4.jpg" class="d-block w-100" alt="Nature and mountains in Galt&uuml;r">
                 </div>
-                <div class="item">
-                    <img src="/pic/general/summer/5.jpg" alt="Alpine flowers and hiking trails Galt&uuml;r">
+                <div class="carousel-item">
+                    <img src="/pic/general/summer/5.jpg" class="d-block w-100" alt="Alpine flowers and hiking trails Galt&uuml;r">
                 </div>
-                <div class="item">
-                    <img src="/pic/general/summer/6.jpg" alt="Summer activities Galt&uuml;r Ischgl">
+                <div class="carousel-item">
+                    <img src="/pic/general/summer/6.jpg" class="d-block w-100" alt="Summer activities Galt&uuml;r Ischgl">
                 </div>
             </div>
-
-            <!-- Left and right controls -->
-            <a class="left carousel-control" href="#summerCarousel"
-               data-slide="prev"> <span
-                    class="glyphicon glyphicon-chevron-left"></span> <span
-                    class="sr-only">Previous</span>
-            </a> <a class="right carousel-control" href="#summerCarousel"
-                    data-slide="next"> <span
-                class="glyphicon glyphicon-chevron-right"></span> <span
-                class="sr-only">Next</span>
-        </a>
+            <button class="carousel-control-prev" type="button" data-bs-target="#summerCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#summerCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
         </div>
-    </div>
+    </section>
+
     <!-- WINTER CAROUSEL -->
-    <div class="row next-chapter winter-only">
-        <div id="winterCarousel" class="carousel slide" data-ride="carousel">
-            <!-- Indicators -->
-            <ol class="carousel-indicators">
-                <li data-target="#winterCarousel" data-slide-to="0" class="active"></li>
-                <li data-target="#winterCarousel" data-slide-to="1"></li>
-                <li data-target="#winterCarousel" data-slide-to="2"></li>
-                <li data-target="#winterCarousel" data-slide-to="3"></li>
-                <li data-target="#winterCarousel" data-slide-to="4"></li>
-                <li data-target="#winterCarousel" data-slide-to="5"></li>
-                <li data-target="#winterCarousel" data-slide-to="6"></li>
-            </ol>
-
-            <!-- Wrapper for slides -->
-            <div class="carousel-inner">
-                <div class="item active">
-                    <img src="/pic/general/winter/0.jpg" alt="Winter in Galt&uuml;r - Snowy Paznaun valley">
+    <section class="section-block winter-only">
+        <div id="winterCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#winterCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#winterCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#winterCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#winterCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#winterCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                <button type="button" data-bs-target="#winterCarousel" data-bs-slide-to="5" aria-label="Slide 6"></button>
+                <button type="button" data-bs-target="#winterCarousel" data-bs-slide-to="6" aria-label="Slide 7"></button>
+            </div>
+            <div class="carousel-inner rounded shadow">
+                <div class="carousel-item active">
+                    <img src="/pic/general/winter/0.jpg" class="d-block w-100" alt="Winter in Galt&uuml;r - Snowy Paznaun valley">
                 </div>
-                <div class="item">
-                    <img src="/pic/general/winter/1.jpg" alt="Skiing Galt&uuml;r Silvapark">
+                <div class="carousel-item">
+                    <img src="/pic/general/winter/1.jpg" class="d-block w-100" alt="Skiing Galt&uuml;r Silvapark">
                 </div>
-                <div class="item">
-                    <img src="/pic/general/winter/2.jpg" alt="Winter landscape Galt&uuml;r Tyrol">
+                <div class="carousel-item">
+                    <img src="/pic/general/winter/2.jpg" class="d-block w-100" alt="Winter landscape Galt&uuml;r Tyrol">
                 </div>
-                <div class="item">
-                    <img src="/pic/general/winter/3.jpg" alt="Winter holiday Galt&uuml;r Paznaun">
+                <div class="carousel-item">
+                    <img src="/pic/general/winter/3.jpg" class="d-block w-100" alt="Winter holiday Galt&uuml;r Paznaun">
                 </div>
-                <div class="item">
-                    <img src="/pic/general/winter/4.jpg" alt="Snow and mountains in Galt&uuml;r">
+                <div class="carousel-item">
+                    <img src="/pic/general/winter/4.jpg" class="d-block w-100" alt="Snow and mountains in Galt&uuml;r">
                 </div>
-                <div class="item">
-                    <img src="/pic/general/winter/5.jpg" alt="Ski area near Haus Sonnenkogel">
+                <div class="carousel-item">
+                    <img src="/pic/general/winter/5.jpg" class="d-block w-100" alt="Ski area near Haus Sonnenkogel">
                 </div>
-                <div class="item">
-                    <img src="/pic/general/winter/6.jpg" alt="Winter activities Galt&uuml;r Ischgl">
+                <div class="carousel-item">
+                    <img src="/pic/general/winter/6.jpg" class="d-block w-100" alt="Winter activities Galt&uuml;r Ischgl">
                 </div>
             </div>
-
-            <!-- Left and right controls -->
-            <a class="left carousel-control" href="#winterCarousel"
-               data-slide="prev"> <span
-                    class="glyphicon glyphicon-chevron-left"></span> <span
-                    class="sr-only">Previous</span>
-            </a> <a class="right carousel-control" href="#winterCarousel"
-                    data-slide="next"> <span
-                class="glyphicon glyphicon-chevron-right"></span> <span
-                class="sr-only">Next</span>
-        </a>
+            <button class="carousel-control-prev" type="button" data-bs-target="#winterCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#winterCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
         </div>
-    </div>
-    <div class="col-xs-12 col-lg-12 content secfont"
-         style="text-align: right;">
-        A perfect dream! <i class="fa fa-heart" aria-hidden="true"
-                            style="color: #CC2C21"></i>
-    </div>
+        <div class="secfont text-end mt-3">
+            A perfect dream! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+        </div>
+    </section>
 
-    <div id="apartment" class="row next-chapter space-after">
-        <div class="col-xs-12 content coloured space-after">
+    <!-- APARTMENT -->
+    <section id="apartment" class="section-block">
+        <div class="coloured section-title-bar">
             <h2>APARTMENT &bdquo;SILVRETTA&rdquo;</h2>
         </div>
-        <div class="col-sm-12 col-sm-8 content">
-            <ul>
-                <li>For 4-5 people</li>
-                <li>Two sleeping rooms with two showers</li>
-                <li>Living room with sofa-sleeper and satellite TV</li>
-                <li>Kitchen with dining area</li>
-                <li>Dishwasher</li>
-                <li>Fridge with freezer</li>
-                <li>Cooker: 2-plate ceramic glass cooktop</li>
-                <li>Microwave, toaster, coffee brewer, electric kettle</li>
-                <li>Bedding, hair drier and towels</li>
-                <li>Free WiFi</li>
-                <li>On the second floor with partial slight roof slope</li>
-                <li>Comforting heat in the apartment</li>
-                <li>Price on request! (<a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>)
-                </li>
-            </ul>
-        </div>
-        <div class="col-xs-2 hidden-sm hidden-md hidden-lg"></div>
-        <div class="col-xs-8 col-sm-4">
-            <a href="/pic/flat/layout.png" target="_blank"><img alt="layout" src="/pic/flat/layout.png"/></a>
-        </div>
 
-        <div class="col-xs-12 col-lg-12 content secfont"
-             style="text-align: center;">
-            Any other questions? Just ask! <i class="fa fa-heart"
-                                              aria-hidden="true" style="color: #CC2C21"></i>
-        </div>
-    </div>
-
-    <div id="flatCarousel" class="carousel slide" data-ride="carousel">
-        <!-- Indicators -->
-        <ol class="carousel-indicators">
-            <li data-target="" data-slide-to="0" class="active"></li>
-            <li data-target="" data-slide-to="1"></li>
-            <li data-target="" data-slide-to="2"></li>
-            <li data-target="" data-slide-to="3"></li>
-            <li data-target="" data-slide-to="4"></li>
-            <li data-target="" data-slide-to="5"></li>
-            <li data-target="" data-slide-to="6"></li>
-            <li data-target="" data-slide-to="7"></li>
-            <li data-target="" data-slide-to="8"></li>
-            <li data-target="" data-slide-to="9"></li>
-            <li data-target="" data-slide-to="10"></li>
-            <li data-target="" data-slide-to="11"></li>
-            <li data-target="" data-slide-to="12"></li>
-            <li data-target="" data-slide-to="13"></li>
-            <li data-target="" data-slide-to="14"></li>
-        </ol>
-
-        <!-- Wrapper for slides -->
-        <div class="carousel-inner"
-             style="width: 100%; max-height: 620px !important;">
-            <div class="item active">
-                <img src="/pic/flat/22/20220611_103013.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-            <div class="item">
-                <img src="/pic/flat/22/20220611_103239.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-            <div class="item">
-                <img src="/pic/flat/22/20220611_103305.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-            <div class="item">
-                <img src="/pic/flat/22/20220611_103414.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-            <div class="item">
-                <img src="/pic/flat/22/20220611_103712.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-            <div class="item">
-                <img src="/pic/flat/22/20220611_103901.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-            <div class="item">
-                <img src="/pic/flat/22/20220611_103956.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-            <div class="item">
-                <img src="/pic/flat/22/20220611_104340.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-            <div class="item">
-                <img src="/pic/flat/22/20220611_104432.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-            <div class="item">
-                <img src="/pic/flat/22/20220611_104656.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-            <div class="item">
-                <img src="/pic/flat/22/20220611_105018.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-            <div class="item">
-                <img src="/pic/flat/22/20220611_105106.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-            <div class="item">
-                <img src="/pic/flat/22/20220611_105249.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-            <div class="item">
-                <img src="/pic/flat/22/20220611_105458.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-            <div class="item">
-                <img src="/pic/flat/22/20220611_105913.jpg" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-            </div>
-        </div>
-
-        <!-- Left and right controls -->
-        <a class="left carousel-control" href="#flatCarousel"
-           data-slide="prev"> <span
-                class="glyphicon glyphicon-chevron-left"></span> <span
-                class="sr-only">Previous</span>
-        </a> <a class="right carousel-control" href="#flatCarousel"
-                data-slide="next"> <span
-            class="glyphicon glyphicon-chevron-right"></span> <span
-            class="sr-only">Next</span>
-    </a>
-    </div>
-
-    <div id="additional" class="row next-chapter">
-        <div class="col-xs-12 content coloured" style="width: 100%;">
-            <h2>WE OFFER ADDITIONALLY</h2>
-        </div>
-        <div class="col-xs-12 content" style="width: 100%;">
-            <ul>
-                <li>Bread service: We deliver fresh bread from the bakery <a
-                        href="https://www.baeckerei-kurz.at/de" target="_blank"
-                        rel="noreferrer">Bakery Kurz</a> directly to the apartment door.
-                </li>
-                <li>Comforting heat through a climate-friendly wood heating
-                    system
-                </li>
-                <li>Enough parking spaces in front of the house</li>
-                <li>Pets are permitted on request</li>
-                <li>Ski depot with ski waxing place</li>
-                <li>Directly at the bus stop</li>
-                <li>Free WiFi</li>
-            </ul>
-            More useful links:
-            <ul>
-                <li><a
-                        href="http://www.galtuer.com/en/events-cuisine/cuisine/gastronomy"
-                        target="_blank" rel="noreferrer">Restaurants and shops</a> in <a
-                        href="https://www.galtuer.com/en" target="_blank" rel="noreferrer">Galt&uuml;r</a>
-                </li>
-                <li><a href="http://www.ischgl.com/en" target="_blank"
-                       rel="noreferrer">Restaurants and shops</a> in <a
-                        href="https://www.ischgl.com/en" target="_blank" rel="noreferrer">Ischgl</a></li>
-                <li class="winter-only">Skipass Calculator <a
-                        href="https://www.galtuer.com/en/Booking/Buy-ski-tickets-online"
-                        target="_blank" rel="noreferrer">Galt&uuml;r</a></li>
-                <li class="winter-only">Skipass Calculator <a
-                        href="https://www.ischgl.com/en/Booking/Ski-pass-calculator"
-                        target="_blank" rel="noreferrer">Ischgl</a></li>
-                <li class="winter-only">Ski school <a
-                        href="http://www.schischule-galtuer.at/en/welcome.html"
-                        target="_blank" rel="noreferrer">Silvretta Galt&uuml;r</a></li>
-                <li><a href="https://www.silvrettatherme.at/en"
-                              target="_blank" rel="noreferrer">Silvretta spa</a> in Ischgl</li>
-                <li>Museum <a href="http://www.alpinarium.at/en/start.html"
-                              target="_blank" rel="noreferrer">Alpinarium</a></li>
-                <li>Grocery shop <a
-                        href="http://www.galtuer.com/en/service/info-a-z/m-preis-galtur_az76865"
-                        target="_blank" rel="noreferrer">M-Preis</a></li>
-                <li>Doctor and pharmacy <a href="https://www.ischgl.com/en/More/Service-area/Ischgl-A-Z/Doctor-Walser-Andreas_isd_172527"
-                                           target="_blank" rel="noreferrer">Dr Walser</a></li>
-                <li><a
-                        href="http://www.galtuer.com/en/active/ski-winter/service-package/ski-bus"
-                        target="_blank" rel="noreferrer">Bus timetable</a></li>
-                <li><a href="http://www.galtuer.com/en/info/weather"
-                       target="_blank" rel="noreferrer">Weather</a></li>
-            </ul>
-        </div>
-
-        <div class="col-xs-12 col-lg-12 content secfont"
-             style="text-align: center;">
-            All information found? Then we are looking forward to your booking!
-            <i class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
-        </div>
-    </div>
-    <div id="sport" class="row next-chapter">
-        <div class="col-xs-12 col-md-6">
-            <div class="col-xs-12 content coloured">
-                <h2>WINTER</h2>
-            </div>
-            <div class="col-xs-12 content">
-                <ul>
-                    <li>Located ideally between the two ski areas in <a
-                            href="https://www.ischgl.com/en/Active/Active-Winter/Skiing-in-Ischgl"
-                            target="_blank" rel="noreferrer">Ischgl (Silvretta Arena)</a> and
-                        <a
-                                href="https://www.galtuer.com/en/Active/Active-Winter/Skiing-in-Galtuer"
-                                target="_blank" rel="noreferrer">Galt&uuml;r (Silvapark)</a>
-                    </li>
-                    <li><a
-                            href="https://www.galtuer.com/de/Active/Active-Winter/Abseits-der-Piste/Langlaufen"
-                            target="_blank" rel="noreferrer">Cross-country skiing tracks</a>
-                        and winter trails pass our house
-                    </li>
-                    <li><a
-                            href="https://www.galtuer.com/en/Active/Active-Winter/Slopes-facilities/Night-skiing"
-                            target="_blank" rel="noreferrer">Night skiing</a></li>
-                    <li>Borrow skis, snowboards and accessories online over <a
-                            href="https://www.mogasi.com/?partner=114" target="_blank"
-                            rel="noreferrer">Mogasi</a></li>
-                    <li>Book ski and snowboard lessons online over <a
-                            href="https://www.mogasi.com/?partner=114" target="_blank"
-                            rel="noreferrer">Mogasi</a></li>
-                </ul>
-                <br/>
-                <br/>
-
-                <div class="col-xs-12 content text-center" id="youtubeWinterFrame">
-                    Youtube (<a href="https://www.youtube.com/howyoutubeworks/user-settings/privacy/" target="_blank">Privacy Policy</a>) <br/>
-                    <button type="button" class="btn btn-info"
-                            onclick='addiframe("<iframe title=\"Youtube Winter Video\"\n src=\"https://www.youtube-nocookie.com/embed/SOA59N3niLI\" width=\"100%\"\n height=\"325px\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>", "youtubeWinterFrame")'>
-                        Cookies akzeptieren
-                    </button>
+        <div class="row mt-4">
+            <div class="col-md-7">
+                <div class="feature-card">
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <div class="feature-item"><i class="fas fa-users season-icon"></i> 4-5 people</div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item"><i class="fas fa-bed season-icon"></i> Two bedrooms with two showers</div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item"><i class="fas fa-tv season-icon"></i> Living room with sofa-sleeper</div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item"><i class="fas fa-utensils season-icon"></i> Kitchen with dining area</div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item"><i class="fas fa-table-cells season-icon"></i> Dishwasher</div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item"><i class="fas fa-snowflake season-icon"></i> Fridge with freezer</div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item"><i class="fas fa-fire season-icon"></i> 2-plate ceramic cooktop, small oven</div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item"><i class="fas fa-mug-saucer season-icon"></i> Microwave, toaster, coffee maker, electric kettle</div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item"><i class="fas fa-bath season-icon"></i> Bedding, hair dryer, hand &amp; bath towels</div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item"><i class="fas fa-wifi season-icon"></i> Free WiFi</div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item"><i class="fas fa-house season-icon"></i> Second floor, partial slight roof slope</div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item"><i class="fas fa-temperature-half season-icon"></i> Comforting heat in the apartment</div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item"><i class="fas fa-paw season-icon"></i> All guests enjoy a relaxed, pet-free environment</div>
+                        </div>
+                        <div class="col-12">
+                            <div class="feature-item"><i class="fas fa-envelope season-icon"></i> <b>Price on request!</b> (<a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>)</div>
+                        </div>
+                    </div>
                 </div>
-                <br/>
+            </div>
+            <div class="col-md-5 text-center mt-3 mt-md-0">
+                <a href="/pic/flat/plan.png" target="_blank">
+                    <img class="rounded shadow-sm" alt="Floor plan apartment Silvretta" src="/pic/flat/plan.png"/>
+                </a>
             </div>
         </div>
-        <div class="col-xs-12 col-md-6">
-            <div class="col-xs-12 content coloured">
-                <h2>SUMMER</h2>
-            </div>
-            <div class="col-xs-12 content">
-                <ul>
-                    <li><a href="https://www.galtuer.com/en/Booking/Silvretta-Card-Premium" target="_blank">Silvretta Card Premium</a> included!</li>
-                    <li><a
-                            href="https://www.galtuer.com/en/Active/Active-Summer/Hiking"
-                            target="_blank" rel="noreferrer">Hiking area</a>
-                        &bdquo;Silvretta- und Verwallgruppe&rdquo;
-                    </li>
-                    <li>Many mountain huts and pastures in the surrounding area</li>
-                    <li><a
-                            href="https://www.galtuer.com/en/Active/Active-Summer/Biking"
-                            , target="_blank" rel="noreferrer">bicycling tours</a>, <a
-                            href=https://www.galtuer.com/en/Active/Active-Summer/Climbing-bouldering/Vie-ferrate
-                        "
-                        target="_blank" rel="noreferrer">via Ferrata</a>, <a
-                                href="https://www.galtuer.com/en/Active/Active-Summer/Climbing-bouldering/Boulder-sections"
-                                target="_blank" rel="noreferrer">bouldering</a> and much more!
-                    </li>
-                    <li>Small pond <a
-                            href="https://www.galtuer.com/en/More/Service/Galtuer-A-Z/Stafali-Weiher_isd_173873"
-                            target="_blank" rel="noreferrer">&bdquo;Stafali&rdquo;</a> with
-                        three barbecue places and swimming opportunity
-                    </li>
-                </ul>
+        <div class="secfont text-center mt-4">
+            Any other questions? Just ask! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+        </div>
+    </section>
 
-                <div class="col-xs-12 content text-center" id="youtubeSummerFrame">
-                    Youtube (<a href="https://www.youtube.com/howyoutubeworks/user-settings/privacy/" target="_blank">Privacy Policy</a>) <br/>
-                    <button type="button" class="btn btn-info"
-                            onclick='addiframe("<iframe title=\"Youtube Summer Video\"\n                        src=\"https://www.youtube-nocookie.com/embed/9N1XGXfCjpo\" width=\"100%\"\n                        height=\"325px\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>", "youtubeSummerFrame")'>
-                        Cookies akzeptieren
-                    </button>
+    <!-- FLAT CAROUSEL -->
+    <section class="section-block">
+        <div id="flatCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="5" aria-label="Slide 6"></button>
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="6" aria-label="Slide 7"></button>
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="7" aria-label="Slide 8"></button>
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="8" aria-label="Slide 9"></button>
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="9" aria-label="Slide 10"></button>
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="10" aria-label="Slide 11"></button>
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="11" aria-label="Slide 12"></button>
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="12" aria-label="Slide 13"></button>
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="13" aria-label="Slide 14"></button>
+                <button type="button" data-bs-target="#flatCarousel" data-bs-slide-to="14" aria-label="Slide 15"></button>
+            </div>
+            <div class="carousel-inner rounded shadow">
+                <div class="carousel-item active">
+                    <img src="/pic/flat/22/20220611_103013.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
                 </div>
-                <br/>
+                <div class="carousel-item">
+                    <img src="/pic/flat/22/20220611_103239.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
+                </div>
+                <div class="carousel-item">
+                    <img src="/pic/flat/22/20220611_103305.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
+                </div>
+                <div class="carousel-item">
+                    <img src="/pic/flat/22/20220611_103414.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
+                </div>
+                <div class="carousel-item">
+                    <img src="/pic/flat/22/20220611_103712.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
+                </div>
+                <div class="carousel-item">
+                    <img src="/pic/flat/22/20220611_103901.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
+                </div>
+                <div class="carousel-item">
+                    <img src="/pic/flat/22/20220611_103956.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
+                </div>
+                <div class="carousel-item">
+                    <img src="/pic/flat/22/20220611_104340.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
+                </div>
+                <div class="carousel-item">
+                    <img src="/pic/flat/22/20220611_104432.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
+                </div>
+                <div class="carousel-item">
+                    <img src="/pic/flat/22/20220611_104656.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
+                </div>
+                <div class="carousel-item">
+                    <img src="/pic/flat/22/20220611_105018.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
+                </div>
+                <div class="carousel-item">
+                    <img src="/pic/flat/22/20220611_105106.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
+                </div>
+                <div class="carousel-item">
+                    <img src="/pic/flat/22/20220611_105249.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
+                </div>
+                <div class="carousel-item">
+                    <img src="/pic/flat/22/20220611_105458.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
+                </div>
+                <div class="carousel-item">
+                    <img src="/pic/flat/22/20220611_105913.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#flatCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#flatCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- SERVICE & AMENITIES -->
+    <section id="service" class="section-block">
+        <div class="coloured section-title-bar">
+            <h2>SERVICE &amp; AMENITIES</h2>
+        </div>
+
+        <div class="row g-3 mt-3">
+            <div class="col-sm-6 col-lg-4">
+                <div class="extras-card">
+                    <i class="fas fa-basket-shopping season-icon extras-icon"></i>
+                    <p>Bread service &ndash; fresh bread from <a href="https://www.baeckerei-kurz.at/de" target="_blank" rel="noreferrer">Bakery Kurz</a> delivered to your door each morning</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <div class="extras-card">
+                    <i class="fas fa-fire season-icon extras-icon"></i>
+                    <p>Comforting heat through climate-friendly wood heating throughout the house</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <div class="extras-card">
+                    <i class="fas fa-car season-icon extras-icon"></i>
+                    <p>Plenty of parking spaces in front of the house</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <div class="extras-card">
+                    <i class="fas fa-box-archive season-icon extras-icon"></i>
+                    <p>Ski storage with boot rack and waxing area</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <div class="extras-card">
+                    <i class="fas fa-bus season-icon extras-icon"></i>
+                    <p>Directly at the bus stop</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <div class="extras-card">
+                    <i class="fas fa-wifi season-icon extras-icon"></i>
+                    <p>Free WiFi</p>
+                </div>
             </div>
         </div>
-    </div>
-    <div id="book-now" class="row next-chapter">
-        <div class="col-xs-12 content coloured">
-            <h2>BOOKING REQUEST</h2>
+
+        <h3 class="mt-5 mb-3 text-center">Good to know</h3>
+        <div class="row g-3">
+            <div class="col-sm-6 col-lg-4">
+                <a href="http://www.galtuer.com/en/events-cuisine/cuisine/gastronomy" target="_blank" rel="noreferrer" class="link-card">
+                    <i class="fas fa-utensils season-icon"></i>
+                    <span>Restaurants &amp; Shops in Galt&uuml;r</span>
+                </a>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <a href="http://www.ischgl.com/en/enjoy" target="_blank" rel="noreferrer" class="link-card">
+                    <i class="fas fa-utensils season-icon"></i>
+                    <span>Restaurants &amp; Shops in Ischgl</span>
+                </a>
+            </div>
+            <div class="col-sm-6 col-lg-4 winter-only">
+                <a href="https://www.galtuer.com/en/Booking/Buy-ski-tickets-online" target="_blank" rel="noreferrer" class="link-card">
+                    <i class="fas fa-ticket season-icon"></i>
+                    <span>Ski Pass Calculator Galt&uuml;r</span>
+                </a>
+            </div>
+            <div class="col-sm-6 col-lg-4 winter-only">
+                <a href="https://www.ischgl.com/en/Booking/Ski-pass-calculator" target="_blank" rel="noreferrer" class="link-card">
+                    <i class="fas fa-ticket season-icon"></i>
+                    <span>Ski Pass Calculator Ischgl</span>
+                </a>
+            </div>
+            <div class="col-sm-6 col-lg-4 winter-only">
+                <a href="http://www.schischule-galtuer.at/en/welcome.html" target="_blank" rel="noreferrer" class="link-card">
+                    <i class="fas fa-graduation-cap season-icon"></i>
+                    <span>Ski School Silvretta Galt&uuml;r</span>
+                </a>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <a href="https://www.silvrettatherme.at/en" target="_blank" rel="noreferrer" class="link-card">
+                    <i class="fas fa-droplet season-icon"></i>
+                    <span>Silvretta Spa Ischgl</span>
+                </a>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <a href="http://www.alpinarium.at/en/start.html" target="_blank" rel="noreferrer" class="link-card">
+                    <i class="fas fa-building-columns season-icon"></i>
+                    <span>Museum Alpinarium</span>
+                </a>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <a href="http://www.galtuer.com/en/service/info-a-z/m-preis-galtur_az76865" target="_blank" rel="noreferrer" class="link-card">
+                    <i class="fas fa-cart-shopping season-icon"></i>
+                    <span>Grocery Shop M-Preis</span>
+                </a>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <a href="https://www.ischgl.com/de/reise-planen/ischgl-a-z/arzt-praxis-dr-marcel-froech_infra_100005144" target="_blank" rel="noreferrer" class="link-card">
+                    <i class="fas fa-kit-medical season-icon"></i>
+                    <span>Doctor Dr. Fr&ouml;ch</span>
+                </a>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <a href="http://www.galtuer.com/en/active/ski-winter/service-package/ski-bus" target="_blank" rel="noreferrer" class="link-card">
+                    <i class="fas fa-bus season-icon"></i>
+                    <span>Bus Timetable</span>
+                </a>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <a href="http://www.galtuer.com/en/info/weather" target="_blank" rel="noreferrer" class="link-card">
+                    <i class="fas fa-cloud season-icon"></i>
+                    <span>Weather</span>
+                </a>
+            </div>
         </div>
-        <div class="col-xs-12 content">
-            You can book the holiday flat via this website (Feratel: Booking & more) or via <a
+
+        <div class="secfont text-center mt-4">
+            All information found? Then we look forward to your booking! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+        </div>
+    </section>
+
+    <!-- SPORT -->
+    <section id="sport" class="section-block">
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="sport-card">
+                    <div class="coloured section-title-bar">
+                        <h2><i class="fas fa-snowflake"></i> WINTER</h2>
+                    </div>
+                    <div class="sport-card-body">
+                        <div class="sport-item">
+                            <i class="fas fa-signs-post season-icon"></i>
+                            <span>Ideally located between <a href="https://www.ischgl.com/en/Active/Active-Winter/Skiing-in-Ischgl" target="_blank" rel="noreferrer">Ischgl (Silvretta Arena)</a> and <a href="https://www.galtuer.com/en/Active/Active-Winter/Skiing-in-Galtuer" target="_blank" rel="noreferrer">Galt&uuml;r (Silvapark)</a></span>
+                        </div>
+                        <div class="sport-item">
+                            <i class="fas fa-road season-icon"></i>
+                            <span><a href="https://www.galtuer.com/en/Active/Active-Winter/Off-piste-activities/Cross-country-skiing" target="_blank" rel="noreferrer">Cross-country skiing trails</a> and winter hiking paths right at the house</span>
+                        </div>
+                        <div class="sport-item">
+                            <i class="fas fa-moon season-icon"></i>
+                            <span><a href="https://www.galtuer.com/en/Active/Active-Winter/Slopes-facilities/Night-skiing" target="_blank" rel="noreferrer">Night skiing</a></span>
+                        </div>
+                        <div class="sport-item">
+                            <i class="fas fa-bag-shopping season-icon"></i>
+                            <span>Rent skis &amp; snowboards via <a href="https://www.mogasi.com/?partner=114" target="_blank" rel="noreferrer">Mogasi</a></span>
+                        </div>
+                        <div class="sport-item">
+                            <i class="fas fa-graduation-cap season-icon"></i>
+                            <span>Ski &amp; snowboard lessons via <a href="https://www.mogasi.com/?partner=114" target="_blank" rel="noreferrer">Mogasi</a></span>
+                        </div>
+                        <div class="text-center mt-3" id="youtubeWinterFrame">
+                            Youtube (<a href="https://www.youtube.com/howyoutubeworks/user-settings/privacy/" target="_blank">Privacy Policy</a>)
+                            <br/>
+                            <button type="button" class="btn btn-cookie mt-2"
+                                    onclick='addiframe("<iframe title=\"Youtube Winter Video\" src=\"https://www.youtube-nocookie.com/embed/SOA59N3niLI\" width=\"100%\" height=\"325px\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>", "youtubeWinterFrame")'>
+                                <i class="fas fa-lock"></i> Accept Cookies
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="sport-card">
+                    <div class="coloured section-title-bar">
+                        <h2><i class="fas fa-sun"></i> SUMMER</h2>
+                    </div>
+                    <div class="sport-card-body">
+                        <div class="sport-item">
+                            <i class="fas fa-star season-icon"></i>
+                            <span><a href="https://www.galtuer.com/en/Booking/Silvretta-Card-Premium" target="_blank">Silvretta Card Premium</a> included!</span>
+                        </div>
+                        <div class="sport-item">
+                            <i class="fas fa-compass season-icon"></i>
+                            <span><a href="https://www.galtuer.com/en/Active/Active-Summer/Hiking" target="_blank" rel="noreferrer">Hiking area</a> in the Silvretta and Verwall mountain groups</span>
+                        </div>
+                        <div class="sport-item">
+                            <i class="fas fa-house season-icon"></i>
+                            <span>Many mountain huts and alpine pastures nearby</span>
+                        </div>
+                        <div class="sport-item">
+                            <i class="fas fa-bicycle season-icon"></i>
+                            <span><a href="https://www.galtuer.com/en/Active/Active-Summer/Biking" target="_blank" rel="noreferrer">Mountain biking</a>, <a href="https://www.galtuer.com/en/Active/Active-Summer/Climbing-bouldering/Vie-ferrate" target="_blank" rel="noreferrer">via ferrata</a>, <a href="https://www.galtuer.com/en/Active/Active-Summer/Climbing-bouldering/Boulder-sections" target="_blank" rel="noreferrer">bouldering</a> and more</span>
+                        </div>
+                        <div class="sport-item">
+                            <i class="fas fa-droplet season-icon"></i>
+                            <span>Pond <a href="https://www.galtuer.com/en/More/Service/Galtuer-A-Z/Stafali-Weiher_isd_173873" target="_blank" rel="noreferrer">&bdquo;Stafali&rdquo;</a> with barbecue and swimming</span>
+                        </div>
+                        <div class="text-center mt-3" id="youtubeSummerFrame">
+                            Youtube (<a href="https://www.youtube.com/howyoutubeworks/user-settings/privacy/" target="_blank">Privacy Policy</a>)
+                            <br/>
+                            <button type="button" class="btn btn-cookie mt-2"
+                                    onclick='addiframe("<iframe title=\"Youtube Summer Video\" src=\"https://www.youtube-nocookie.com/embed/9N1XGXfCjpo\" width=\"100%\" height=\"325px\" frameborder=\"0\" allow=\"autoplay; encrypted-media\" allowfullscreen></iframe>", "youtubeSummerFrame")'>
+                                <i class="fas fa-lock"></i> Accept Cookies
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="book-now" class="section-block">
+        <div class="coloured section-title-bar">
+            <h2>BOOKING</h2>
+        </div>
+        <div class="content-text mt-3">
+            You can book the holiday flat via this website (Feratel: Booking &amp; more) or via <a
                 href="http://www.galtuer.com/en/galtuer/ferienwohnung-appartement/sonnenkogel_dr68075"
-                target="_blank" rel="noreferrer">galtuer.com</a>. The <a
+                target="_blank" rel="noreferrer">galtuer.com</a>.
+            The <a
                 href="https://www.wko.at/Content.Node/branchen/oe/Hotellerie/AGBH_englisch.pdf"
-                target="_blank" rel="noreferrer">general terms and condition
-            for the hotel industry</a> apply on both variants.
-
-            <div class="col-xs-12 content text-center" id="bookingFrame">
-                Feratel: Booking & more (<a href="https://my.bookingandmore.com/privacy_policy" target="_blank">Privacy Policy</a>) <br/>
-                <button type="button" class="btn btn-info"
-                        onclick='addiframe("<div class=\"col-xs-12 text-center\"><iframe src=\"badge.html\" width=\"130px\" height=\"130px\" style=\"border: none; overflow: hidden;\"></iframe></div>" +
-                      "<iframe title=\"Buchung\" src=\"https://direct.bookingandmore.com/accommodation/e5a2afbf-15b9-4ed5-87e0-d913d179c36c#/?lang=en\" width=\"100%\" height=\"2300px\" style=\"border: none; overflow: hidden;\"></iframe>", "bookingFrame")'>
-                    Cookies akzeptieren
-                </button>
-            </div>
-
-            <div class="col-xs-12 space-before content secfont"
-                 style="text-align: center;">
-                Having problems with the booking? Just send us an email! <i
-                    class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
-            </div>
+                target="_blank" rel="noreferrer">general Austrian terms and conditions
+            for the hotel industry</a> apply to both booking options.
         </div>
 
-        <div id="map" class="row next-chapter">
-            <div class="col-xs-12 content coloured space-after">
-                <h2>Map</h2>
-            </div>
-
-            <div class="col-xs-12 content text-center" id="mapsFrame">
-                Google Maps (<a href="https://maps.google.com/intl/en-US/policies/privacy/" target="_blank">Privacy Policy</a>) <br/>
-                <button type="button" class="btn btn-info"
-                        onclick='addiframe("<iframe title=\"Karte\"\n                    src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk\"\n                    width=\"100%\" height=\"450\" frameborder=\"0\" style=\"border: 0;\"\n                    allowfullscreen=\"\" aria-hidden=\"false\" tabindex=\"0\"></iframe>", "mapsFrame")'>
-                    Cookies akzeptieren
-                </button>
-            </div>
+        <div class="text-center mt-3" id="bookingFrame">
+            Feratel: Booking &amp; more (<a href="https://my.bookingandmore.com/privacy_policy" target="_blank">Privacy Policy</a>) <br/>
+            <button type="button" class="btn btn-cookie mt-2"
+                    onclick='addiframe("<div class=\"text-center\"><iframe src=\"badge.html\" width=\"130px\" height=\"130px\" style=\"border: none; overflow: hidden;\"></iframe></div>" +
+                      "<div><iframe title=\"Booking\" src=\"https://direct.bookingandmore.com/accommodation/e5a2afbf-15b9-4ed5-87e0-d913d179c36c#/?lang=en\" width=\"100%\" height=\"2300px\" style=\"border: none; overflow: hidden;\"></iframe></div>", "bookingFrame")'>
+                <i class="fas fa-lock"></i> Accept Cookies
+            </button>
         </div>
 
-        <div id="beekeeping" class="row next-chapter space-after">
-            <div class="col-xs-12 content coloured">
-                <h2>OUR BEEKEEPING</h2>
-            </div>
-            <div class="col-xs-12 content">
-                <h3>Apiary</h3>
-                <p>Our apiary is located at the edge of a wood about 100 meter
-                    from the parking area to the Friedrichshafnerh&uuml;tte. It contains up
-                    to six bee colonies.</p>
-                <br/>
-                <h3>Natural Honey</h3>
-                <p>&bdquo;Paznauner&rdquo; natural honey is made form a variety
-                    of alpine flowers and is quite special because we need not use any
-                    pesticidal because of the height (1680m). The honeycombs were
-                    flinged in the beginning of August.</p>
-                <p>You get a completly organic product filled in glasses which
-                    is long-lasting too. After a certain amount of time the honey will
-                    crystallize and you can liquefy if by heating it at 40 degree. One
-                    spoon honey a day will help if you suffer from hayfever.</p>
-                <p>
-                    For more information make sure to check out the Blog
-                    <a href="https://www.facebook.com/imkereilukasladner/" target="_blank" rel="noreferrer">&bdquo;Imkerei Lukas Ladner&rdquo;</a>
-                    !
-                </p>
+        <div class="secfont text-center mt-4">
+            Any issues with booking? Simply send us an email! <i
+                class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+        </div>
+    </section>
 
-                <div class="secfont" style="text-align: right;">
-                    Wanting some? You can get a glass of honey directly at our house!
-                    <i class="fa fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+    <!-- MAP -->
+    <section id="map" class="section-block">
+        <div class="coloured section-title-bar">
+            <h2>MAP</h2>
+        </div>
+
+        <div class="text-center mt-3" id="mapsFrame">
+            Google Maps (<a href="https://maps.google.com/intl/en-US/policies/privacy/" target="_blank">Privacy Policy</a>) <br/>
+            <button type="button" class="btn btn-cookie mt-2"
+                    onclick='addiframe("<iframe title=\"Map\" src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk\" width=\"100%\" height=\"450\" frameborder=\"0\" style=\"border: 0;\" allowfullscreen=\"\" aria-hidden=\"false\" tabindex=\"0\"></iframe>", "mapsFrame")'>
+                <i class="fas fa-lock"></i> Accept Cookies
+            </button>
+        </div>
+    </section>
+
+    <!-- BEEKEEPING -->
+    <section id="beekeeping" class="section-block">
+        <div class="coloured section-title-bar">
+            <h2>OUR BEEKEEPING</h2>
+        </div>
+
+        <div class="row g-4 mt-3">
+            <div class="col-lg-6">
+                <div class="imkerei-card">
+                    <div class="imkerei-card-icon">
+                        <i class="fas fa-tree season-icon"></i>
+                    </div>
+                    <h3>Apiary</h3>
+                    <p>Our apiary is located at the edge of a wood, about 100 metres
+                        from the parking area to the Friedrichshafnerh&uuml;tte. It provides
+                        space for up to six bee colonies.</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="imkerei-card">
+                    <div class="imkerei-card-icon">
+                        <i class="fas fa-flask season-icon"></i>
+                    </div>
+                    <h3>Natural Honey</h3>
+                    <p>&bdquo;Paznauner&rdquo; natural honey is made from a rich variety
+                        of alpine flowers and is particularly pure &ndash; at our altitude
+                        (1680 m) no pesticides are used. The honey is harvested from the
+                        combs in early August.</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="imkerei-card">
+                    <div class="imkerei-card-icon">
+                        <i class="fas fa-certificate season-icon"></i>
+                    </div>
+                    <h3>Purely Organic</h3>
+                    <p>Filled in jars, you receive a completely organic product.
+                        Over time, quality honey crystallises and can be reliquefied
+                        by gently warming it to 40&deg;C. A spoonful of honey a day
+                        is also an excellent natural remedy for hay fever!</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="imkerei-card">
+                    <div class="imkerei-card-icon">
+                        <i class="fas fa-book season-icon"></i>
+                    </div>
+                    <h3>Learn More</h3>
+                    <p>Visit the blog
+                        <a href="https://www.facebook.com/imkereilukasladner/" target="_blank" rel="noreferrer">&bdquo;Imkerei Lukas Ladner&rdquo;</a>
+                        for more information about our bees and honey.</p>
                 </div>
             </div>
         </div>
-        <div class="row">
-            <div id="beekeepingCarousel" class="carousel slide"
-                 data-ride="carousel">
-                <!-- Indicators -->
-                <ol class="carousel-indicators">
-                    <li data-target="" data-slide-to="0" class="active"></li>
-                    <li data-target="" data-slide-to="1"></li>
-                    <li data-target="" data-slide-to="2"></li>
-                    <li data-target="" data-slide-to="3"></li>
-                </ol>
 
-                <!-- Wrapper for slides -->
-                <div class="carousel-inner">
-                    <div class="item active">
-                        <img src="/pic/beekeeping/4.jpg" alt="Beekeeping and natural honey at Haus Sonnenkogel Galt&uuml;r">
+        <div class="secfont text-center mt-4">
+            Craving some honey? Available directly at our house! <i
+                class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+        </div>
+
+        <!-- BEEKEEPING CAROUSEL -->
+        <div class="mt-4">
+            <div id="beekeepingCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#beekeepingCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#beekeepingCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#beekeepingCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#beekeepingCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                </div>
+                <div class="carousel-inner rounded shadow">
+                    <div class="carousel-item active">
+                        <img src="/pic/beekeeping/4.jpg" class="d-block w-100" alt="Beekeeping and natural honey at Haus Sonnenkogel Galt&uuml;r">
                     </div>
-                    <div class="item">
-                        <img src="/pic/beekeeping/2.jpg" alt="Beekeeping and natural honey at Haus Sonnenkogel Galt&uuml;r">
+                    <div class="carousel-item">
+                        <img src="/pic/beekeeping/2.jpg" class="d-block w-100" alt="Beekeeping and natural honey at Haus Sonnenkogel Galt&uuml;r">
                     </div>
-                    <div class="item">
-                        <img src="/pic/beekeeping/3.jpg" alt="Beekeeping and natural honey at Haus Sonnenkogel Galt&uuml;r">
+                    <div class="carousel-item">
+                        <img src="/pic/beekeeping/3.jpg" class="d-block w-100" alt="Beekeeping and natural honey at Haus Sonnenkogel Galt&uuml;r">
                     </div>
-                    <div class="item">
-                        <img src="/pic/beekeeping/1.jpg" alt="Beekeeping and natural honey at Haus Sonnenkogel Galt&uuml;r">
+                    <div class="carousel-item">
+                        <img src="/pic/beekeeping/1.jpg" class="d-block w-100" alt="Beekeeping and natural honey at Haus Sonnenkogel Galt&uuml;r">
                     </div>
                 </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#beekeepingCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#beekeepingCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
 
-                <!-- Left and right controls -->
-                <a class="left carousel-control" href="#beekeepingCarousel"
-                   data-slide="prev"> <span
-                        class="glyphicon glyphicon-chevron-left"></span> <span
-                        class="sr-only">Previous</span>
-                </a> <a class="right carousel-control" href="#beekeepingCarousel"
-                        data-slide="next"> <span
-                    class="glyphicon glyphicon-chevron-right"></span> <span
-                    class="sr-only">Next</span>
-            </a>
+</div>
+
+<!-- FOOTER -->
+<footer id="footer">
+    <div class="footer-separator"></div>
+    <div class="container">
+        <div class="row py-4">
+            <div class="col-12 col-md-3 mb-3 mb-md-0">
+                <a href="/en/imprint">Imprint</a>
+            </div>
+            <div class="col-12 col-md-3 mb-3 mb-md-0">
+                Tschafein 102a, A-6563 Galt&uuml;r
+            </div>
+            <div class="col-12 col-md-3 mb-3 mb-md-0">
+                Phone: +43 681 108 429 74
+            </div>
+            <div class="col-12 col-md-3">
+                Email: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>
+            </div>
+        </div>
+        <div class="row pb-3">
+            <div class="col-12 text-center footer-social">
+                <a href="https://www.instagram.com/haussonnenkogel" target="_blank" rel="noreferrer" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/haussonnenkogel" target="_blank" rel="noreferrer" aria-label="Facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://wa.me/4368110842974" target="_blank" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
             </div>
         </div>
     </div>
+</footer>
 
-</div>
-
-
-<div id="footer" class="row content coloured">
-    <div class="hidden-xs col-sm-1"></div>
-    <div class="col-xs-12 col-sm-2">
-        <a href="/en/imprint">Imprint</a>
-    </div>
-    <div class="col-xs-12 col-sm-3">Tschafein 102a, A-6563
-        Galt&uuml;r
-    </div>
-    <div class="col-xs-12 col-sm-3">Phone: +43 681 108 429 74</div>
-    <div class="col-xs-12 col-sm-3">
-        Email: <a href="mailto:haus.sonnenkogel@gmail.com">haus.sonnenkogel@gmail.com</a>
-    </div>
-</div>
+<script src="/js/js.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
 </body>
 </html>

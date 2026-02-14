@@ -26,14 +26,26 @@
             img.alt = isSummer ? img.getAttribute("data-alt-summer") : img.getAttribute("data-alt-winter");
         }
 
+        // Read primary color from CSS variable
+        var color = getComputedStyle(document.documentElement).getPropertyValue('--color-primary').trim();
+
         // Set icon colors
-        var color = isSummer ? "#8e0000" : "#004a84";
         var icons = document.querySelectorAll(".season-icon");
         for (var i = 0; i < icons.length; i++) {
             icons[i].style.color = color;
         }
 
-        // Toggle summer/winter carousels
+        // Generate background SVG with the accent color
+        var accentColor = getComputedStyle(document.documentElement).getPropertyValue('--color-accent').trim();
+        fetch('/pic/background.svg')
+            .then(function (r) { return r.text(); })
+            .then(function (svg) {
+                var colored = svg.replace(/\{\{COLOR\}\}/g, accentColor);
+                var dataUri = 'data:image/svg+xml,' + encodeURIComponent(colored);
+                document.body.style.backgroundImage = 'url("' + dataUri + '")';
+            });
+
+        // Toggle summer/winter elements
         var summerEls = document.querySelectorAll(".summer-only");
         var winterEls = document.querySelectorAll(".winter-only");
         for (var i = 0; i < summerEls.length; i++) {
@@ -41,6 +53,18 @@
         }
         for (var i = 0; i < winterEls.length; i++) {
             winterEls[i].style.display = isSummer ? "none" : "";
+        }
+
+        // Close mobile navbar on link click (Bootstrap 5)
+        var navLinks = document.querySelectorAll(".navbar-nav .nav-link");
+        var navCollapse = document.getElementById("myNavbar");
+        for (var i = 0; i < navLinks.length; i++) {
+            navLinks[i].addEventListener("click", function () {
+                if (navCollapse.classList.contains("show")) {
+                    var bsCollapse = bootstrap.Collapse.getInstance(navCollapse);
+                    if (bsCollapse) bsCollapse.hide();
+                }
+            });
         }
     });
 })();
