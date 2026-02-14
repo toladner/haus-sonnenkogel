@@ -100,7 +100,7 @@
         <!--
         <div class="coloured content space-after"><marquee>+++ WINTER 2023 - <b>Ischgl Opening:</b> 23.11.23 with Demi Lovato - <b>Galtür Opening:</b> 08.12.23 +++ </marquee></div>
         -->
-        <div class="coloured content space-after"><marquee>+++ From June 19 to October 12, you will receive the Silvretta Card Premium included with your stay. +++ </marquee></div>
+        <div class="coloured content space-after"><marquee>+++ From June 20 to October 04, you will receive the Silvretta Card Premium included with your stay. +++ </marquee></div>
 
         <div class="row">
             <div class="col-xs-1 hidden-sm hidden-md hidden-lg"></div>
