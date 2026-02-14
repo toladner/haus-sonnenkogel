@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn appengine:run:*)",
+      "Bash(choco:*)",
+      "Bash(winget:*)",
+      "Bash(cmd.exe /c \"winget --version\")",
+      "Bash(cmd.exe /c \"java -version\")",
+      "Bash(java:*)",
+      "Bash(echo:*)",
+      "Bash(curl:*)",
+      "Bash(unzip:*)",
+      "Bash(\"$HOME/apache-maven-3.9.9/bin/mvn\" appengine:run)",
+      "Bash(export JAVA_HOME=\"/c/Program Files/Eclipse Adoptium/jdk-17.0.18.8-hotspot\")",
+      "Bash(\"$JAVA_HOME/bin/java\" -version)",
+      "Bash(where:*)",
+      "Bash(dir:*)",
+      "Bash(ls:*)",
+      "Bash(gcloud --version:*)",
+      "Bash(gcloud config configurations list:*)",
+      "Bash(gcloud config configurations create:*)",
+      "Bash(gcloud config configurations activate:*)",
+      "Bash(gcloud config configurations delete:*)",
+      "Bash(gcloud components list:*)"
+    ]
+  }
+}
