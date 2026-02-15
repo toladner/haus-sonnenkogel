@@ -1,15 +1,15 @@
 /* ===== WINTER THEME — Cozy Cabin ===== */
 
 :root {
-	--color-primary: #1B3A5C;
-	--color-primary-dark: #1B3A5C;
-	--color-primary-rgb: 27, 58, 92;
-	--color-accent: #D4A847;
-	--color-accent-dark: #c49a3a;
-	--color-accent-rgb: 212, 168, 71;
+	--color-primary: #2570A8;
+	--color-primary-dark: #1D5F91;
+	--color-primary-rgb: 37, 112, 168;
+	--color-accent: #E0AD2B;
+	--color-accent-dark: #CCA025;
+	--color-accent-rgb: 224, 173, 43;
 	--color-bg: #F5F3F0;
 	--color-bg-rgb: 245, 243, 240;
-	--color-text-dark: #1B3A5C;
+	--color-text-dark: #1D5F91;
 }
 
 /* background-image is set dynamically by season.js using /pic/background.svg */

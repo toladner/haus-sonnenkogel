@@ -120,20 +120,24 @@
 <!-- ANNOUNCEMENT BANNER -->
 <div class="announcement-banner">
     <div class="announcement-text">
-        <span>+++ Vom 20. Juni bis 04. Oktober erh&auml;lt Ihr die Silvretta Card Premium bei uns inklusive +++</span>
+        <span>+++ Vom 20. Juni bis 04. Oktober erhalten Sie die Silvretta Card Premium bei uns inklusive +++</span>
     </div>
 </div>
 
 <!-- HERO SECTION -->
 <section class="hero-section">
     <div class="hero-image-wrapper">
+        <div class="hero-placeholder placeholder-glow w-100 h-100 position-absolute top-0 start-0" style="background-color:#dee2e6;">
+            <span class="placeholder w-100 h-100 d-block"></span>
+        </div>
         <img class="hero-bg house-image"
              data-summer="../pic/houseSummer.jpg"
              data-winter="../pic/houseWinter.jpg"
              data-alt-summer="Haus Sonnenkogel Ferienwohnung in Galt&uuml;r im Sommer"
              data-alt-winter="Haus Sonnenkogel Ferienwohnung in Galt&uuml;r im Winter"
              alt="Haus Sonnenkogel Ferienwohnung in Galt&uuml;r"
-             src="../pic/houseSummer.jpg">
+             style="opacity:0;transition:opacity 0.3s;"
+             src="">
         <div class="hero-overlay"></div>
     </div>
     <div class="hero-card">
@@ -173,7 +177,7 @@
         </div>
         <div class="content-text">
             <p>
-                Willkommen im Haus Sonnenkogel! Im Weiler Tschaffein, mit wundervollem
+                Willkommen im Haus Sonnenkogel! Im Weiler Tschafein, mit wundervollem
                 Blick auf die Bergwelt, liegt unser Haus am Ortseingang vom Luftkurort
                 <a href="https://www.galtuer.com/de" target="_blank" rel="noreferrer">Galt&uuml;r</a>.
                 Unsere gem&uuml;tliche <a href="#ferienwohnung">Ferienwohnung &bdquo;Silvretta&rdquo;</a>
@@ -211,11 +215,14 @@
                 direkt vor der Haust&uuml;r.
             </p>
         </div>
-        <div class="secfont text-end mt-3">
-            Wir freuen uns auf sie! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+        <div class="secfont text-center">
+            Wir freuen uns auf Sie! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
         </div>
+    </section>
 
-        <div class="row justify-content-center mt-4">
+    <!-- SUMMER CAROUSEL -->
+    <section class="section-block summer-only">
+        <div class="row justify-content-center mb-4">
             <div class="col-4 col-sm-3 col-md-2 text-center">
                 <a href="http://www.galtuer.com/" target="_blank" rel="noreferrer"><img
                         class="partner-logo" alt="galtuer" src="../pic/galtuer.svg"/></a>
@@ -225,10 +232,6 @@
                         class="partner-logo" alt="ischgl" src="../pic/ischgl.svg"/></a>
             </div>
         </div>
-    </section>
-
-    <!-- SUMMER CAROUSEL -->
-    <section class="section-block summer-only">
         <div id="summerCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
             <div class="carousel-indicators">
                 <button type="button" data-bs-target="#summerCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -275,6 +278,16 @@
 
     <!-- WINTER CAROUSEL -->
     <section class="section-block winter-only">
+        <div class="row justify-content-center mb-4">
+            <div class="col-4 col-sm-3 col-md-2 text-center">
+                <a href="http://www.galtuer.com/" target="_blank" rel="noreferrer"><img
+                        class="partner-logo" alt="galtuer" src="../pic/galtuer.svg"/></a>
+            </div>
+            <div class="col-4 col-sm-3 col-md-2 text-center">
+                <a href="http://www.ischgl.com/" target="_blank" rel="noreferrer"><img
+                        class="partner-logo" alt="ischgl" src="../pic/ischgl.svg"/></a>
+            </div>
+        </div>
         <div id="winterCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
             <div class="carousel-indicators">
                 <button type="button" data-bs-target="#winterCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -317,7 +330,7 @@
                 <span class="visually-hidden">Weiter</span>
             </button>
         </div>
-        <div class="secfont text-end mt-3">
+        <div class="secfont text-center mt-3">
             Traumhaft sch&ouml;n! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
         </div>
     </section>
@@ -384,7 +397,7 @@
             </div>
         </div>
         <div class="secfont text-center mt-4">
-            Noch etwas unklar? Fragen sie gerne nach! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+            Noch etwas unklar? Fragen Sie gerne nach! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
         </div>
     </section>
 
@@ -419,9 +432,6 @@
                     <img src="/pic/flat/22/20220611_103305.jpg" class="d-block w-100" alt="Ferienwohnung Silvretta - Haus Sonnenkogel Galt&uuml;r">
                 </div>
                 <div class="carousel-item">
-                    <img src="/pic/flat/22/20220611_103414.jpg" class="d-block w-100" alt="Ferienwohnung Silvretta - Haus Sonnenkogel Galt&uuml;r">
-                </div>
-                <div class="carousel-item">
                     <img src="/pic/flat/22/20220611_103712.jpg" class="d-block w-100" alt="Ferienwohnung Silvretta - Haus Sonnenkogel Galt&uuml;r">
                 </div>
                 <div class="carousel-item">
@@ -437,16 +447,10 @@
                     <img src="/pic/flat/22/20220611_104432.jpg" class="d-block w-100" alt="Ferienwohnung Silvretta - Haus Sonnenkogel Galt&uuml;r">
                 </div>
                 <div class="carousel-item">
-                    <img src="/pic/flat/22/20220611_104656.jpg" class="d-block w-100" alt="Ferienwohnung Silvretta - Haus Sonnenkogel Galt&uuml;r">
-                </div>
-                <div class="carousel-item">
                     <img src="/pic/flat/22/20220611_105018.jpg" class="d-block w-100" alt="Ferienwohnung Silvretta - Haus Sonnenkogel Galt&uuml;r">
                 </div>
                 <div class="carousel-item">
                     <img src="/pic/flat/22/20220611_105106.jpg" class="d-block w-100" alt="Ferienwohnung Silvretta - Haus Sonnenkogel Galt&uuml;r">
-                </div>
-                <div class="carousel-item">
-                    <img src="/pic/flat/22/20220611_105249.jpg" class="d-block w-100" alt="Ferienwohnung Silvretta - Haus Sonnenkogel Galt&uuml;r">
                 </div>
                 <div class="carousel-item">
                     <img src="/pic/flat/22/20220611_105458.jpg" class="d-block w-100" alt="Ferienwohnung Silvretta - Haus Sonnenkogel Galt&uuml;r">
@@ -463,6 +467,9 @@
                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
                 <span class="visually-hidden">Weiter</span>
             </button>
+        </div>
+        <div class="secfont text-center mt-3">
+            Gem&uuml;tlich eingerichtet! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
         </div>
     </section>
 
@@ -589,10 +596,10 @@
     <!-- SPORT -->
     <section id="sport" class="section-block">
         <div class="row g-4">
-            <div class="col-md-6">
+            <div class="col-md-6 sport-col-winter">
                 <div class="sport-card">
                     <div class="coloured section-title-bar">
-                        <h2><i class="fas fa-snowflake"></i> WINTER</h2>
+                        <h2>WINTER</h2>
                     </div>
                     <div class="sport-card-body">
                         <div class="sport-item">
@@ -626,10 +633,10 @@
                     </div>
                 </div>
             </div>
-            <div class="col-md-6">
+            <div class="col-md-6 sport-col-summer">
                 <div class="sport-card">
                     <div class="coloured section-title-bar">
-                        <h2><i class="fas fa-sun"></i> SOMMER</h2>
+                        <h2>SOMMER</h2>
                     </div>
                     <div class="sport-card-body">
                         <div class="sport-item">
@@ -664,6 +671,9 @@
                 </div>
             </div>
         </div>
+        <div class="secfont text-center mt-4">
+            F&uuml;r jeden etwas dabei! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+        </div>
     </section>
 
     <!-- BUCHUNG -->
@@ -691,7 +701,7 @@
         </div>
 
         <div class="secfont text-center mt-4">
-            Probleme bei der Buchung? Senden Sie uns einfach eine E-mail! <i
+            Probleme bei der Buchung? Senden Sie uns einfach eine E-Mail! <i
                 class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
         </div>
     </section>
@@ -708,6 +718,9 @@
                     onclick='addiframe("<iframe title=\"Karte\" src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk\" width=\"100%\" height=\"450\" frameborder=\"0\" style=\"border: 0;\" allowfullscreen=\"\" aria-hidden=\"false\" tabindex=\"0\"></iframe>", "mapsFrame")'>
                 <i class="fas fa-lock"></i> Cookies akzeptieren
             </button>
+        </div>
+        <div class="secfont text-center mt-4">
+            Leicht zu finden! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
         </div>
     </section>
 

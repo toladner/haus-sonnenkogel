@@ -127,13 +127,17 @@
 <!-- HERO SECTION -->
 <section class="hero-section">
     <div class="hero-image-wrapper">
+        <div class="hero-placeholder placeholder-glow w-100 h-100 position-absolute top-0 start-0" style="background-color:#dee2e6;">
+            <span class="placeholder w-100 h-100 d-block"></span>
+        </div>
         <img class="hero-bg house-image"
              data-summer="../pic/houseSummer.jpg"
              data-winter="../pic/houseWinter.jpg"
              data-alt-summer="Haus Sonnenkogel holiday apartment in Galt&uuml;r in summer"
              data-alt-winter="Haus Sonnenkogel holiday apartment in Galt&uuml;r in winter"
              alt="Haus Sonnenkogel holiday apartment in Galt&uuml;r"
-             src="../pic/houseSummer.jpg">
+             style="opacity:0;transition:opacity 0.3s;"
+             src="">
         <div class="hero-overlay"></div>
     </div>
     <div class="hero-card">
@@ -169,20 +173,20 @@
     <!-- WELCOME -->
     <section class="section-block">
         <div class="text-center">
-            <h2 class="secfont section-heading">A heartwarming &bdquo;Welcome!&rdquo; from Haus Sonnenkogel!</h2>
+            <h2 class="secfont section-heading">A warm welcome to Haus Sonnenkogel!</h2>
         </div>
         <div class="content-text">
             <p>
-                Welcome to Haus Sonnenkogel! In the hamlet of Tschaffein, with a
-                wonderful view of the alpine world, our house lies at the entrance
-                of the climatic spa
+                Welcome to Haus Sonnenkogel! In the hamlet of Tschafein, with a
+                wonderful view of the surrounding mountains, our house sits at the
+                entrance of the mountain resort
                 <a href="https://www.galtuer.com/en" target="_blank" rel="noreferrer">Galt&uuml;r</a>.
                 Our comfortable <a href="#apartment">Apartment &bdquo;Silvretta&rdquo;</a>
                 on the second floor offers space for 4&ndash;5 people &ndash; the
                 ideal retreat for your holiday in the Paznaun valley.
             </p>
             <p>
-                Whether summer or winter: everything is within easy reach.
+                Whether summer or winter &ndash; everything is within easy reach.
                 In summer, enjoy
                 <a href="https://www.galtuer.com/en/Active/Active-Summer/Hiking"
                     target="_blank" rel="noreferrer">mountain hikes and trails</a>,
@@ -192,7 +196,7 @@
                     target="_blank" rel="noreferrer">via ferrata</a> and
                 <a href="https://www.galtuer.com/en/Active/Active-Summer/Climbing-bouldering/Boulder-sections"
                     target="_blank" rel="noreferrer">bouldering</a>.
-                In winter, there&rsquo;s
+                In winter, look forward to
                 <a href="https://www.galtuer.com/en/Active/Active-Winter/Skiing-in-Galtuer"
                     target="_blank" rel="noreferrer">skiing</a> and
                 <a href="https://www.galtuer.com/en/Active/Active-Winter/Off-piste-activities/Cross-country-skiing"
@@ -214,11 +218,14 @@
                 paths and hiking routes start right at the doorstep.
             </p>
         </div>
-        <div class="secfont text-end mt-3">
+        <div class="secfont text-center">
             We look forward to welcoming you! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
         </div>
+    </section>
 
-        <div class="row justify-content-center mt-4">
+    <!-- SUMMER CAROUSEL -->
+    <section class="section-block summer-only">
+        <div class="row justify-content-center mb-4">
             <div class="col-4 col-sm-3 col-md-2 text-center">
                 <a href="http://www.galtuer.com/en" target="_blank" rel="noreferrer"><img
                         class="partner-logo" alt="galtuer" src="../pic/galtuer.svg"/></a>
@@ -228,10 +235,6 @@
                         class="partner-logo" alt="ischgl" src="../pic/ischgl.svg"/></a>
             </div>
         </div>
-    </section>
-
-    <!-- SUMMER CAROUSEL -->
-    <section class="section-block summer-only">
         <div id="summerCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
             <div class="carousel-indicators">
                 <button type="button" data-bs-target="#summerCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -278,6 +281,16 @@
 
     <!-- WINTER CAROUSEL -->
     <section class="section-block winter-only">
+        <div class="row justify-content-center mb-4">
+            <div class="col-4 col-sm-3 col-md-2 text-center">
+                <a href="http://www.galtuer.com/en" target="_blank" rel="noreferrer"><img
+                        class="partner-logo" alt="galtuer" src="../pic/galtuer.svg"/></a>
+            </div>
+            <div class="col-4 col-sm-3 col-md-2 text-center">
+                <a href="http://www.ischgl.com/en" target="_blank" rel="noreferrer"><img
+                        class="partner-logo" alt="ischgl" src="../pic/ischgl.svg"/></a>
+            </div>
+        </div>
         <div id="winterCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
             <div class="carousel-indicators">
                 <button type="button" data-bs-target="#winterCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -320,7 +333,7 @@
                 <span class="visually-hidden">Next</span>
             </button>
         </div>
-        <div class="secfont text-end mt-3">
+        <div class="secfont text-center mt-3">
             A perfect dream! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
         </div>
     </section>
@@ -342,7 +355,7 @@
                             <div class="feature-item"><i class="fas fa-bed season-icon"></i> Two bedrooms with two showers</div>
                         </div>
                         <div class="col-sm-6">
-                            <div class="feature-item"><i class="fas fa-tv season-icon"></i> Living room with sofa-sleeper</div>
+                            <div class="feature-item"><i class="fas fa-tv season-icon"></i> Living room with sofa bed</div>
                         </div>
                         <div class="col-sm-6">
                             <div class="feature-item"><i class="fas fa-utensils season-icon"></i> Kitchen with dining area</div>
@@ -357,7 +370,7 @@
                             <div class="feature-item"><i class="fas fa-fire season-icon"></i> 2-plate ceramic cooktop, small oven</div>
                         </div>
                         <div class="col-sm-6">
-                            <div class="feature-item"><i class="fas fa-mug-saucer season-icon"></i> Microwave, toaster, coffee maker, electric kettle</div>
+                            <div class="feature-item"><i class="fas fa-mug-saucer season-icon"></i> Microwave, toaster, coffee maker, kettle</div>
                         </div>
                         <div class="col-sm-6">
                             <div class="feature-item"><i class="fas fa-bath season-icon"></i> Bedding, hair dryer, hand &amp; bath towels</div>
@@ -366,10 +379,10 @@
                             <div class="feature-item"><i class="fas fa-wifi season-icon"></i> Free WiFi</div>
                         </div>
                         <div class="col-sm-6">
-                            <div class="feature-item"><i class="fas fa-house season-icon"></i> Second floor, partial slight roof slope</div>
+                            <div class="feature-item"><i class="fas fa-house season-icon"></i> Second floor, partially sloped ceilings</div>
                         </div>
                         <div class="col-sm-6">
-                            <div class="feature-item"><i class="fas fa-temperature-half season-icon"></i> Comforting heat in the apartment</div>
+                            <div class="feature-item"><i class="fas fa-temperature-half season-icon"></i> Cosy warmth throughout the apartment</div>
                         </div>
                         <div class="col-sm-6">
                             <div class="feature-item"><i class="fas fa-paw season-icon"></i> All guests enjoy a relaxed, pet-free environment</div>
@@ -422,9 +435,6 @@
                     <img src="/pic/flat/22/20220611_103305.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
                 </div>
                 <div class="carousel-item">
-                    <img src="/pic/flat/22/20220611_103414.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-                </div>
-                <div class="carousel-item">
                     <img src="/pic/flat/22/20220611_103712.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
                 </div>
                 <div class="carousel-item">
@@ -440,16 +450,10 @@
                     <img src="/pic/flat/22/20220611_104432.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
                 </div>
                 <div class="carousel-item">
-                    <img src="/pic/flat/22/20220611_104656.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-                </div>
-                <div class="carousel-item">
                     <img src="/pic/flat/22/20220611_105018.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
                 </div>
                 <div class="carousel-item">
                     <img src="/pic/flat/22/20220611_105106.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
-                </div>
-                <div class="carousel-item">
-                    <img src="/pic/flat/22/20220611_105249.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
                 </div>
                 <div class="carousel-item">
                     <img src="/pic/flat/22/20220611_105458.jpg" class="d-block w-100" alt="Holiday apartment Silvretta - Haus Sonnenkogel Galt&uuml;r">
@@ -466,6 +470,9 @@
                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
                 <span class="visually-hidden">Next</span>
             </button>
+        </div>
+        <div class="secfont text-center mt-3">
+            Comfortably furnished! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
         </div>
     </section>
 
@@ -485,7 +492,7 @@
             <div class="col-sm-6 col-lg-4">
                 <div class="extras-card">
                     <i class="fas fa-fire season-icon extras-icon"></i>
-                    <p>Comforting heat through climate-friendly wood heating throughout the house</p>
+                    <p>Cosy warmth from eco-friendly wood heating throughout the house</p>
                 </div>
             </div>
             <div class="col-sm-6 col-lg-4">
@@ -585,17 +592,17 @@
         </div>
 
         <div class="secfont text-center mt-4">
-            All information found? Then we look forward to your booking! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
+            Found everything you need? We look forward to your booking! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
         </div>
     </section>
 
     <!-- SPORT -->
     <section id="sport" class="section-block">
         <div class="row g-4">
-            <div class="col-md-6">
+            <div class="col-md-6 sport-col-winter">
                 <div class="sport-card">
                     <div class="coloured section-title-bar">
-                        <h2><i class="fas fa-snowflake"></i> WINTER</h2>
+                        <h2>WINTER</h2>
                     </div>
                     <div class="sport-card-body">
                         <div class="sport-item">
@@ -629,10 +636,10 @@
                     </div>
                 </div>
             </div>
-            <div class="col-md-6">
+            <div class="col-md-6 sport-col-summer">
                 <div class="sport-card">
                     <div class="coloured section-title-bar">
-                        <h2><i class="fas fa-sun"></i> SUMMER</h2>
+                        <h2>SUMMER</h2>
                     </div>
                     <div class="sport-card-body">
                         <div class="sport-item">
@@ -666,6 +673,9 @@
                     </div>
                 </div>
             </div>
+        </div>
+        <div class="secfont text-center mt-4">
+            Something for everyone! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
         </div>
     </section>
 
@@ -711,6 +721,9 @@
                     onclick='addiframe("<iframe title=\"Map\" src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2722.3046796668364!2d10.204149615484901!3d46.97534997914791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47834d65e4ec46f3%3A0x7ed19c48dc46b759!2sHaus%20Sonnenkogel!5e0!3m2!1sde!2suk!4v1602085036770!5m2!1sde!2suk\" width=\"100%\" height=\"450\" frameborder=\"0\" style=\"border: 0;\" allowfullscreen=\"\" aria-hidden=\"false\" tabindex=\"0\"></iframe>", "mapsFrame")'>
                 <i class="fas fa-lock"></i> Accept Cookies
             </button>
+        </div>
+        <div class="secfont text-center mt-4">
+            Easy to find! <i class="fas fa-heart" aria-hidden="true" style="color: #CC2C21"></i>
         </div>
     </section>
 

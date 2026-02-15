@@ -1,15 +1,15 @@
 /* ===== SUMMER THEME — Sage & Warm Gold ===== */
 
 :root {
-	--color-primary: #5B7F5E;
-	--color-primary-dark: #4A6B4D;
-	--color-primary-rgb: 91, 127, 94;
-	--color-accent: #D4A847;
-	--color-accent-dark: #c49a3a;
-	--color-accent-rgb: 212, 168, 71;
+	--color-primary: #2E8B3E;
+	--color-primary-dark: #247132;
+	--color-primary-rgb: 46, 139, 62;
+	--color-accent: #E0AD2B;
+	--color-accent-dark: #CCA025;
+	--color-accent-rgb: 224, 173, 43;
 	--color-bg: #F9FAF6;
 	--color-bg-rgb: 249, 250, 246;
-	--color-text-dark: #3A5A3D;
+	--color-text-dark: #247132;
 }
 
 /* background-image is set dynamically by season.js using /pic/background.svg */

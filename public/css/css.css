@@ -147,12 +147,7 @@ a:hover {
 }
 
 .hero-overlay {
-	position: absolute;
-	top: 0;
-	left: 0;
-	width: 100%;
-	height: 100%;
-	background: linear-gradient(to right, rgba(0,0,0,0.15), rgba(0,0,0,0.4));
+	display: none;
 }
 
 .hero-card {
@@ -166,6 +161,7 @@ a:hover {
 	margin: 2rem;
 	max-width: 420px;
 	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+	border: 2px solid var(--color-primary);
 	color: var(--color-text-dark);
 }
 
@@ -228,21 +224,31 @@ a:hover {
 .hero-card-divider {
 	border: none;
 	border-top: 2px solid var(--color-accent);
-	margin: 0.75rem 0;
+	opacity: 1;
+	width: 60px;
+	margin: 0.75rem auto;
 }
 
 .hero-card-cta {
 	margin: 0 0 0.5rem 0;
 	font-size: 0.85rem;
+	color: #222;
 }
 
 .hero-contact-list {
 	font-size: 0.82rem;
 	line-height: 2;
+	color: #222;
 }
 
 .hero-contact-list a {
 	word-break: break-all;
+	font-weight: 600;
+	color: #222;
+}
+
+.hero-contact-list a:hover {
+	color: var(--color-accent);
 }
 
 @media (max-width: 768px) {
@@ -273,6 +279,21 @@ a:hover {
 	padding-top: 50px;
 	padding-bottom: 10px;
 }
+
+.section-divider {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	margin: 40px auto 20px;
+}
+
+.section-divider-sun {
+	width: 18px;
+	height: 18px;
+	flex-shrink: 0;
+}
+
 
 .section-heading {
 	font-size: 1.6rem;
