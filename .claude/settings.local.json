@@ -27,7 +27,9 @@
       "Bash(for f in public/de/index.html public/en/index.html)",
       "Bash(do sed -i 's/fa-coffee/fa-mug-saucer/g; s/fa-home/fa-house/g; s/fa-tint/fa-droplet/g; s/fa-university/fa-building-columns/g; s/fa-archive/fa-box-archive/g' \"$f\")",
       "Bash(done)",
-      "WebFetch(domain:cdn.jsdelivr.net)"
+      "WebFetch(domain:cdn.jsdelivr.net)",
+      "WebFetch(domain:www.galtuer.com)",
+      "WebFetch(domain:www.ischgl.com)"
     ]
   }
 }
