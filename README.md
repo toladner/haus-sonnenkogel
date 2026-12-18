@@ -39,12 +39,28 @@ Append `?season=summer` or `?season=winter` to force a season theme.
 | `public/de/`, `public/en/` | German and English page, each with its imprint (`impressum/`, `imprint/`) |
 | `public/css/`, `public/js/` | Styles and scripts; `season.js` switches between `summer.css` and `winter.css` |
 | `public/pic/` | Images |
+| `public/pic/flat/photos/` | Apartment photos for the carousel, each in 2560 and 1280 px width |
 | `public/CNAME` | Custom domain `haussonnenkogel.at` |
 | `.github/workflows/pages.yml` | GitHub Pages deployment |
 | `gae-redirect/` | Old Google App Engine site, now only a redirect (see below) |
 
 Both language versions are maintained separately, so content changes usually have to be made in
 `public/de/index.html` **and** `public/en/index.html` (likewise for the imprint).
+
+## Apartment photos
+
+The apartment carousel is in `public/de/index.html` and `public/en/index.html` (`flatCarousel`).
+Each photo exists in two widths, 2560 px and 1280 px (16:9), and is included with `srcset`,
+so the browser loads the size it needs, e.g.:
+
+```html
+<img src="/pic/flat/photos/bedroom-0bee655c-1280.jpg"
+     srcset="/pic/flat/photos/bedroom-0bee655c-2560.jpg 2560w, /pic/flat/photos/bedroom-0bee655c-1280.jpg 1280w"
+     sizes="(min-width: 1400px) 1320px, 100vw" class="d-block w-100" alt="Bedroom with double bed">
+```
+
+When replacing a photo, use a new filename (so browsers do not show a cached old version),
+remove metadata such as GPS, and update the slide and its indicator button in both languages.
 
 ## Hosting and domain
 
