@@ -1,5 +1,8 @@
+# Website: pushing to master deploys public/ to GitHub Pages (.github/workflows/pages.yml)
+#
+# Old App Engine site (haus-sonnenkogel.appspot.com): only redirects to https://haussonnenkogel.at
 # run in terminal
-cd "C:/Users/tolad/Documents/Coding/Projekte/workspace/GAE-Haus-Sonnenkogel/public"
+cd "C:/Users/tolad/Documents/Coding/Projekte/workspace/GAE-Haus-Sonnenkogel/gae-redirect"
 gcloud app deploy app.yaml --quiet || exit 1
 
 # delete old versions that no longer receive traffic
