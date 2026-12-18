@@ -26,7 +26,9 @@ Nothing else is needed: no build, no `gcloud`.
 bash run_locally.bash
 ```
 
-Serves `public/` at http://localhost:8080. Append `?season=summer` or `?season=winter` to force a season theme.
+Serves `public/` at http://localhost:8080 and opens it in the browser.
+In IntelliJ, the run configuration **Run locally** (`.idea/runConfigurations/`, local only) does the same.
+Append `?season=summer` or `?season=winter` to force a season theme.
 
 ## Project structure
 
