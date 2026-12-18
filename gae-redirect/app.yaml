@@ -1,3 +1,4 @@
+# Old App Engine site (haus-sonnenkogel.appspot.com): only redirects to the new domain, see README.md
 runtime: python312
 
 automatic_scaling:
