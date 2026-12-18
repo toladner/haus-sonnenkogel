@@ -23,12 +23,6 @@
     });
     document.head.appendChild(link);
 
-    // Set og:image meta tag
-    var ogImage = document.createElement("meta");
-    ogImage.setAttribute("property", "og:image");
-    ogImage.content = isSummer ? "/pic/houseSummer.jpg" : "/pic/houseWinter.jpg";
-    document.head.appendChild(ogImage);
-
     // Run after DOM is ready AND stylesheet is loaded
     var domReady = new Promise(function (resolve) {
         if (document.readyState !== "loading") resolve();

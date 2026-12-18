@@ -1,14 +1,23 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 <head>
-<meta charset="UTF-8">
-<title>Haus Sonnenkogel</title>
-<script type="text/javascript">
-window.location = "./de";
-</script>
-<link rel="shortcut icon" type="image/x-icon" href="./pic/sun.ico" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Haus Sonnenkogel - Ferienwohnung Galt&uuml;r / Ischgl</title>
+    <meta name="description" content="Ferienwohnung Haus Sonnenkogel in Galt&uuml;r, Tirol / Holiday apartment Haus Sonnenkogel in Galt&uuml;r, Tyrol.">
+    <link rel="canonical" href="https://haussonnenkogel.at/"/>
+    <link rel="alternate" hreflang="de" href="https://haussonnenkogel.at/de/"/>
+    <link rel="alternate" hreflang="en" href="https://haussonnenkogel.at/en/"/>
+    <link rel="alternate" hreflang="x-default" href="https://haussonnenkogel.at/"/>
+    <link rel="icon" href="/pic/sun.ico" sizes="16x16 32x32 48x48"/>
+    <script>
+        // English for English-speaking visitors, German for everyone else
+        var lang = (navigator.languages && navigator.languages[0]) || navigator.language || "de";
+        window.location.replace(/^en\b/i.test(lang) ? "/en/" : "/de/");
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=/de/"></noscript>
 </head>
 <body>
-	Old reference, use <a href="./">haussonnenkogel.at</a> instead.
+    <a href="/de/">Deutsch</a> | <a href="/en/">English</a>
 </body>
 </html>

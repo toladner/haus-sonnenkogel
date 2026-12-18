@@ -35,10 +35,12 @@ Append `?season=summer` or `?season=winter` to force a season theme.
 | Path | Content |
 |---|---|
 | `public/` | The website; everything in here is published as-is |
-| `public/index.html` | Redirects `/` to `/de/` |
+| `public/index.html` | Redirects `/` to `/en/` for English browser languages, otherwise to `/de/` |
+| `public/404.html` | Page shown for unknown URLs |
+| `public/sitemap.xml`, `public/robots.txt` | For search engines |
 | `public/de/`, `public/en/` | German and English page, each with its imprint (`impressum/`, `imprint/`) |
 | `public/css/`, `public/js/` | Styles and scripts; `season.js` switches between `summer.css` and `winter.css` |
-| `public/pic/` | Images |
+| `public/pic/` | Images; `og-image.jpg` is the preview when the link is shared, `sun.ico`/`icon-192.png`/`apple-touch-icon.png` the icons |
 | `public/pic/flat/photos/` | Apartment photos for the carousel, each in 2560 and 1280 px width |
 | `public/CNAME` | Custom domain `haussonnenkogel.at` |
 | `.github/workflows/pages.yml` | GitHub Pages deployment |
@@ -61,6 +63,18 @@ so the browser loads the size it needs, e.g.:
 
 When replacing a photo, use a new filename (so browsers do not show a cached old version),
 remove metadata such as GPS, and update the slide and its indicator button in both languages.
+
+## Maintenance notes
+
+- **Announcement banner**: at the top of `public/de/index.html` and `public/en/index.html`, currently disabled
+  by an HTML comment. To show it again, update the text and remove the comment markers around
+  `<div class="announcement-banner">` in both files.
+- **Libraries**: Bootstrap and Font Awesome are loaded from jsDelivr with a fixed version and an `integrity` hash.
+  When updating the version, update the hash too, e.g.
+  `curl -s <url> | openssl dgst -sha384 -binary | openssl base64 -A` (prefix `sha384-`).
+- **Search engines**: after content changes, update `<lastmod>` in `public/sitemap.xml`.
+  Title, description, structured data (`application/ld+json`) and `og:` tags are in the `<head>` of each page.
+- **Images**: keep photos at most about 2000 px wide and compressed (JPEG quality ~85), metadata removed.
 
 ## Hosting and domain
 

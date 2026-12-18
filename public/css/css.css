@@ -5,6 +5,7 @@ html {
 @font-face {
 	font-family: "Raleway";
 	src: url("/fonts/Raleway-Regular.ttf") format("truetype");
+	font-display: swap;
 }
 
 body {
@@ -20,6 +21,7 @@ body {
 @font-face {
 	font-family: "Permanent Marker";
 	src: url("/fonts/PermanentMarker-Regular.ttf") format("truetype");
+	font-display: swap;
 }
 
 .secfont {
@@ -122,8 +124,13 @@ a:hover {
 }
 
 /* ===== HERO SECTION ===== */
+.announcement-banner + .hero-section {
+	margin-top: 0; /* the banner already keeps the distance to the navbar */
+}
+
 .hero-section {
 	position: relative;
+	margin-top: 46px; /* below the fixed navbar */
 	width: 100%;
 	min-height: 500px;
 	display: flex;
