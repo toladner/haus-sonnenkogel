@@ -1,0 +1,26 @@
+# Editing form for https://app.pagescms.org, so the banner can be changed without a GitHub account
+content:
+  - name: banner
+    label: Banner
+    type: file
+    path: public/banner.json
+    format: json
+    operations:
+      delete: false
+    fields:
+      - name: anzeigen
+        label: Banner anzeigen
+        type: boolean
+      - name: deutsch
+        label: Text Deutsch
+        type: string
+        description: "Link: [sichtbarer Text](https://...)"
+      - name: englisch
+        label: Text Englisch
+        type: string
+        description: "Link: [sichtbarer Text](https://...)"
+      - name: hilfe
+        label: Vorlage für ChatGPT
+        type: text
+        readonly: true
+        description: "Alles kopieren, in ChatGPT einfügen und darunter schreiben, was im Banner stehen soll."

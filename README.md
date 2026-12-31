@@ -66,7 +66,8 @@ remove metadata such as GPS, and update the slide and its indicator button in bo
 
 ## Maintenance notes
 
-- **Announcement banner**: edit [`public/banner.json`](public/banner.json), also possible directly on github.com.
+- **Announcement banner**: edit [`public/banner.json`](public/banner.json), directly or with the form at
+  [Pages CMS](https://app.pagescms.org) (configured in `.pages.yml`; editors are invited by email).
   `anzeigen` switches it on (`true`) or off (`false`), `deutsch` and `englisch` hold the texts. Links are written
   as `[text](https://...)`; a banner with a link does not scroll. Invalid JSON makes the deployment fail.
 - **Libraries**: Bootstrap and Font Awesome are loaded from jsDelivr with a fixed version and an `integrity` hash.
