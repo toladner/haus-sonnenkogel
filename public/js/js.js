@@ -7,7 +7,10 @@ function addiframe(iframe, id) {
 function showBanner(config) {
     var hero = document.querySelector('.hero-section');
     var text = document.documentElement.lang.indexOf('en') === 0 ? config.englisch : config.deutsch;
+    // the surrounding +++ are added here, so they do not have to be typed (but may be)
+    text = (text || '').replace(/^\s*\+{3}|\+{3}\s*$/g, '').trim();
     if (config.anzeigen !== true || !text || !hero) return;
+    text = '+++ ' + text + ' +++';
 
     var content = document.createElement('div');
     content.className = 'announcement-text';
