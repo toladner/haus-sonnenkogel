@@ -112,6 +112,16 @@ a:hover {
 	animation: announcement-scroll 20s linear infinite;
 }
 
+.announcement-text.announcement-static {
+	white-space: normal;
+	animation: none;
+}
+
+.announcement-text a {
+	color: inherit;
+	text-decoration: underline;
+}
+
 @keyframes announcement-scroll {
 	0% { transform: translateX(100%); }
 	100% { transform: translateX(-100%); }

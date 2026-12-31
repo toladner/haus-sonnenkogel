@@ -66,9 +66,9 @@ remove metadata such as GPS, and update the slide and its indicator button in bo
 
 ## Maintenance notes
 
-- **Announcement banner**: at the top of `public/de/index.html` and `public/en/index.html`, currently disabled
-  by an HTML comment. To show it again, update the text and remove the comment markers around
-  `<div class="announcement-banner">` in both files.
+- **Announcement banner**: edit [`public/banner.json`](public/banner.json), also possible directly on github.com.
+  `anzeigen` switches it on (`true`) or off (`false`), `deutsch` and `englisch` hold the texts. Links are written
+  as `[text](https://...)`; a banner with a link does not scroll. Invalid JSON makes the deployment fail.
 - **Libraries**: Bootstrap and Font Awesome are loaded from jsDelivr with a fixed version and an `integrity` hash.
   When updating the version, update the hash too, e.g.
   `curl -s <url> | openssl dgst -sha384 -binary | openssl base64 -A` (prefix `sha384-`).

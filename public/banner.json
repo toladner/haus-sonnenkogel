@@ -1,0 +1,15 @@
+{
+  "hilfe": [
+    "Diese Datei steuert das Banner oben auf haussonnenkogel.at. Die Website ignoriert das Feld hilfe.",
+    "anzeigen: true = Banner sichtbar, false = Banner versteckt (ohne Anführungszeichen).",
+    "deutsch: Text auf der deutschen Seite. englisch: Text auf der englischen Seite.",
+    "Link: [sichtbarer Text](Adresse). Die Adresse beginnt mit https://, http://, mailto: oder tel: und enthält keine Leerzeichen.",
+    "Beispiel: Noch Zimmer frei! [Jetzt anfragen](mailto:info@haussonnenkogel.at)",
+    "Ein Banner ohne Link läuft als Laufschrift durch, ein Banner mit Link steht still.",
+    "Im Text keine geraden Anführungszeichen und keine Zeilenumbrüche verwenden.",
+    "Für KI-Assistenten: Ändere nur anzeigen, deutsch und englisch, und gib die ganze Datei als gültiges JSON zurück."
+  ],
+  "anzeigen": false,
+  "deutsch": "+++ Friends of Galtür 1 + 1 Special - 4.12.-19.12.2026 +++",
+  "englisch": "+++ Friends of Galtür 1 + 1 Special - 4.12.-19.12.2026 +++"
+}
